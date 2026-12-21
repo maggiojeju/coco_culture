@@ -139,7 +139,7 @@
 "id": "board-quiz",
 "title": "코코보드 부품 나누기",
 "frags": 4,
-"body": "<section id=\"board-quiz\" class=\"c\" lang=\"ko\">\n<div class=\"hd\"><div class=\"tb\"><h2>코코보드 부품 나누기</h2><div class=\"pills\"><p class=\"pill quiz\">웹앱 퀴즈</p><p class=\"pill per\">1교시</p></div></div></div>\n<div class=\"rows\"><div class=\"row\"><p class=\"n\">1</p><div class=\"q\"><h3>빛 센서 · 소리 센서 · 기울기 센서</h3><p class=\"op\">센서 / 액추에이터</p></div><p class=\"ans fragment\">센서 (입력)</p></div><div class=\"row\"><p class=\"n\">2</p><div class=\"q\"><h3>5×5 RGB LED</h3><p class=\"op\">센서 / 액추에이터</p></div><p class=\"ans fragment\">액추에이터 (출력)</p></div><div class=\"row\"><p class=\"n\">3</p><div class=\"q\"><h3>버튼 A, 버튼 B</h3><p class=\"op\">입력 / 출력</p></div><p class=\"ans fragment\">입력</p></div><div class=\"row\"><p class=\"n\">4</p><div class=\"q\"><h3>부저와 서보모터</h3><p class=\"op\">센서 / 액추에이터</p></div><p class=\"ans fragment\">액추에이터 (출력)</p></div></div>\n</section>"
+"body": "<section id=\"board-quiz\" class=\"c\" lang=\"ko\">\n<div class=\"hd\"><div class=\"tb\"><h2>코코보드 부품 나누기</h2><div class=\"pills\"><p class=\"pill quiz\">웹앱 퀴즈</p><p class=\"pill per\">1교시</p></div></div></div>\n<div class=\"rows\"><div class=\"row\"><p class=\"n\">1</p><div class=\"q\"><h3>빛 센서 · 소리 센서 · 기울기 센서</h3><p class=\"op\">센서 / 액추에이터</p></div><p class=\"ans fragment\">센서 (입력)</p></div><div class=\"row\"><p class=\"n\">2</p><div class=\"q\"><h3>5×5 RGB LED</h3><p class=\"op\">센서 / 액추에이터</p></div><p class=\"ans fragment\">액추에이터 (출력)</p></div><div class=\"row\"><p class=\"n\">3</p><div class=\"q\"><h3>버튼 A, 버튼 B</h3><p class=\"op\">입력 / 출력</p></div><p class=\"ans fragment\">입력</p></div><div class=\"row\"><p class=\"n\">4</p><div class=\"q\"><h3>부저</h3><p class=\"op\">센서 / 액추에이터</p></div><p class=\"ans fragment\">액추에이터 (출력)</p></div></div>\n</section>"
 },
 {
 "id": "safe",
@@ -524,8 +524,8 @@
 {
 "id": "actu",
 "title": "로봇의 액추에이터: 어떤 걸 쓸까?",
-"frags": 4,
-"body": "<section id=\"actu\" class=\"c\" lang=\"ko\">\n<div class=\"hd\"><div class=\"tb\"><h2>로봇의 액추에이터: 어떤 걸 쓸까?</h2><div class=\"pills\"><p class=\"pill quiz\">웹앱 퀴즈</p><p class=\"pill per\">3교시</p></div></div></div>\n<div class=\"rows\"><div class=\"row\"><p class=\"n\">1</p><div class=\"q\"><h3>바퀴를 계속 굴려서 앞으로 간다</h3><p class=\"op\">DC모터 / 부저 / LED</p></div><p class=\"ans fragment\">DC모터</p></div><div class=\"row\"><p class=\"n\">2</p><div class=\"q\"><h3>로봇 팔을 정해진 각도로 움직인다</h3><p class=\"op\">DC모터 / 서보모터 / 부저</p></div><p class=\"ans fragment\">서보모터</p></div><div class=\"row\"><p class=\"n\">3</p><div class=\"q\"><h3>위험할 때 “삐” 소리를 낸다</h3><p class=\"op\">LED / 부저 / 초음파 센서</p></div><p class=\"ans fragment\">부저</p></div><div class=\"row\"><p class=\"n\">4</p><div class=\"q\"><h3>어두울 때 빛으로 알려 준다</h3><p class=\"op\">LED / 서보모터 / 적외선 센서</p></div><p class=\"ans fragment\">LED</p></div></div>\n</section>"
+"frags": 3,
+"body": "<section id=\"actu\" class=\"c\" lang=\"ko\">\n<div class=\"hd\"><div class=\"tb\"><h2>로봇의 액추에이터: 어떤 걸 쓸까?</h2><div class=\"pills\"><p class=\"pill quiz\">웹앱 퀴즈</p><p class=\"pill per\">3교시</p></div></div></div>\n<div class=\"rows few\"><div class=\"row\"><p class=\"n\">1</p><div class=\"q\"><h3>바퀴를 계속 굴려서 앞으로 간다</h3><p class=\"op\">DC모터 / 부저 / LED</p></div><p class=\"ans fragment\">DC모터</p></div><div class=\"row\"><p class=\"n\">2</p><div class=\"q\"><h3>위험할 때 “삐” 소리를 낸다</h3><p class=\"op\">LED / 부저 / 초음파 센서</p></div><p class=\"ans fragment\">부저</p></div><div class=\"row\"><p class=\"n\">3</p><div class=\"q\"><h3>어두울 때 빛으로 알려 준다</h3><p class=\"op\">LED / DC모터 / 적외선 센서</p></div><p class=\"ans fragment\">LED</p></div></div>\n</section>"
 },
 {
 "id": "join",
