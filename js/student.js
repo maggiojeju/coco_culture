@@ -51,6 +51,7 @@ function gate() {
       try {
         localStorage.setItem("coco_name", name);
         const nick = await claimNick();
+        // help는 쓰지 않지만 게시된 보안 규칙이 요구하는 칸이라 false로 둡니다.
         await setDoc(memberRef(user.uid), { name: maskName(name), nick, help: false, at: serverTimestamp() });
       } catch (x) { console.error(x); toast(errMsg(x), 4000); btn.disabled = false; }
     } }, el("label", { for: "nm" }, "내 이름"), inp, btn),
@@ -69,13 +70,8 @@ function head() {
     el("div", { class: "tools" },
       el("button", { class: "btn", onclick: () => dialog("내 코드", el("h3", {}, "사전 설문"), surveyBox(ctx()), el("h3", {}, "AIX MATE"), aixBox()) }, "🎫 내 코드"),
       el("button", { class: "btn", onclick: () => dialog("파일 내려받기", el("div", { class: "stack" }, Object.keys(FILES).map(fileCard))) }, "📁 파일"),
-      el("button", { class: "btn" + (me.help ? " on" : ""), "aria-pressed": !!me.help, onclick: () => help(!me.help, true) }, me.help ? "✋ 불렀어요" : "✋ 도와주세요"),
       el("button", { class: "chip", onclick: nickDialog, title: "내 별명" }, me.nick),
       el("span", { class: "chip gold", id: "score", hidden: score == null }, `${score}점`)));
-}
-async function help(v, say) {
-  if (!!me.help === v) return;
-  try { await setDoc(memberRef(user.uid), { help: v }, { merge: true }); if (say) toast(v ? "선생님께 알렸어요" : "도움 요청을 껐어요"); } catch (e) { toast(errMsg(e)); }
 }
 function nickDialog() {
   const d = dialog("내 별명", el("p", { class: "lead" }, me.nick), el("div", { class: "row" },
@@ -92,8 +88,7 @@ function ctx() {
   return {
     name: localStorage.getItem("coco_name") || "", alive: () => my === token,
     load: async (id) => { try { return (await getDoc(respRef(id, user.uid))).data()?.data || null; } catch { return null; } },
-    save: (id, data) => setDoc(respRef(id, user.uid), { data, nick: me.nick, at: serverTimestamp() }),
-    help: (v) => help(v)
+    save: (id, data) => setDoc(respRef(id, user.uid), { data, nick: me.nick, at: serverTimestamp() })
   };
 }
 

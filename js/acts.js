@@ -105,15 +105,10 @@ export async function mountAct(host, slide, ctx) {
     return (st) => items.forEach((x, i) => x.upd(revealed(slide, i, st.step)));
   }
   function check() {
-    let v = saved?.v;
-    const vals = [1, 0];
-    const bs = [a.yes, "도와주세요"].map((t, i) => el("button", { type: "button", class: "choice huge", onclick: async () => {
-      const old = v; v = vals[i]; paint();
-      if (await save({ v })) ctx.help(v === 0); else { v = old; paint(); }
-    } }, t));
-    const paint = () => bs.forEach((b, i) => b.classList.toggle("on", v === vals[i]));
-    paint(); body.append(el("div", { class: "choices two" }, bs));
-    return () => bs.forEach((b) => { b.disabled = closed; });
+    const b = el("button", { type: "button", class: "choice huge", onclick: async () => { if (await save({ v: 1 })) b.classList.add("on"); } }, a.yes);
+    b.classList.toggle("on", saved?.v === 1);
+    body.append(b);
+    return () => { b.disabled = closed; };
   }
   function say() {
     const t = el("textarea", { rows: 4, maxlength: 100, placeholder: a.ph, "aria-label": a.title }, saved?.text || "");

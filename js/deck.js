@@ -22,7 +22,7 @@ const quiz = (title, items, x = {}) => ({ type: "quiz", title, items, ...x });
 const say = (title, ph) => ({ type: "say", title, ph });
 
 export const ACT = {
-  enter: { type: "info", title: "잘 들어왔어요", text: "선생님이 슬라이드를 넘기면 이 화면도 같이 넘어가요. 막히면 위쪽의 ✋ 도와주세요를 눌러요." },
+  enter: { type: "info", title: "잘 들어왔어요", text: "선생님이 슬라이드를 넘기면 이 화면도 같이 넘어가요." },
   survey: { type: "survey", title: "사전 설문" },
   "flag-1": quiz("국기 맞추기 1라운드", [
     q("1번 국기", ["네덜란드", "프랑스", "러시아", "이탈리아"], 1, F("3cdb5514")), q("2번 국기", ["일본", "방글라데시", "중국", "한국"], 0, F("1fe79783")),

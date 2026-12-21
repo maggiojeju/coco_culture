@@ -24,7 +24,7 @@ export function latest(slide, step) {
 }
 const card = (d, onDelete, body) => el("div", { class: "wcard" }, body, el("small", {}, d.nick), onDelete && el("button", { class: "x", title: "지우기", "aria-label": `${d.nick} 응답 지우기`, onclick: () => onDelete(d) }, "×"));
 
-/** opt: {step, all: 강사용으로 모두 보기, focus: 방금 공개한 문항만, onDelete} */
+/** opt: {step, total: 접속한 학생 수, all: 강사용으로 모두 보기, focus: 방금 공개한 문항만, onDelete} */
 export function results(slide, docs, opt = {}) {
   const a = ACT[slide.id], list = byTime(docs);
   if (!a) return el("p", { class: "muted" }, "응답을 받지 않는 슬라이드예요.");
@@ -37,8 +37,8 @@ export function results(slide, docs, opt = {}) {
     return el("div", { class: "ritems n" + Math.min(use.length, 10) }, use.map((i) => itemBars(a.items[i], i, docs)));
   }
   if (a.type === "check") {
-    const y = docs.filter((d) => d.data?.v === 1).length, h = docs.filter((d) => d.data?.v === 0);
-    return el("div", { class: "bars" }, bar(a.yes, y, docs.length, true), bar("도와주세요", h.length, docs.length), opt.all && h.length > 0 && el("p", { class: "note" }, "도움이 필요한 학생: " + h.map((d) => d.nick).join(", ")));
+    const y = docs.filter((d) => d.data?.v === 1).length;
+    return el("div", { class: "bars" }, bar(a.yes, y, Math.max(opt.total || 0, y), true));
   }
   if (!list.length) return el("p", { class: "muted wait" }, "아직 올라온 것이 없어요.");
   if (a.type === "say") return el("div", { class: "wall" }, list.map((d) => card(d, opt.onDelete, el("p", {}, d.data?.text || ""))));
@@ -66,7 +66,7 @@ export function scoreBoard(scores) {
 export function csvText(slideId, data) {
   const a = ACT[slideId];
   if (a.type === "quiz") return a.items.map((it, i) => { const v = data.a?.[i]; return `${i + 1}) ${v == null ? "-" : it.opts ? it.opts[v] ?? v : v}${correct(it, v) ? " (정답)" : ""}`; }).join(" / ");
-  if (a.type === "check") return data.v === 1 ? a.yes : "도와주세요";
+  if (a.type === "check") return data.v === 1 ? a.yes : "-";
   if (a.type === "form") return a.fields.map((f, i) => `${f}: ${data.f?.[i] || "-"}`).join(" / ");
   return data.text || "그림 제출";
 }

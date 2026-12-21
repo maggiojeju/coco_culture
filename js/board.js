@@ -34,7 +34,7 @@ function draw() {
   $("#info").replaceChildren(responds(s.id) ? el("span", { class: "chip gold" }, `${closed ? "마감 · " : ""}제출 ${docs.length}${sess?.joined ? ` / ${sess.joined}` : ""}명`) : "");
   let body = null, cls = "";
   if (mode === "score") { cls = "full"; body = [el("h2", {}, "점수판"), scoreBoard(scores)]; }
-  else if (mode === "big" && responds(s.id)) { cls = "full"; body = [el("h2", {}, ACT[s.id].title), results(s, docs, { step })]; }
+  else if (mode === "big" && responds(s.id)) { cls = "full"; body = [el("h2", {}, ACT[s.id].title), results(s, docs, { step, total: sess.joined })]; }
   else if (mode === "auto" && isWall(s.id) && docs.length) { cls = "side-on"; body = [results(s, docs, { step })]; }
   else if (mode === "auto" && ACT[s.id]?.type === "quiz" && latest(s, step).length) { cls = "side-on"; body = [results(s, docs, { step, focus: true })]; }
   $("#main").className = "bmain " + cls;

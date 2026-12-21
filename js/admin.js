@@ -62,8 +62,7 @@ function layout(u) {
 const cur = () => deck.slides[indexOf(deck.slides, sess.current)];
 
 function top() {
-  const h = members.filter((m) => m.help).length;
-  $("#top")?.replaceChildren(el("span", { class: "chip" }, `접속 ${members.length}명`), h ? el("button", { class: "chip red", onclick: () => { tab = "학생"; panel(); } }, `✋ 도움 ${h}명`) : "");
+  $("#top")?.replaceChildren(el("span", { class: "chip" }, `접속 ${members.length}명`));
 }
 function draw(moved) {
   const s = cur(), st = stepOf(sess, s), n = stepsOf(s), closed = !!sess.closed?.[s.id], i = indexOf(deck.slides, s.id);
@@ -102,16 +101,15 @@ function pResp() {
   if (!responds(s.id)) return [el("p", { class: "muted" }, "학생이 응답하지 않는 슬라이드예요. 왼쪽 목록에서 초록 점이 있는 슬라이드에서 응답을 받아요.")];
   const left = members.filter((m) => !docs.some((d) => d.uid === m.uid));
   return [el("div", { class: "row" }, el("b", {}, ACT[s.id].title), el("span", { class: "chip" }, `${docs.length} / ${members.length}명`)),
-    results(s, docs, { all: true, onDelete: (d) => { if (confirm(`${d.nick}의 응답을 지울까요?`)) run(deleteDoc(respRef(s.id, d.uid)), "지웠어요"); } }),
+    results(s, docs, { all: true, total: members.length, onDelete: (d) => { if (confirm(`${d.nick}의 응답을 지울까요?`)) run(deleteDoc(respRef(s.id, d.uid)), "지웠어요"); } }),
     left.length > 0 && el("details", {}, el("summary", {}, `아직 안 낸 학생 ${left.length}명`), el("p", {}, left.map((m) => `${m.name} (${m.nick})`).join(", ")))];
 }
 function pMem() {
   if (!members.length) return [el("p", { class: "muted" }, "아직 들어온 학생이 없어요.")];
   const sc = new Map(scores.map((x) => [x.uid, x.total]));
   return [el("table", { class: "tb" }, el("tr", {}, ["이름", "별명", "점수", ""].map((t) => el("th", {}, t))),
-    [...members].sort((a, b) => b.help - a.help).map((m) => el("tr", { class: m.help ? "help" : "" }, el("td", {}, m.name), el("td", {}, m.nick), el("td", {}, sc.get(m.uid) ?? "-"),
-      el("td", {}, m.help && el("button", { class: "btn sm on", onclick: () => run(setDoc(memberRef(m.uid), { help: false }, { merge: true })) }, "✋ 해결"), " ",
-        el("button", { class: "btn sm", onclick: () => { if (confirm(`${m.name} (${m.nick}) 학생을 내보낼까요? 이름을 다시 쓰면 들어올 수 있어요.`)) run(Promise.all([deleteDoc(memberRef(m.uid)), deleteDoc(nickRef(m.nick))])); } }, "내보내기")))))];
+    members.map((m) => el("tr", {}, el("td", {}, m.name), el("td", {}, m.nick), el("td", {}, sc.get(m.uid) ?? "-"),
+      el("td", {}, el("button", { class: "btn sm", onclick: () => { if (confirm(`${m.name} (${m.nick}) 학생을 내보낼까요? 이름을 다시 쓰면 들어올 수 있어요.`)) run(Promise.all([deleteDoc(memberRef(m.uid)), deleteDoc(nickRef(m.nick))])); } }, "내보내기")))))];
 }
 // 엑셀에서 복사한 줄에서 이름과 학생코드를 찾습니다. (마지막 칸이 코드, 바로 앞 칸이 이름)
 export function parseList(text) {
