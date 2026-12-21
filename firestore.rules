@@ -1,0 +1,55 @@
+rules_version = '2';
+// 코드 in AI 컬처로드 수업 웹앱 보안 규칙
+// - 강사는 admins/{이메일} 문서가 있는 Google 계정입니다.
+// - 학생은 익명 로그인으로 들어오고, 자기 문서만 쓸 수 있습니다. 서버에는 가운데를 가린 이름만 저장합니다.
+service cloud.firestore {
+  match /databases/{database}/documents {
+    function signed() { return request.auth != null; }
+    function isTeacher() {
+      return signed() && request.auth.token.get('email', '') != ''
+        && request.auth.token.get('email_verified', false) == true
+        && exists(/databases/$(database)/documents/admins/$(request.auth.token.email));
+    }
+    function member(uid) { return get(/databases/$(database)/documents/members/$(uid)).data; }
+    function sess(sid) { return get(/databases/$(database)/documents/sessions/$(sid)).data; }
+    // act 형식: "<세션ID>__<슬라이드ID>"
+    function isOpen(act) { return !(act.split('__')[1] in sess(act.split('__')[0]).get('closed', {})); }
+
+    match /admins/{email} {
+      allow get: if signed() && request.auth.token.get('email', '') == email;
+      allow list, write: if false;
+    }
+    match /sessions/{sid} { allow read: if signed(); allow write: if isTeacher(); }
+
+    // 사전 설문 학생코드. 강사 화면에서 '코드 찾기 열기'가 켜진 동안, 수업에 들어온 학생이 한 건씩만 찾을 수 있습니다.
+    match /survcodes/{key} {
+      allow get: if isTeacher() || (signed() && exists(/databases/$(database)/documents/members/$(request.auth.uid))
+        && sess('seogwipo').get('survOpen', false) == true);
+      allow list, write: if isTeacher();
+    }
+    match /members/{uid} {
+      allow get: if signed() && (request.auth.uid == uid || isTeacher());
+      allow list, delete: if isTeacher();
+      allow create, update: if isTeacher() || (signed() && request.auth.uid == uid
+        && request.resource.data.keys().hasOnly(['name', 'nick', 'help', 'at'])
+        && request.resource.data.name is string && request.resource.data.name.size() <= 10 && request.resource.data.name.matches('.*[*].*')
+        && request.resource.data.nick is string && request.resource.data.nick.size() <= 20
+        && request.resource.data.help is bool);
+    }
+    match /nicks/{id} {
+      allow read: if signed();
+      allow create: if signed() && request.resource.data.keys().hasOnly(['uid']) && request.resource.data.uid == request.auth.uid;
+      allow delete: if isTeacher() || (signed() && resource.data.uid == request.auth.uid);
+    }
+    match /resp/{act}/u/{uid} {
+      allow read: if signed();
+      allow create, update: if signed() && request.auth.uid == uid && isOpen(act)
+        && request.resource.data.keys().hasOnly(['data', 'nick', 'at'])
+        && request.resource.data.data is map && request.resource.data.data.size() <= 3
+        && (!('text' in request.resource.data.data) || (request.resource.data.data.text is string && request.resource.data.data.text.size() <= 200))
+        && request.resource.data.nick == member(uid).nick;
+      allow delete: if isTeacher();
+    }
+    match /scores/{sid}/u/{uid} { allow read: if signed(); allow write: if isTeacher(); }
+  }
+}

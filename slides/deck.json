@@ -1,0 +1,844 @@
+{
+"css": ":root{--navy:#0B2239;--green:#90CBAB;--deep:#1F6B4A;--blue:#2F5597;--pink:#C93A5B;--yellow:#FFE98A;--mut:#44546A;--pale:#EEF7F1}\nbody{font-family:'Nanum Gothic',Arial,sans-serif;color:var(--navy)}\nsection{font-family:'Nanum Gothic',Arial,sans-serif;color:var(--navy);background:#FEFEFE;margin:0}\nsection.c{padding:184px 64px 44px;display:flex;flex-direction:column;align-items:center;gap:22px}\nsection.dv{background:var(--green);padding:0}\nsection.bleed{padding:0;background:var(--green)}\nh1,h2,h3,p{margin:0}\n.b{color:var(--blue)}.p{color:var(--pink)}\n.hd{position:absolute;left:0;top:0;width:1920px;height:96px;background:var(--green)}\n.tb{position:absolute;left:48px;top:28px;width:1824px;height:112px;box-sizing:border-box;background:#FEFEFE;border:3px solid var(--navy);box-shadow:0 12px 0 var(--navy);display:flex;align-items:center;justify-content:space-between;padding:0 32px 0 40px}\n.tb h2{font-size:50px;font-weight:800;line-height:1.2;color:var(--navy);white-space:nowrap}\n.tb h2.sm{font-size:42px}\n.pills{display:flex;gap:12px;align-items:center}\n.pill{font-size:26px;font-weight:800;line-height:1.2;padding:10px 22px;border-radius:40px;white-space:nowrap;background:var(--pale);color:var(--navy)}\n.pill.quiz{background:var(--yellow)}.pill.link,.pill.ask{background:#FFF4C9}.pill.aix{background:#E3D9F5}.pill.aix a{color:#4B2E83}\n.pill.wb{background:#FBDDE4}\n.pill.do{background:#CDE9D9}.pill.per{background:var(--navy);color:#FEFEFE}\n.sub{font-size:40px;font-weight:800;line-height:1.4;text-align:center;width:1792px}\n.fig{display:flex;justify-content:center;width:1792px}\n.vid{position:absolute;right:64px;bottom:40px;font-size:30px;font-weight:800;padding:16px 32px;border-radius:40px;background:#E3D9F5}\n.vid a{color:#4B2E83}\n.cr{font-size:24px;color:var(--mut)}\n.grid{display:grid;gap:28px;width:1700px;margin-top:24px}\n.card{background:var(--pale);border-radius:24px;padding:40px 36px;border:3px solid var(--green)}\n.card h3{font-size:44px;font-weight:800;line-height:1.3;margin:0 0 16px 0}\n.card .ct{font-size:34px;font-weight:700;line-height:1.5;color:#2B3B4F}\n.big .card{padding:60px 40px}\n.c38 .card h3{font-size:50px;margin:0 0 24px 0}\n.c38 .card .ct{font-size:38px;line-height:1.55}\n.few .row{padding:46px 40px}\n.few .q h3{font-size:46px}\n.few .q .op{font-size:36px}\n.few .ans{font-size:42px}\n.card.in{background:#FBE9EE;border-color:#E7A6B6}.card.out{background:#E6EDF8;border-color:#A9BEE2}.card.hi{background:#FFF4C9;border-color:#E8CF6A}\n.num .card h3{font-size:64px;color:var(--deep)}\n.opt .card{text-align:center}\n.tiles .card{text-align:center;padding:56px 16px;display:flex;flex-direction:column;align-items:center;gap:20px}\n.tiles .card h3{margin:0;font-size:42px}\n.def{font-size:38px;font-weight:700;line-height:1.7;margin:0 0 28px 0}\n.mid{display:flex;flex-direction:column;align-items:center;gap:20px;width:1700px;margin-top:36px}\n.url{font-size:110px;font-weight:800;color:var(--deep);line-height:1.3;white-space:nowrap}\n.btn{font-size:48px;font-weight:800;background:var(--navy);padding:26px 64px;border-radius:60px}\n.btn a{color:#FEFEFE}\n.small{font-size:32px;font-weight:700;color:var(--mut)}\n.tip{font-size:36px;font-weight:700;line-height:1.5;text-align:center;margin-top:24px}\n.eq{font-size:72px;font-weight:800;line-height:1.3;text-align:center}\n.rows{display:flex;flex-direction:column;gap:22px;width:1760px;margin-top:16px}\n.row{display:flex;align-items:center;gap:32px;background:var(--pale);border:3px solid var(--green);border-radius:24px;padding:26px 36px}\n.n{font-size:36px;font-weight:800;line-height:64px;width:64px;height:64px;border-radius:32px;background:var(--navy);color:#FEFEFE;text-align:center;flex-shrink:0}\n.n.w{width:150px}\n.q{flex:1}\n.q h3{font-size:40px;font-weight:800;line-height:1.35}\n.q .op{font-size:32px;font-weight:700;line-height:1.4;color:var(--mut);margin-top:8px}\n.ans{font-size:36px;font-weight:800;line-height:1.3;color:#A3203F;background:#FFF4C9;border-radius:16px;padding:12px 26px;text-align:center}\n.ans.in{background:#FBE9EE;color:#A3203F}.ans.out{background:#E6EDF8;color:#234680}\n.fragment{opacity:0}\n.fragment.visible{opacity:1}\n.flags{display:grid;grid-template-columns:repeat(3,1fr);gap:28px 40px;width:1640px;margin-top:14px}\n.flag{background:var(--pale);border:3px solid var(--green);border-radius:24px;padding:26px 20px;display:flex;flex-direction:column;align-items:center;gap:18px}\n.fl{display:flex;align-items:center;gap:20px;height:72px}\n.tline{display:grid;grid-template-columns:repeat(5,1fr);gap:22px;width:1792px;margin-top:40px}\n.tcol{display:flex;flex-direction:column;align-items:center;gap:20px;background:var(--pale);border:3px solid var(--green);border-radius:24px;padding:40px 14px}\n.tcol .yr{font-size:42px;font-weight:800;color:var(--deep);white-space:nowrap}\n.tcol h3{font-size:34px;font-weight:800;white-space:nowrap}\n.tcol .ct{font-size:28px;font-weight:700;line-height:1.5;text-align:center;color:#2B3B4F}\n.shots{display:grid;grid-template-columns:repeat(3,1fr);gap:28px;width:1780px;margin-top:12px}\n.shot{display:flex;flex-direction:column;align-items:center;gap:14px;background:var(--pale);border:3px solid var(--green);border-radius:24px;padding:22px}\n.shot h3{font-size:40px;font-weight:800}\n.shot .ct{font-size:32px;font-weight:700;line-height:1.5;text-align:center;color:#2B3B4F}\n.two{display:flex;gap:36px;align-items:center;width:1780px}\n.lst{display:flex;flex-direction:column;gap:20px;flex:1}\n.li{background:var(--pale);border:3px solid var(--green);border-radius:24px;padding:30px 32px}\n.li.hi{background:#FFF4C9;border-color:#E8CF6A}\n.li h3{font-size:42px;font-weight:800;line-height:1.3}\n.li p{font-size:34px;font-weight:700;line-height:1.4;color:#2B3B4F;margin-top:8px}\n.trn .li{padding:20px 32px}\n.tv{background:var(--pale);border:3px solid var(--green);border-radius:24px;padding:30px;display:flex}\n.blk{background:#0FBD8C;border-radius:16px;padding:22px 28px}\n.blk p{font-size:34px;font-weight:800;color:#FEFEFE;line-height:1.5;white-space:nowrap}\n.dd{background:#0A8F69;color:#FEFEFE;border-radius:30px;padding:6px 20px}\n.nn{background:#FEFEFE;color:#0B2239;border-radius:30px;padding:6px 18px}\n.yt{font-size:38px;padding:20px 48px;text-align:center}\n.stack{display:flex;flex-direction:column;gap:20px;align-items:center}\n.tb3{display:flex;flex-direction:column;gap:18px;width:1780px;margin-top:20px}\n.r{display:grid;grid-template-columns:280px 462px 462px 462px;gap:18px;align-items:center;background:var(--pale);border:3px solid var(--green);border-radius:20px;padding:28px 17px}\n.r p{font-size:34px;font-weight:700;line-height:1.4;text-align:center}\n.r .ans{font-size:34px;font-weight:800}\n.r.h{background:var(--navy);border-color:var(--navy)}\n.r.h p{color:#FEFEFE;font-weight:800}\n.panel{position:absolute;left:260px;top:210px;width:1400px;height:600px;box-sizing:border-box;background:#FEFEFE;border:5px solid var(--navy);border-radius:48px;box-shadow:0 20px 0 var(--navy);display:flex;flex-direction:column;align-items:center;justify-content:center;gap:30px;padding:40px 60px}\n.chip{font-size:44px;font-weight:800;background:var(--yellow);border:4px solid var(--navy);border-radius:60px;padding:12px 60px}\n.panel h1{font-size:92px;font-weight:800;line-height:1.25;text-align:center}\n.ds{font-size:34px;font-weight:700;line-height:1.5;text-align:center;color:#2B3B4F}\n.boy{position:absolute;left:60px;top:610px}\n.endb{display:flex;flex-direction:column;align-items:center;gap:20px;width:1920px;padding:50px 0 0}\n.endb h1{font-size:80px;font-weight:800}\n.cv{position:absolute;left:150px;top:742px;width:920px;font-size:44px;font-weight:800;line-height:1.3;text-align:center;color:var(--navy);background:#FFE98A;border-radius:40px;padding:12px 0}\n",
+"slides": [
+{
+"id": "cover",
+"title": "표지",
+"frags": 0,
+"body": "<section id=\"cover\" class=\"bleed\" lang=\"ko\">\n<img src=\"assets/cover.jpg\" alt=\"디지털새싹 코드 in AI 컬처로드 표지\" style=\"position:absolute;left:0px;top:0px;width:1920px;height:1080px;object-fit:cover\">\n<p class=\"cv\">서귀포여중 · 하루 4교시</p>\n</section>",
+"sec": "시작: 웹앱 접속, 사전 설문, 하루 일정"
+},
+{
+"id": "enter",
+"title": "웹앱에 들어와요",
+"frags": 0,
+"body": "<section id=\"enter\" class=\"c\" lang=\"ko\">\n<div class=\"hd\"><div class=\"tb\"><h2>웹앱에 들어와요</h2><div class=\"pills\"><p class=\"pill link\">웹앱 활동</p><p class=\"pill per\">시작</p></div></div></div>\n<div class=\"mid\"><p class=\"url\">숏.한국/인공지능/서귀포여중</p></div><div class=\"grid big c38\" style=\"grid-template-columns:repeat(3,1fr)\"><div class=\"card \"><h3>1. 주소 입력</h3><p class=\"ct\">크롬 주소창에 위 주소를<br>그대로 써요</p></div><div class=\"card \"><h3>2. 이름 쓰기</h3><p class=\"ct\">성과 이름을 쓰면 별명이<br>생겨요</p></div><div class=\"card \"><h3>3. 화면 따라가기</h3><p class=\"ct\">선생님이 넘기면 내 화면도<br>같이 넘어가요</p></div></div>\n</section>"
+},
+{
+"id": "survey",
+"title": "사전 설문",
+"frags": 0,
+"body": "<section id=\"survey\" class=\"c\" lang=\"ko\">\n<div class=\"hd\"><div class=\"tb\"><h2>사전 설문</h2><div class=\"pills\"><p class=\"pill link\">웹앱 활동</p><p class=\"pill per\">시작</p></div></div></div>\n<p class=\"sub\">내 <span class=\"b\">학생코드</span>를 복사해서 설문에 붙여넣어요</p>\n<div class=\"grid big c38\" style=\"grid-template-columns:repeat(3,1fr)\"><div class=\"card \"><h3>1. 이름 입력</h3><p class=\"ct\">웹앱에서 내 이름을 쓰면<br>학생코드가 나와요</p></div><div class=\"card \"><h3>2. 코드 복사</h3><p class=\"ct\">[복사] 버튼을 눌러요</p></div><div class=\"card \"><h3>3. 붙여넣기</h3><p class=\"ct\">설문을 열고 학생코드 칸에<br>Ctrl + V</p></div></div><div class=\"mid\"><p class=\"btn\"><a href=\"https://newsac.kosac.re.kr/public/survey\">사전 설문 열기</a></p><p class=\"small\">newsac.kosac.re.kr/public/survey</p></div>\n</section>"
+},
+{
+"id": "today",
+"title": "오늘의 세계 여행",
+"frags": 0,
+"body": "<section id=\"today\" class=\"c\" lang=\"ko\">\n<div class=\"hd\"><div class=\"tb\"><h2>오늘의 세계 여행</h2><div class=\"pills\"><p class=\"pill per\">시작</p></div></div></div>\n<div class=\"rows tl\"><div class=\"row\"><p class=\"n w\">1교시</p><div class=\"q\"><h3>빛으로 여는 세계</h3><p class=\"op\">국기 퀴즈 · 피지컬 컴퓨팅 · 코코보드 LED로 태극기 만들기</p></div></div><div class=\"row\"><p class=\"n w\">2교시</p><div class=\"q\"><h3>AI로 만나는 글로벌 댄스 페스티벌</h3><p class=\"op\">인공지능과 머신러닝 · 국기를 알아보는 AI · 춤추는 무대</p></div></div><div class=\"row\"><p class=\"n w\">3교시</p><div class=\"q\"><h3>처음 만나는 실크로드</h3><p class=\"op\">무역 이야기 · 코코틱스 조립 · 방향키로 운전하기</p></div></div><div class=\"row\"><p class=\"n w\">4교시</p><div class=\"q\"><h3>코코낙타와 함께 실크로드 여행</h3><p class=\"op\">라인센서 · 스스로 달리는 코코낙타 · 안전안내 신호</p></div></div></div>\n</section>"
+},
+{
+"id": "p1",
+"title": "빛으로 여는 세계",
+"frags": 0,
+"body": "<section id=\"p1\" class=\"dv\" lang=\"ko\">\n<div class=\"panel\"><p class=\"chip\">1교시</p><h1>빛으로 여는 세계</h1><p class=\"ds\">세계의 국기를 알아보고 코코보드 LED로 표현해요</p></div>\n<img class=\"boy\" src=\"assets/b.png\" alt=\"노트북에서 로켓이 날아오르는 그림\"  style=\"width:560px;height:436px;object-fit:contain\">\n</section>",
+"sec": "1교시: 국기 퀴즈, 피지컬 컴퓨팅, 코코보드 LED 태극기"
+},
+{
+"id": "flag-1",
+"title": "국기 맞추기 1라운드",
+"frags": 6,
+"body": "<section id=\"flag-1\" class=\"c\" lang=\"ko\">\n<div class=\"hd\"><div class=\"tb\"><h2>국기 맞추기 1라운드</h2><div class=\"pills\"><p class=\"pill quiz\">웹앱 퀴즈</p><p class=\"pill per\">1교시</p></div></div></div>\n<div class=\"flags\"><div class=\"flag\"><img src=\"assets/flag-3cdb5514.png\" alt=\"1번 국기\" style=\"width:400px;height:250px;object-fit:contain\"><div class=\"fl\"><p class=\"n\">1</p><p class=\"ans fragment\">프랑스</p></div></div><div class=\"flag\"><img src=\"assets/flag-1fe79783.png\" alt=\"2번 국기\" style=\"width:400px;height:250px;object-fit:contain\"><div class=\"fl\"><p class=\"n\">2</p><p class=\"ans fragment\">일본</p></div></div><div class=\"flag\"><img src=\"assets/flag-72dc2d24.png\" alt=\"3번 국기\" style=\"width:400px;height:250px;object-fit:contain\"><div class=\"fl\"><p class=\"n\">3</p><p class=\"ans fragment\">브라질</p></div></div><div class=\"flag\"><img src=\"assets/flag-ff260cf0.png\" alt=\"4번 국기\" style=\"width:400px;height:250px;object-fit:contain\"><div class=\"fl\"><p class=\"n\">4</p><p class=\"ans fragment\">캐나다</p></div></div><div class=\"flag\"><img src=\"assets/flag-c3354d64.png\" alt=\"5번 국기\" style=\"width:400px;height:250px;object-fit:contain\"><div class=\"fl\"><p class=\"n\">5</p><p class=\"ans fragment\">독일</p></div></div><div class=\"flag\"><img src=\"assets/flag-f7e27692.png\" alt=\"6번 국기\" style=\"width:400px;height:250px;object-fit:contain\"><div class=\"fl\"><p class=\"n\">6</p><p class=\"ans fragment\">영국</p></div></div></div>\n</section>"
+},
+{
+"id": "flag-2",
+"title": "국기 맞추기 2라운드",
+"frags": 6,
+"body": "<section id=\"flag-2\" class=\"c\" lang=\"ko\">\n<div class=\"hd\"><div class=\"tb\"><h2>국기 맞추기 2라운드</h2><div class=\"pills\"><p class=\"pill quiz\">웹앱 퀴즈</p><p class=\"pill per\">1교시</p></div></div></div>\n<div class=\"flags\"><div class=\"flag\"><img src=\"assets/flag-be7e366d.png\" alt=\"1번 국기\" style=\"width:400px;height:250px;object-fit:contain\"><div class=\"fl\"><p class=\"n\">1</p><p class=\"ans fragment\">네팔</p></div></div><div class=\"flag\"><img src=\"assets/flag-1dd56d84.png\" alt=\"2번 국기\" style=\"width:400px;height:250px;object-fit:contain\"><div class=\"fl\"><p class=\"n\">2</p><p class=\"ans fragment\">부탄</p></div></div><div class=\"flag\"><img src=\"assets/flag-14f4c259.png\" alt=\"3번 국기\" style=\"width:400px;height:250px;object-fit:contain\"><div class=\"fl\"><p class=\"n\">3</p><p class=\"ans fragment\">멕시코</p></div></div><div class=\"flag\"><img src=\"assets/flag-800b3d91.png\" alt=\"4번 국기\" style=\"width:400px;height:250px;object-fit:contain\"><div class=\"fl\"><p class=\"n\">4</p><p class=\"ans fragment\">아일랜드</p></div></div><div class=\"flag\"><img src=\"assets/flag-1d3317aa.png\" alt=\"5번 국기\" style=\"width:400px;height:250px;object-fit:contain\"><div class=\"fl\"><p class=\"n\">5</p><p class=\"ans fragment\">코트디부아르</p></div></div><div class=\"flag\"><img src=\"assets/flag-101e67d1.png\" alt=\"6번 국기\" style=\"width:400px;height:250px;object-fit:contain\"><div class=\"fl\"><p class=\"n\">6</p><p class=\"ans fragment\">스페인</p></div></div></div>\n</section>"
+},
+{
+"id": "lens",
+"title": "모르는 국기는 구글 렌즈로",
+"frags": 0,
+"body": "<section id=\"lens\" class=\"c\" lang=\"ko\">\n<div class=\"hd\"><div class=\"tb\"><h2>모르는 국기는 구글 렌즈로</h2><div class=\"pills\"><p class=\"pill link\">웹앱 활동</p><p class=\"pill per\">1교시</p></div></div></div>\n<p class=\"sub\">글자를 몰라도 <span class=\"b\">사진으로 검색</span>할 수 있어요</p>\n<div class=\"grid big c38\" style=\"grid-template-columns:repeat(3,1fr)\"><div class=\"card \"><h3>컴퓨터에서</h3><p class=\"ct\">크롬에서 사진을 오른쪽<br>클릭하고 <b>Google 렌즈로<br>검색</b>을 눌러요</p></div><div class=\"card \"><h3>휴대폰에서</h3><p class=\"ct\">구글 앱 검색창의 <b>카메라<br>아이콘</b>을 누르고 사진을<br>찍거나 골라요</p></div><div class=\"card hi\"><h3>찾은 뒤에는</h3><p class=\"ct\">나라 이름을 한 번 더<br>검색해서 맞는지 확인해요</p></div></div>\n</section>"
+},
+{
+"id": "lens-quiz",
+"title": "렌즈로 찾아라!",
+"frags": 3,
+"body": "<section id=\"lens-quiz\" class=\"c\" lang=\"ko\">\n<div class=\"hd\"><div class=\"tb\"><h2>렌즈로 찾아라!</h2><div class=\"pills\"><p class=\"pill quiz\">웹앱 퀴즈</p><p class=\"pill per\">1교시</p></div></div></div>\n<p class=\"sub\">이 국기는 <span class=\"p\">어느 나라</span> 국기일까요?</p>\n<div class=\"flags three\"><div class=\"flag\"><img src=\"assets/flag-648503b0.png\" alt=\"1번 국기\" style=\"width:500px;height:330px;object-fit:contain\"><div class=\"fl\"><p class=\"n\">1</p><p class=\"ans fragment\">카자흐스탄</p></div></div><div class=\"flag\"><img src=\"assets/flag-0fba4744.png\" alt=\"2번 국기\" style=\"width:500px;height:330px;object-fit:contain\"><div class=\"fl\"><p class=\"n\">2</p><p class=\"ans fragment\">케냐</p></div></div><div class=\"flag\"><img src=\"assets/flag-dda9921a.png\" alt=\"3번 국기\" style=\"width:500px;height:330px;object-fit:contain\"><div class=\"fl\"><p class=\"n\">3</p><p class=\"ans fragment\">가나</p></div></div></div>\n</section>"
+},
+{
+"id": "flag-say",
+"title": "국기는 무엇을 말하고 있을까?",
+"frags": 0,
+"body": "<section id=\"flag-say\" class=\"c\" lang=\"ko\">\n<div class=\"hd\"><div class=\"tb\"><h2>국기는 무엇을 말하고 있을까?</h2><div class=\"pills\"><p class=\"pill per\">1교시</p></div></div></div>\n<p class=\"sub\">국기는 <span class=\"p\">나라의 생각</span>과 <span class=\"b\">꿈</span>을 담아서 만들어졌어요!</p>\n<div class=\"fig\"><img src=\"assets/c1-10.jpg\" alt=\"여러 나라 국기와 국기에 담긴 것들\" style=\"width:1792px;height:697px;object-fit:contain\"></div>\n</section>"
+},
+{
+"id": "mean-quiz",
+"title": "국기에 담긴 뜻, 먼저 맞혀 봐요",
+"frags": 4,
+"body": "<section id=\"mean-quiz\" class=\"c\" lang=\"ko\">\n<div class=\"hd\"><div class=\"tb\"><h2>국기에 담긴 뜻, 먼저 맞혀 봐요</h2><div class=\"pills\"><p class=\"pill quiz\">웹앱 퀴즈</p><p class=\"pill per\">1교시</p></div></div></div>\n<div class=\"rows\"><div class=\"row\"><p class=\"n\">1</p><div class=\"q\"><h3>프랑스 국기의 세 가지 색이 뜻하는 것은?</h3><p class=\"op\">자유·평등·박애 / 산·바다·하늘 / 봄·여름·가을</p></div><p class=\"ans fragment\">자유·평등·박애</p></div><div class=\"row\"><p class=\"n\">2</p><div class=\"q\"><h3>부탄 국기에 그려진 동물은?</h3><p class=\"op\">독수리 / 사자 / 용</p></div><p class=\"ans fragment\">용</p></div><div class=\"row\"><p class=\"n\">3</p><div class=\"q\"><h3>아일랜드와 코트디부아르는 색이 같으니 뜻도 같다</h3><p class=\"op\">O / X</p></div><p class=\"ans fragment\">X</p></div><div class=\"row\"><p class=\"n\">4</p><div class=\"q\"><h3>네모가 아닌 국기를 쓰는 나라는?</h3><p class=\"op\">네팔 / 멕시코 / 부탄</p></div><p class=\"ans fragment\">네팔</p></div></div>\n</section>"
+},
+{
+"id": "mean-fr",
+"title": "국기의 의미: 프랑스",
+"frags": 0,
+"body": "<section id=\"mean-fr\" class=\"c\" lang=\"ko\">\n<div class=\"hd\"><div class=\"tb\"><h2>국기의 의미: 프랑스</h2><div class=\"pills\"><p class=\"pill per\">1교시</p></div></div></div>\n<p class=\"sub\">프랑스 국기에는 <span class=\"p\">자유, 평등, 박애</span>를 색깔로 표현했어요!</p>\n<div class=\"fig\"><img src=\"assets/c1-11.jpg\" alt=\"프랑스 국기: 자유, 평등, 박애\" style=\"width:1792px;height:672px;object-fit:contain\"></div>\n</section>"
+},
+{
+"id": "mean-bt",
+"title": "국기의 의미: 부탄, 멕시코",
+"frags": 0,
+"body": "<section id=\"mean-bt\" class=\"c\" lang=\"ko\">\n<div class=\"hd\"><div class=\"tb\"><h2>국기의 의미: 부탄, 멕시코</h2><div class=\"pills\"><p class=\"pill per\">1교시</p></div></div></div>\n<p class=\"sub\">부탄과 멕시코 국기에는 <span class=\"p\">그 나라 전설에 나오는 동물</span>이 그려져 있어요!</p>\n<div class=\"fig\"><img src=\"assets/c1-12.jpg\" alt=\"부탄과 멕시코 국기의 의미\" style=\"width:1792px;height:593px;object-fit:contain\"></div>\n</section>"
+},
+{
+"id": "mean-ie",
+"title": "국기의 의미: 아일랜드, 코트디부아르",
+"frags": 0,
+"body": "<section id=\"mean-ie\" class=\"c\" lang=\"ko\">\n<div class=\"hd\"><div class=\"tb\"><h2>국기의 의미: 아일랜드, 코트디부아르</h2><div class=\"pills\"><p class=\"pill per\">1교시</p></div></div></div>\n<p class=\"sub\">아일랜드와 코트디부아르 국기는 같은 색을 사용하지만<br><span class=\"p\">각 색이 나타내는 뜻은 서로 달라요!</span></p>\n<div class=\"fig\"><img src=\"assets/c1-13.jpg\" alt=\"아일랜드와 코트디부아르 국기의 의미\" style=\"width:1792px;height:503px;object-fit:contain\"></div>\n</section>"
+},
+{
+"id": "mean-np",
+"title": "국기의 의미: 네팔",
+"frags": 0,
+"body": "<section id=\"mean-np\" class=\"c\" lang=\"ko\">\n<div class=\"hd\"><div class=\"tb\"><h2>국기의 의미: 네팔</h2><div class=\"pills\"><p class=\"pill per\">1교시</p></div></div></div>\n<p class=\"sub\">네팔 국기는 <span class=\"p\">세계에서 유일</span>하게 직사각형이 아닌<br><span class=\"b\">깃발 형태의 국기</span>를 사용해요!</p>\n<div class=\"fig\"><img src=\"assets/c1-14.jpg\" alt=\"네팔 국기의 의미\" style=\"width:1637px;height:718px;object-fit:contain\"></div>\n</section>"
+},
+{
+"id": "mean-kr",
+"title": "국기의 의미: 대한민국",
+"frags": 0,
+"body": "<section id=\"mean-kr\" class=\"c\" lang=\"ko\">\n<div class=\"hd\"><div class=\"tb\"><h2>국기의 의미: 대한민국</h2><div class=\"pills\"><p class=\"pill per\">1교시</p></div></div></div>\n<p class=\"sub\">우리나라 국기 <span class=\"p\">‘태극기’</span>에 대해서 알아볼까요?<br>태극기는 가운데 <span class=\"b\">태극 문양</span>과 <span class=\"b\">네 개의 괘(건, 곤, 감, 리)</span>로 이루어져 있어요!</p>\n<div class=\"fig\"><img src=\"assets/c1-15.jpg\" alt=\"태극기의 태극 문양과 건곤감리\" style=\"width:1792px;height:683px;object-fit:contain\"></div>\n</section>"
+},
+{
+"id": "when-quiz",
+"title": "국기는 언제부터 썼을까?",
+"frags": 3,
+"body": "<section id=\"when-quiz\" class=\"c\" lang=\"ko\">\n<div class=\"hd\"><div class=\"tb\"><h2>국기는 언제부터 썼을까?</h2><div class=\"pills\"><p class=\"pill quiz\">웹앱 퀴즈</p><p class=\"pill per\">1교시</p></div></div></div>\n<div class=\"rows few\"><div class=\"row\"><p class=\"n\">1</p><div class=\"q\"><h3>지금까지 이어 쓰는 국기 중 가장 오래된 것으로 꼽히는 나라는?</h3><p class=\"op\">영국 / 덴마크 / 일본</p></div><p class=\"ans fragment\">덴마크</p></div><div class=\"row\"><p class=\"n\">2</p><div class=\"q\"><h3>태극기가 우리나라 국기로 정해진 해는?</h3><p class=\"op\">1883년 / 1919년 / 1948년</p></div><p class=\"ans fragment\">1883년</p></div><div class=\"row\"><p class=\"n\">3</p><div class=\"q\"><h3>1882년, 우리나라에 국기가 필요했던 까닭은?</h3><p class=\"op\">올림픽에 나가려고 / 다른 나라와 조약을 맺으려고</p></div><p class=\"ans fragment\">조약을 맺으려고</p></div></div>\n</section>"
+},
+{
+"id": "when-line",
+"title": "나라마다 다른 국기의 생일",
+"frags": 0,
+"body": "<section id=\"when-line\" class=\"c\" lang=\"ko\">\n<div class=\"hd\"><div class=\"tb\"><h2>나라마다 다른 국기의 생일</h2><div class=\"pills\"><p class=\"pill per\">1교시</p></div></div></div>\n<p class=\"sub\">나라에 <span class=\"p\">큰 변화</span>가 생기면 국기도 새로 만들어져요</p>\n<div class=\"tline\"><div class=\"tcol\"><img src=\"assets/flag-302aac6a.png\" alt=\"덴마크 국기\" style=\"width:300px;height:200px;object-fit:contain\"><p class=\"yr\">1219년 전설</p><h3>덴마크</h3><p class=\"ct\">가장 오래 이어 쓴<br>국기로 꼽혀요</p></div><div class=\"tcol\"><img src=\"assets/flag-3cdb5514.png\" alt=\"프랑스 국기\" style=\"width:300px;height:200px;object-fit:contain\"><p class=\"yr\">1794년</p><h3>프랑스</h3><p class=\"ct\">혁명 뒤에 세 가지 색<br>깃발을 정했어요</p></div><div class=\"tcol\"><img src=\"assets/flag-2e245c7c.png\" alt=\"대한민국 국기\" style=\"width:300px;height:200px;object-fit:contain\"><p class=\"yr\">1883년</p><h3>대한민국</h3><p class=\"ct\">고종이 태극기를<br>국기로 정했어요</p></div><div class=\"tcol\"><img src=\"assets/flag-be7e366d.png\" alt=\"네팔 국기\" style=\"width:300px;height:200px;object-fit:contain\"><p class=\"yr\">1962년</p><h3>네팔</h3><p class=\"ct\">지금 모양으로<br>다듬었어요</p></div><div class=\"tcol\"><img src=\"assets/flag-d5facf3f.png\" alt=\"남아프리카공화국 국기\" style=\"width:300px;height:200px;object-fit:contain\"><p class=\"yr\">1994년</p><h3>남아프리카공화국</h3><p class=\"ct\">인종 차별 정책이 끝나며<br>새로 만들었어요</p></div></div>\n</section>"
+},
+{
+"id": "pc",
+"title": "피지컬 컴퓨팅이란?",
+"frags": 0,
+"body": "<section id=\"pc\" class=\"c\" lang=\"ko\">\n<div class=\"hd\"><div class=\"tb\"><h2>피지컬 컴퓨팅이란?</h2><div class=\"pills\"><p class=\"pill wb\">워크북</p><p class=\"pill per\">1교시</p></div></div></div>\n<p class=\"sub\"><span class=\"b\">컴퓨터가 처리한 결과를</span><br><span class=\"b\">현실에서 직접</span> <span class=\"p\">빛, 소리, 움직임 등으로</span> <span class=\"b\">나타내는 기술</span>이에요<span class=\"b\">!</span></p>\n<div class=\"fig\"><img src=\"assets/c1-20.jpg\" alt=\"자동문으로 보는 피지컬 컴퓨팅의 네 단계\" style=\"width:1792px;height:667px;object-fit:contain\"></div>\n</section>"
+},
+{
+"id": "io",
+"title": "입력, 처리, 출력",
+"frags": 0,
+"body": "<section id=\"io\" class=\"c\" lang=\"ko\">\n<div class=\"hd\"><div class=\"tb\"><h2>입력, 처리, 출력</h2><div class=\"pills\"><p class=\"pill per\">1교시</p></div></div></div>\n<p class=\"sub\">로봇도 사람처럼 <span class=\"p\">느끼고</span>, 생각하고, <span class=\"b\">움직여요</span></p>\n<div class=\"grid big c38\" style=\"grid-template-columns:repeat(3,1fr)\"><div class=\"card in\"><h3>입력</h3><p class=\"ct\">사람의 <b>눈, 귀, 피부</b><br><br>로봇의 <b>센서</b>와 버튼<br><br>바깥 상황을 알아채요</p></div><div class=\"card \"><h3>처리</h3><p class=\"ct\">사람의 <b>뇌</b><br><br>로봇의 <b>컴퓨터와 코드</b><br><br>어떻게 할지 정해요</p></div><div class=\"card out\"><h3>출력</h3><p class=\"ct\">사람의 <b>근육, 목소리</b><br><br>로봇의 <b>액추에이터</b><br><br>빛, 소리, 움직임으로<br>나타내요</p></div></div>\n</section>"
+},
+{
+"id": "io-quiz",
+"title": "입력일까, 출력일까?",
+"frags": 10,
+"body": "<section id=\"io-quiz\" class=\"c\" lang=\"ko\">\n<div class=\"hd\"><div class=\"tb\"><h2>입력일까, 출력일까?</h2><div class=\"pills\"><p class=\"pill quiz\">웹앱 퀴즈</p><p class=\"pill per\">1교시</p></div></div></div>\n<p class=\"sub\">컴퓨터에게 <span class=\"p\">알려 주면 입력</span>, 컴퓨터가 <span class=\"b\">보여 주면 출력</span></p>\n<div class=\"grid tiles\" style=\"grid-template-columns:repeat(5,1fr)\"><div class=\"card\"><h3>키보드</h3><p class=\"ans fragment in\">입력</p></div><div class=\"card\"><h3>스피커</h3><p class=\"ans fragment out\">출력</p></div><div class=\"card\"><h3>마이크</h3><p class=\"ans fragment in\">입력</p></div><div class=\"card\"><h3>모니터</h3><p class=\"ans fragment out\">출력</p></div><div class=\"card\"><h3>카메라</h3><p class=\"ans fragment in\">입력</p></div><div class=\"card\"><h3>프린터</h3><p class=\"ans fragment out\">출력</p></div><div class=\"card\"><h3>마우스</h3><p class=\"ans fragment in\">입력</p></div><div class=\"card\"><h3>LED 전구</h3><p class=\"ans fragment out\">출력</p></div><div class=\"card\"><h3>온도 센서</h3><p class=\"ans fragment in\">입력</p></div><div class=\"card\"><h3>선풍기 모터</h3><p class=\"ans fragment out\">출력</p></div></div>\n</section>"
+},
+{
+"id": "board",
+"title": "코코보드 알아보기",
+"frags": 0,
+"body": "<section id=\"board\" class=\"c\" lang=\"ko\">\n<div class=\"hd\"><div class=\"tb\"><h2>코코보드 알아보기</h2><div class=\"pills\"><p class=\"pill wb\">워크북</p><p class=\"pill per\">1교시</p></div></div></div>\n<p class=\"sub\"><span class=\"b\">코코보드의 다양한 </span><span class=\"p\">센서</span><span class=\"b\">와 액추에이터 이름을 알아봐요!</span></p>\n<div class=\"fig\"><img src=\"assets/c1-22.jpg\" alt=\"코코보드 앞면과 뒷면의 센서와 액추에이터\" style=\"width:1792px;height:771px;object-fit:contain\"></div>\n</section>"
+},
+{
+"id": "board-quiz",
+"title": "코코보드 부품 나누기",
+"frags": 4,
+"body": "<section id=\"board-quiz\" class=\"c\" lang=\"ko\">\n<div class=\"hd\"><div class=\"tb\"><h2>코코보드 부품 나누기</h2><div class=\"pills\"><p class=\"pill quiz\">웹앱 퀴즈</p><p class=\"pill per\">1교시</p></div></div></div>\n<div class=\"rows\"><div class=\"row\"><p class=\"n\">1</p><div class=\"q\"><h3>빛 센서 · 소리 센서 · 기울기 센서</h3><p class=\"op\">센서 / 액추에이터</p></div><p class=\"ans fragment\">센서 (입력)</p></div><div class=\"row\"><p class=\"n\">2</p><div class=\"q\"><h3>5×5 RGB LED</h3><p class=\"op\">센서 / 액추에이터</p></div><p class=\"ans fragment\">액추에이터 (출력)</p></div><div class=\"row\"><p class=\"n\">3</p><div class=\"q\"><h3>버튼 A, 버튼 B</h3><p class=\"op\">입력 / 출력</p></div><p class=\"ans fragment\">입력</p></div><div class=\"row\"><p class=\"n\">4</p><div class=\"q\"><h3>부저와 서보모터</h3><p class=\"op\">센서 / 액추에이터</p></div><p class=\"ans fragment\">액추에이터 (출력)</p></div></div>\n</section>"
+},
+{
+"id": "safe",
+"title": "수업 교구 사용 시 주의사항",
+"frags": 0,
+"body": "<section id=\"safe\" class=\"c\" lang=\"ko\">\n<div class=\"hd\"><div class=\"tb\"><h2>수업 교구 사용 시 주의사항</h2><div class=\"pills\"><p class=\"pill per\">1교시</p></div></div></div>\n<div class=\"grid big c38\" style=\"grid-template-columns:repeat(3,1fr)\"><div class=\"card \"><h3>손 조심!</h3><p class=\"ct\">교구를 쓸 때 손을 다치지<br>않게 주의해요</p></div><div class=\"card \"><h3>정리는 철저히!</h3><p class=\"ct\">쓴 뒤에는 제자리에 두고<br>부품을 잃어버리지 않아요</p></div><div class=\"card \"><h3>발열 주의!</h3><p class=\"ct\">노트북이나 기기가<br>뜨거우면 선생님께 말해요</p></div></div><div class=\"mid\"><img src=\"assets/e.png\" alt=\"전구를 들고 설명하는 사람\" style=\"width:640px;height:334px;object-fit:contain\"></div>\n</section>"
+},
+{
+"id": "run",
+"title": "비트블록 AI 실행하기",
+"frags": 0,
+"body": "<section id=\"run\" class=\"c\" lang=\"ko\">\n<div class=\"hd\"><div class=\"tb\"><h2>비트블록 AI 실행하기</h2><div class=\"pills\"><p class=\"pill do\">실습</p><p class=\"pill per\">1교시</p></div></div></div>\n<p class=\"sub\"><span class=\"b\">바탕화면에서 먼저 </span><span class=\"p\">Scratch Link </span><span class=\"b\">실행 후 비트블록AI를 실행해요!</span></p>\n<div class=\"fig\"><img src=\"assets/c1-23.jpg\" alt=\"스크래치 링크와 비트블록AI 실행 순서\" style=\"width:1792px;height:651px;object-fit:contain\"></div>\n</section>"
+},
+{
+"id": "area",
+"title": "비트블록 AI 알아보기",
+"frags": 0,
+"body": "<section id=\"area\" class=\"c\" lang=\"ko\">\n<div class=\"hd\"><div class=\"tb\"><h2>비트블록 AI 알아보기</h2><div class=\"pills\"><p class=\"pill per\">1교시</p></div></div></div>\n<p class=\"sub\">코코보드를 실행할 수 있는 비트블록AI를 알아보아요!</p>\n<div class=\"fig\"><img src=\"assets/c1-24.jpg\" alt=\"비트블록AI 화면 구성\" style=\"width:1413px;height:774px;object-fit:contain\"></div>\n</section>"
+},
+{
+"id": "power",
+"title": "코코보드 전원 켜기",
+"frags": 0,
+"body": "<section id=\"power\" class=\"c\" lang=\"ko\">\n<div class=\"hd\"><div class=\"tb\"><h2>코코보드 전원 켜기</h2><div class=\"pills\"><p class=\"pill do\">실습</p><p class=\"pill per\">1교시</p></div></div></div>\n<div class=\"fig\"><img src=\"assets/c1-27.jpg\" alt=\"코코보드 전원 켜는 두 가지 방법\" style=\"width:1792px;height:777px;object-fit:contain\"></div>\n</section>"
+},
+{
+"id": "conn-1",
+"title": "코코보드 연결하기",
+"frags": 0,
+"body": "<section id=\"conn-1\" class=\"c\" lang=\"ko\">\n<div class=\"hd\"><div class=\"tb\"><h2>코코보드 연결하기</h2><div class=\"pills\"><p class=\"pill do\">실습</p><p class=\"pill per\">1교시</p></div></div></div>\n<p class=\"sub\">확장 기능에서 코코보드를 선택해요</p>\n<div class=\"fig\"><img src=\"assets/c1-28.jpg\" alt=\"확장 기능에서 코코보드 선택하기\" style=\"width:1692px;height:774px;object-fit:contain\"></div>\n</section>"
+},
+{
+"id": "conn-2",
+"title": "코코보드 연결하기",
+"frags": 0,
+"body": "<section id=\"conn-2\" class=\"c\" lang=\"ko\">\n<div class=\"hd\"><div class=\"tb\"><h2>코코보드 연결하기</h2><div class=\"pills\"><p class=\"pill do\">실습</p><p class=\"pill link\">웹앱 활동</p><p class=\"pill per\">1교시</p></div></div></div>\n<p class=\"sub\">블루투스로 코코보드를 비트블록AI에 연결해요</p>\n<div class=\"fig\"><img src=\"assets/c1-29.jpg\" alt=\"기기번호를 확인하고 연결하기\" style=\"width:1792px;height:637px;object-fit:contain\"></div>\n</section>"
+},
+{
+"id": "rgb",
+"title": "RGB LED가 뭐예요?",
+"frags": 1,
+"body": "<section id=\"rgb\" class=\"c\" lang=\"ko\">\n<div class=\"hd\"><div class=\"tb\"><h2>RGB LED가 뭐예요?</h2><div class=\"pills\"><p class=\"pill quiz\">웹앱 퀴즈</p><p class=\"pill link\">웹앱 활동</p><p class=\"pill per\">1교시</p></div></div></div>\n<p class=\"sub\">빨강, 초록, 파랑 빛이 겹친 <span class=\"p\">물음표 칸</span>은 무슨 색일까요?</p>\n<div class=\"two\" style=\"width:1700px\"><div style=\"position:relative;width:660px;height:640px;flex-shrink:0\"><svg xmlns=\"http://www.w3.org/2000/svg\" width=\"660\" height=\"640\" viewBox=\"0 0 660 640\" style=\"position:absolute;left:0;top:0;width:660px;height:640px\"><rect width=\"660\" height=\"640\" rx=\"28\" fill=\"#0B2239\"/><circle cx=\"330\" cy=\"215\" r=\"190\" fill=\"#FF0000\"/><circle cx=\"210\" cy=\"423\" r=\"190\" fill=\"#00FF00\"/><circle cx=\"450\" cy=\"423\" r=\"190\" fill=\"#0000FF\"/><text x=\"330\" y=\"130\" text-anchor=\"middle\" font-size=\"42\" font-weight=\"800\" fill=\"#FFFFFF\" font-family=\"Nanum Gothic, Arial, sans-serif\">빨강</text><text x=\"135\" y=\"490\" text-anchor=\"middle\" font-size=\"42\" font-weight=\"800\" fill=\"#0B2239\" font-family=\"Nanum Gothic, Arial, sans-serif\">초록</text><text x=\"525\" y=\"490\" text-anchor=\"middle\" font-size=\"42\" font-weight=\"800\" fill=\"#FFFFFF\" font-family=\"Nanum Gothic, Arial, sans-serif\">파랑</text><path d=\"M397.6 392.6A190 190 0 0 1 142.4 245.4A190 190 0 0 1 397.6 392.6Z\" fill=\"#44546A\" stroke=\"#FEFEFE\" stroke-width=\"4\"/><path d=\"M517.6 245.4A190 190 0 0 1 262.4 392.6A190 190 0 0 1 517.6 245.4Z\" fill=\"#44546A\" stroke=\"#FEFEFE\" stroke-width=\"4\"/><path d=\"M330.0 275.7A190 190 0 0 1 330.0 570.3A190 190 0 0 1 330.0 275.7Z\" fill=\"#44546A\" stroke=\"#FEFEFE\" stroke-width=\"4\"/><path d=\"M330.0 275.7A190 190 0 0 1 397.6 392.6A190 190 0 0 1 262.4 392.6A190 190 0 0 1 330.0 275.7Z\" fill=\"#44546A\" stroke=\"#FEFEFE\" stroke-width=\"4\"/><text x=\"222\" y=\"300\" text-anchor=\"middle\" font-size=\"44\" font-weight=\"800\" fill=\"#FEFEFE\" font-family=\"Nanum Gothic, Arial, sans-serif\">?</text><text x=\"438\" y=\"300\" text-anchor=\"middle\" font-size=\"44\" font-weight=\"800\" fill=\"#FEFEFE\" font-family=\"Nanum Gothic, Arial, sans-serif\">?</text><text x=\"330\" y=\"492\" text-anchor=\"middle\" font-size=\"44\" font-weight=\"800\" fill=\"#FEFEFE\" font-family=\"Nanum Gothic, Arial, sans-serif\">?</text><text x=\"330\" y=\"372\" text-anchor=\"middle\" font-size=\"44\" font-weight=\"800\" fill=\"#FEFEFE\" font-family=\"Nanum Gothic, Arial, sans-serif\">?</text></svg><div class=\"fragment\" style=\"position:absolute;left:0;top:0;width:660px;height:640px\"><svg xmlns=\"http://www.w3.org/2000/svg\" width=\"660\" height=\"640\" viewBox=\"0 0 660 640\" style=\"position:absolute;left:0;top:0;width:660px;height:640px\"><path d=\"M397.6 392.6A190 190 0 0 1 142.4 245.4A190 190 0 0 1 397.6 392.6Z\" fill=\"#FFFF00\" stroke=\"#FEFEFE\" stroke-width=\"4\"/><path d=\"M517.6 245.4A190 190 0 0 1 262.4 392.6A190 190 0 0 1 517.6 245.4Z\" fill=\"#FF00FF\" stroke=\"#FEFEFE\" stroke-width=\"4\"/><path d=\"M330.0 275.7A190 190 0 0 1 330.0 570.3A190 190 0 0 1 330.0 275.7Z\" fill=\"#00FFFF\" stroke=\"#FEFEFE\" stroke-width=\"4\"/><path d=\"M330.0 275.7A190 190 0 0 1 397.6 392.6A190 190 0 0 1 262.4 392.6A190 190 0 0 1 330.0 275.7Z\" fill=\"#FFFFFF\" stroke=\"#FEFEFE\" stroke-width=\"4\"/><text x=\"222\" y=\"300\" text-anchor=\"middle\" font-size=\"36\" font-weight=\"800\" fill=\"#0B2239\" font-family=\"Nanum Gothic, Arial, sans-serif\">노랑</text><text x=\"438\" y=\"300\" text-anchor=\"middle\" font-size=\"36\" font-weight=\"800\" fill=\"#0B2239\" font-family=\"Nanum Gothic, Arial, sans-serif\">자홍</text><text x=\"330\" y=\"492\" text-anchor=\"middle\" font-size=\"36\" font-weight=\"800\" fill=\"#0B2239\" font-family=\"Nanum Gothic, Arial, sans-serif\">청록</text><text x=\"330\" y=\"372\" text-anchor=\"middle\" font-size=\"36\" font-weight=\"800\" fill=\"#0B2239\" font-family=\"Nanum Gothic, Arial, sans-serif\">하양</text></svg></div></div><div class=\"lst\"><div class=\"li\"><h3>LED</h3><p>전기가 흐르면 빛을 내는 작은 부품</p></div><div class=\"li\"><h3>RGB</h3><p><b>R</b>ed 빨강 · <b>G</b>reen 초록 · <b>B</b>lue 파랑</p></div><div class=\"li hi\"><h3>한 칸으로 여러 색을 내요</h3><p>세 빛의 밝기를 바꾸고 섞어서 색을 만들어요</p></div><p class=\"btn\" style=\"text-align:center;font-size:42px;padding:24px 30px\"><a href=\"https://phet.colorado.edu/ko/simulations/color-vision\">빛의 혼합 실험하기</a></p></div></div>\n</section>"
+},
+{
+"id": "disp",
+"title": "디스플레이 블록 알아보기",
+"frags": 0,
+"body": "<section id=\"disp\" class=\"c\" lang=\"ko\">\n<div class=\"hd\"><div class=\"tb\"><h2>디스플레이 블록 알아보기</h2><div class=\"pills\"><p class=\"pill do\">실습</p><p class=\"pill per\">1교시</p></div></div></div>\n<p class=\"sub\">5x5 RGB LED 도트 매트릭스를 알아보고 코딩해봐요!</p>\n<div class=\"fig\"><img src=\"assets/c1-32.jpg\" alt=\"디스플레이 블록의 모양과 색깔 바꾸기\" style=\"width:1792px;height:712px;object-fit:contain\"></div>\n</section>"
+},
+{
+"id": "tae-1",
+"title": "LED로 반짝이는 ‘태극기’",
+"frags": 0,
+"body": "<section id=\"tae-1\" class=\"c\" lang=\"ko\">\n<div class=\"hd\"><div class=\"tb\"><h2>LED로 반짝이는 ‘태극기’</h2><div class=\"pills\"><p class=\"pill do\">실습</p><p class=\"pill link\">웹앱 활동</p><p class=\"pill wb\">워크북</p><p class=\"pill per\">1교시</p></div></div></div>\n<p class=\"sub\">팀원들과 함께 협력해서, 태극기의 <span class=\"b\">건</span>·<span class=\"b\">곤</span>·<span class=\"b\">감</span>·<span class=\"p\">리</span>를 LED로 표현하고<br>멋진 태극기를 완성해볼까요?</p>\n<div class=\"fig\"><img src=\"assets/c1-35.jpg\" alt=\"태극기의 건곤감리 모양과 위치\" style=\"width:1782px;height:718px;object-fit:contain\"></div>\n</section>"
+},
+{
+"id": "tae-2",
+"title": "LED로 반짝이는 ‘태극기’",
+"frags": 0,
+"body": "<section id=\"tae-2\" class=\"c\" lang=\"ko\">\n<div class=\"hd\"><div class=\"tb\"><h2>LED로 반짝이는 ‘태극기’</h2><div class=\"pills\"><p class=\"pill do\">실습</p><p class=\"pill per\">1교시</p></div></div></div>\n<p class=\"sub\">태극기의 <span class=\"b\">건</span>·<span class=\"b\">곤</span>·<span class=\"b\">감</span>·<span class=\"p\">리</span>를 표현한 LED가 잘 완성됐는지 확인해보세요!</p>\n<div class=\"fig\"><img src=\"assets/c1-36.jpg\" alt=\"건과 곤의 LED 모양\" style=\"width:1720px;height:774px;object-fit:contain\"></div>\n</section>"
+},
+{
+"id": "tae-3",
+"title": "LED로 반짝이는 ‘태극기’",
+"frags": 0,
+"body": "<section id=\"tae-3\" class=\"c\" lang=\"ko\">\n<div class=\"hd\"><div class=\"tb\"><h2>LED로 반짝이는 ‘태극기’</h2><div class=\"pills\"><p class=\"pill do\">실습</p><p class=\"pill per\">1교시</p></div></div></div>\n<p class=\"sub\">태극기의 <span class=\"b\">건</span>·<span class=\"b\">곤</span>·<span class=\"b\">감</span>·<span class=\"p\">리</span>를 표현한 LED가 잘 완성됐는지 확인해보세요!</p>\n<div class=\"fig\"><img src=\"assets/c1-37.jpg\" alt=\"감과 리의 LED 모양\" style=\"width:1696px;height:774px;object-fit:contain\"></div>\n</section>"
+},
+{
+"id": "tae-4",
+"title": "LED로 반짝이는 ‘태극기’",
+"frags": 0,
+"body": "<section id=\"tae-4\" class=\"c\" lang=\"ko\">\n<div class=\"hd\"><div class=\"tb\"><h2>LED로 반짝이는 ‘태극기’</h2><div class=\"pills\"><p class=\"pill quiz\">웹앱 퀴즈</p><p class=\"pill do\">실습</p><p class=\"pill per\">1교시</p></div></div></div>\n<p class=\"sub\">‘A’버튼을 눌렀을 때, 태극기의 <span class=\"b\">건</span>·<span class=\"b\">곤</span>·<span class=\"b\">감</span>·<span class=\"p\">리</span>가 반짝이도록 코딩해 볼까요?</p>\n<div class=\"fig\"><img src=\"assets/c1-38.jpg\" alt=\"버튼 A를 누르면 반짝이는 코드의 빈칸\" style=\"width:1792px;height:657px;object-fit:contain\"></div>\n</section>"
+},
+{
+"id": "tae-5",
+"title": "LED로 반짝이는 ‘태극기’",
+"frags": 0,
+"body": "<section id=\"tae-5\" class=\"c\" lang=\"ko\">\n<div class=\"hd\"><div class=\"tb\"><h2>LED로 반짝이는 ‘태극기’</h2><div class=\"pills\"><p class=\"pill do\">실습</p><p class=\"pill per\">1교시</p></div></div></div>\n<p class=\"sub\">태극기의 <span class=\"b\">건</span>·<span class=\"b\">곤</span>·<span class=\"b\">감</span>·<span class=\"p\">리</span>가 반짝이는 완성된 코드를 확인하세요!</p>\n<div class=\"fig\"><img src=\"assets/c1-39.jpg\" alt=\"건곤감리가 반짝이는 완성 코드\" style=\"width:1792px;height:650px;object-fit:contain\"></div>\n</section>"
+},
+{
+"id": "world-1",
+"title": "미션! 다른 나라의 국기를 LED로 표현하기",
+"frags": 0,
+"body": "<section id=\"world-1\" class=\"c\" lang=\"ko\">\n<div class=\"hd\"><div class=\"tb\"><h2>미션! 다른 나라의 국기를 LED로 표현하기</h2><div class=\"pills\"><p class=\"pill do\">실습</p><p class=\"pill link\">웹앱 활동</p><p class=\"pill per\">1교시</p></div></div></div>\n<p class=\"sub\">LED를 활용해서 네팔 국기의<br><span class=\"p\">초승달</span>과 <span class=\"b\">히말라야 산</span>을 표현해볼까요?</p>\n<div class=\"fig\"><img src=\"assets/c1-45.jpg\" alt=\"네팔 국기의 초승달과 히말라야 산을 LED로 표현하기\" style=\"width:1792px;height:626px;object-fit:contain\"></div>\n</section>"
+},
+{
+"id": "wrap-1",
+"title": "1교시 정리",
+"frags": 3,
+"body": "<section id=\"wrap-1\" class=\"c\" lang=\"ko\">\n<div class=\"hd\"><div class=\"tb\"><h2>1교시 정리</h2><div class=\"pills\"><p class=\"pill quiz\">웹앱 퀴즈</p><p class=\"pill per\">1교시</p></div></div></div>\n<div class=\"rows few\"><div class=\"row\"><p class=\"n\">1</p><div class=\"q\"><h3>국기에는 그 나라가 중요하게 생각하는 ○○가 담겨 있다</h3></div><p class=\"ans fragment\">가치</p></div><div class=\"row\"><p class=\"n\">2</p><div class=\"q\"><h3>컴퓨터가 처리한 결과를 빛, 소리, 움직임으로 나타내는 기술은?</h3></div><p class=\"ans fragment\">피지컬 컴퓨팅</p></div><div class=\"row\"><p class=\"n\">3</p><div class=\"q\"><h3>코코보드의 LED는 입력 장치일까, 출력 장치일까?</h3></div><p class=\"ans fragment\">출력 장치</p></div></div>\n</section>"
+},
+{
+"id": "p2",
+"title": "AI로 만나는 글로벌 댄스 페스티벌!",
+"frags": 0,
+"body": "<section id=\"p2\" class=\"dv\" lang=\"ko\">\n<div class=\"panel\"><p class=\"chip\">2교시</p><h1>AI로 만나는<br>글로벌 댄스 페스티벌!</h1><p class=\"ds\">국기를 알아보는 AI를 만들어 댄서를 무대로 불러요</p></div>\n<img class=\"boy\" src=\"assets/b.png\" alt=\"노트북에서 로켓이 날아오르는 그림\"  style=\"width:560px;height:436px;object-fit:contain\">\n</section>",
+"sec": "2교시: 인공지능과 머신러닝, 국기 분류 모델, 춤추는 무대"
+},
+{
+"id": "dance-quiz",
+"title": "어느 나라 춤일까?",
+"frags": 3,
+"body": "<section id=\"dance-quiz\" class=\"c\" lang=\"ko\">\n<div class=\"hd\"><div class=\"tb\"><h2>어느 나라 춤일까?</h2><div class=\"pills\"><p class=\"pill quiz\">웹앱 퀴즈</p><p class=\"pill per\">2교시</p></div></div></div>\n<div class=\"rows few\"><div class=\"row\"><p class=\"n\">1</p><div class=\"q\"><h3>북소리에 맞춰 빠르고 신나게 추는 삼바</h3><p class=\"op\">브라질 / 러시아 / 스페인</p></div><p class=\"ans fragment\">브라질</p></div><div class=\"row\"><p class=\"n\">2</p><div class=\"q\"><h3>새처럼 가볍고 우아하게 움직이는 발레가 크게 발전한 나라는?</h3><p class=\"op\">브라질 / 러시아 / 스페인</p></div><p class=\"ans fragment\">러시아</p></div><div class=\"row\"><p class=\"n\">3</p><div class=\"q\"><h3>발을 구르며 기타 소리에 맞춰 추는 플라멩코</h3><p class=\"op\">브라질 / 러시아 / 스페인</p></div><p class=\"ans fragment\">스페인</p></div></div>\n</section>"
+},
+{
+"id": "samba",
+"title": "브라질의 ‘삼바’",
+"frags": 0,
+"body": "<section id=\"samba\" class=\"c\" lang=\"ko\">\n<div class=\"hd\"><div class=\"tb\"><h2>브라질의 ‘삼바’</h2><div class=\"pills\"><p class=\"pill per\">2교시</p></div></div></div>\n<p class=\"sub\">브라질의 <span class=\"p\">‘삼바’</span>는 <span class=\"b\">빠르고 리듬감 있는 춤</span>으로,<br>북소리에 맞춰 온몸을 흔들며 신나게 추는 춤이에요!</p>\n<div class=\"fig\"><img src=\"assets/c2-7.jpg\" alt=\"브라질의 삼바\" style=\"width:1792px;height:711px;object-fit:contain\"></div>\n<p class=\"vid\"><a href=\"https://www.youtube.com/shorts/oUTfud8PkrY\">춤 영상 보기</a></p>\n</section>"
+},
+{
+"id": "ballet",
+"title": "러시아의 ‘발레’",
+"frags": 0,
+"body": "<section id=\"ballet\" class=\"c\" lang=\"ko\">\n<div class=\"hd\"><div class=\"tb\"><h2>러시아의 ‘발레’</h2><div class=\"pills\"><p class=\"pill per\">2교시</p></div></div></div>\n<p class=\"sub\">러시아의 <span class=\"p\">‘발레’</span>는 <span class=\"b\">부드럽고 우아한 동작</span>으로,<br>음악에 맞춰 마치 새처럼 가볍게 움직이며 추는 아름다운 춤이에요!</p>\n<div class=\"fig\"><img src=\"assets/c2-8.jpg\" alt=\"러시아의 발레\" style=\"width:1757px;height:718px;object-fit:contain\"></div>\n<p class=\"vid\"><a href=\"https://www.youtube.com/shorts/AYO1PWXF1Rs\">춤 영상 보기</a></p>\n</section>"
+},
+{
+"id": "flam",
+"title": "스페인의 ‘플라멩코’",
+"frags": 0,
+"body": "<section id=\"flam\" class=\"c\" lang=\"ko\">\n<div class=\"hd\"><div class=\"tb\"><h2>스페인의 ‘플라멩코’</h2><div class=\"pills\"><p class=\"pill per\">2교시</p></div></div></div>\n<p class=\"sub\">스페인의 <span class=\"p\">‘플라멩코’</span>는 <span class=\"b\">강한 발 구르기와 손짓</span>으로,<br>기타 소리에 맞춰 열정적으로 감정을 표현하는 멋진 춤이에요!</p>\n<div class=\"fig\"><img src=\"assets/c2-9.jpg\" alt=\"스페인의 플라멩코\" style=\"width:1758px;height:718px;object-fit:contain\"></div>\n<p class=\"vid\"><a href=\"https://www.youtube.com/shorts/m5rFHbVmMSs\">춤 영상 보기</a></p>\n</section>"
+},
+{
+"id": "ox",
+"title": "도전! 인공지능 OX 게임",
+"frags": 3,
+"body": "<section id=\"ox\" class=\"c\" lang=\"ko\">\n<div class=\"hd\"><div class=\"tb\"><h2>도전! 인공지능 OX 게임</h2><div class=\"pills\"><p class=\"pill quiz\">웹앱 퀴즈</p><p class=\"pill per\">2교시</p></div></div></div>\n<div class=\"rows few\"><div class=\"row\"><p class=\"n\">1</p><div class=\"q\"><h3>인공지능은 항상 정답만 말한다</h3><p class=\"op\">O / X</p></div><p class=\"ans fragment\">X · 배운 내용으로 예측할 뿐이에요</p></div><div class=\"row\"><p class=\"n\">2</p><div class=\"q\"><h3>인공지능은 스스로 공부할 수 있다</h3><p class=\"op\">O / X</p></div><p class=\"ans fragment\">O · 스스로 공부하는 AI가 늘고 있어요</p></div><div class=\"row\"><p class=\"n\">3</p><div class=\"q\"><h3>인공지능에게 사람의 도움은 전혀 필요 없다</h3><p class=\"op\">O / X</p></div><p class=\"ans fragment\">X · 사람의 도움이 꼭 필요해요</p></div></div>\n</section>"
+},
+{
+"id": "ai-ml",
+"title": "인공지능과 머신러닝",
+"frags": 2,
+"body": "<section id=\"ai-ml\" class=\"c\" lang=\"ko\">\n<div class=\"hd\"><div class=\"tb\"><h2>인공지능과 머신러닝</h2><div class=\"pills\"><p class=\"pill quiz\">웹앱 퀴즈</p><p class=\"pill per\">2교시</p></div></div></div>\n<p class=\"sub\">초성을 보고 <span class=\"p\">빈칸</span>을 채워요</p>\n<div class=\"grid\" style=\"grid-template-columns:1fr 1fr\"><div class=\"card in\"><h3>인공지능이란?</h3><p class=\"def\">기계가 ( ㅅㄹ )의 지능을 모방하여<br>사람처럼 ( ㅅㄱ )하고 ( ㅍㄷ )하게<br>만드는 기술</p><p class=\"ans fragment\">사람 · 사고 · 판단</p></div><div class=\"card out\"><h3>머신러닝이란?</h3><p class=\"def\">( ㄷㅇㅌ )를 보고<br>스스로 ( ㄱㅊ )을 찾아<br>학습하는 기술</p><p class=\"ans fragment\">데이터 · 규칙</p></div></div>\n</section>"
+},
+{
+"id": "ml",
+"title": "인공지능의 학습방법 ‘머신러닝’이란?",
+"frags": 0,
+"body": "<section id=\"ml\" class=\"c\" lang=\"ko\">\n<div class=\"hd\"><div class=\"tb\"><h2>인공지능의 학습방법 ‘머신러닝’이란?</h2><div class=\"pills\"><p class=\"pill per\">2교시</p></div></div></div>\n<p class=\"sub\">인공지능은 많은 <span class=\"b\">데이터</span>를 보고 <span class=\"p\">스스로 규칙</span>을 찾아요!<br>이런 방법을 ‘머신러닝’이라고 해요!</p>\n<div class=\"fig\"><img src=\"assets/c2-24.jpg\" alt=\"머신러닝의 세 단계: 데이터 수집, 모델 생성, 예측\" style=\"width:1792px;height:677px;object-fit:contain\"></div>\n</section>"
+},
+{
+"id": "ml-fail",
+"title": "인공지능의 학습방법 ‘머신러닝’이란?",
+"frags": 0,
+"body": "<section id=\"ml-fail\" class=\"c\" lang=\"ko\">\n<div class=\"hd\"><div class=\"tb\"><h2>인공지능의 학습방법 ‘머신러닝’이란?</h2><div class=\"pills\"><p class=\"pill per\">2교시</p></div></div></div>\n<p class=\"sub\"><span class=\"p\">머신러닝</span>은 때때로 틀릴 수도 있어요!<br>하지만, 실수를 배우면서 다시 학습하고 점점 똑똑해져요!</p>\n<div class=\"fig\"><img src=\"assets/c2-25.jpg\" alt=\"강아지처럼 생긴 고양이 사진에서 예측이 실패하는 예\" style=\"width:1792px;height:668px;object-fit:contain\"></div>\n</section>"
+},
+{
+"id": "sensor",
+"title": "로봇의 센서: 사람의 감각과 짝짓기",
+"frags": 4,
+"body": "<section id=\"sensor\" class=\"c\" lang=\"ko\">\n<div class=\"hd\"><div class=\"tb\"><h2>로봇의 센서: 사람의 감각과 짝짓기</h2><div class=\"pills\"><p class=\"pill quiz\">웹앱 퀴즈</p><p class=\"pill per\">2교시</p></div></div></div>\n<div class=\"rows\"><div class=\"row\"><p class=\"n\">1</p><div class=\"q\"><h3>눈처럼 본다</h3><p class=\"op\">소리 센서 / 카메라 / 초음파 센서</p></div><p class=\"ans fragment\">카메라</p></div><div class=\"row\"><p class=\"n\">2</p><div class=\"q\"><h3>귀처럼 듣는다</h3><p class=\"op\">소리 센서 / 빛 센서 / 터치 센서</p></div><p class=\"ans fragment\">소리 센서</p></div><div class=\"row\"><p class=\"n\">3</p><div class=\"q\"><h3>피부처럼 닿은 것을 느낀다</h3><p class=\"op\">기울기 센서 / 터치 센서 / 카메라</p></div><p class=\"ans fragment\">터치 센서</p></div><div class=\"row\"><p class=\"n\">4</p><div class=\"q\"><h3>박쥐처럼 소리로 거리를 잰다</h3><p class=\"op\">초음파 센서 / 소리 센서 / 빛 센서</p></div><p class=\"ans fragment\">초음파 센서</p></div></div>\n</section>"
+},
+{
+"id": "re-2",
+"title": "코코보드 다시 연결하기",
+"frags": 0,
+"body": "<section id=\"re-2\" class=\"c\" lang=\"ko\">\n<div class=\"hd\"><div class=\"tb\"><h2>코코보드 다시 연결하기</h2><div class=\"pills\"><p class=\"pill do\">실습</p><p class=\"pill link\">웹앱 활동</p><p class=\"pill per\">2교시</p></div></div></div>\n<div class=\"grid big num c34\" style=\"grid-template-columns:repeat(4,1fr)\"><div class=\"card \"><h3>1</h3><p class=\"ct\">스크래치 링크를<br>먼저 켜고<br>비트블록AI를 열어요</p></div><div class=\"card \"><h3>2</h3><p class=\"ct\">코코보드 전원을<br>켜고 LED가 하나씩<br>켜지는지 봐요</p></div><div class=\"card \"><h3>3</h3><p class=\"ct\">확장 기능에서<br>코코보드를 골라요</p></div><div class=\"card \"><h3>4</h3><p class=\"ct\">기기번호가 맞으면<br>[연결하기]를 눌러요</p></div></div><p class=\"tip\">LED가 켜지지 않으면 보드 뒷면의 <b>리셋 버튼</b>을 눌러요</p>\n</section>"
+},
+{
+"id": "ext-2",
+"title": "확장기능 추가하기",
+"frags": 0,
+"body": "<section id=\"ext-2\" class=\"c\" lang=\"ko\">\n<div class=\"hd\"><div class=\"tb\"><h2>확장기능 추가하기</h2><div class=\"pills\"><p class=\"pill do\">실습</p><p class=\"pill per\">2교시</p></div></div></div>\n<p class=\"sub\">비트블록AI에서 확장기능 <span class=\"b\">‘카메라와 이미지학습l(AI)’</span>을 추가해요!</p>\n<div class=\"fig\"><img src=\"assets/c2-32.jpg\" alt=\"카메라와 이미지 학습 확장 기능 추가\" style=\"width:1705px;height:774px;object-fit:contain\"></div>\n</section>"
+},
+{
+"id": "demo-2",
+"title": "‘AI로 만나는 글로벌 댄스댄스!’ 실행 영상",
+"frags": 0,
+"body": "<section id=\"demo-2\" class=\"c\" lang=\"ko\">\n<div class=\"hd\"><div class=\"tb\"><h2>‘AI로 만나는 글로벌 댄스댄스!’ 실행 영상</h2><div class=\"pills\"><p class=\"pill per\">2교시</p></div></div></div>\n<div class=\"fig\"><video controls playsinline preload=\"none\" poster=\"assets/c2-35.jpg\" src=\"assets/v2.mp4\" style=\"width:1400px;height:820px;object-fit:contain\"></video></div>\n</section>"
+},
+{
+"id": "step-2",
+"title": "무대를 만드는 3단계",
+"frags": 0,
+"body": "<section id=\"step-2\" class=\"c\" lang=\"ko\">\n<div class=\"hd\"><div class=\"tb\"><h2>무대를 만드는 3단계</h2><div class=\"pills\"><p class=\"pill do\">실습</p><p class=\"pill per\">2교시</p></div></div></div>\n<div class=\"grid big c38\" style=\"grid-template-columns:repeat(3,1fr)\"><div class=\"card \"><h3>STEP 1</h3><p class=\"ct\">세계 여러 나라의 국기를<br>구별하는 <b>이미지 분류<br>모델</b>을 만들어요</p></div><div class=\"card \"><h3>STEP 2</h3><p class=\"ct\">국기 사진을 보여 주고<br>버튼을 누르면 댄서가<br><b>음악에 맞춰 춤</b>을 춰요</p></div><div class=\"card \"><h3>STEP 3</h3><p class=\"ct\">춤추는 동안 <b>LED</b>로 나라와<br>춤의 느낌을 표현해요</p></div></div><div class=\"mid\"><p class=\"tip\">이 작품에서 <span class=\"p\">센서</span> 역할은 카메라와 버튼, <span class=\"b\">액추에이터</span> 역할은 LED예요</p></div>\n</section>"
+},
+{
+"id": "open-2",
+"title": "‘AI로 만나는 글로벌 댄스댄스!’ 배포파일 열기",
+"frags": 0,
+"body": "<section id=\"open-2\" class=\"c\" lang=\"ko\">\n<div class=\"hd\"><div class=\"tb\"><h2>‘AI로 만나는 글로벌 댄스댄스!’ 배포파일 열기</h2><div class=\"pills\"><p class=\"pill do\">실습</p><p class=\"pill link\">웹앱 활동</p><p class=\"pill per\">2교시</p></div></div></div>\n<p class=\"sub\">배포파일(2차시_AI로 만나는 글로벌 댄스댄스!_배포.sb3)을 열어주세요!</p>\n<div class=\"fig\"><img src=\"assets/c2-37.jpg\" alt=\"2차시 배포 파일 열기\" style=\"width:1792px;height:697px;object-fit:contain\"></div>\n</section>"
+},
+{
+"id": "m-1",
+"title": "1단계: ‘세계 여러 나라 국기’ 이미지 분류 모델 만들기",
+"frags": 0,
+"body": "<section id=\"m-1\" class=\"c\" lang=\"ko\">\n<div class=\"hd\"><div class=\"tb\"><h2 class=\"sm\">1단계: ‘세계 여러 나라 국기’ 이미지 분류 모델 만들기</h2><div class=\"pills\"><p class=\"pill do\">실습</p><p class=\"pill per\">2교시</p></div></div></div>\n<p class=\"sub\">이미지 분류의 <span class=\"p\">‘모델 학습’</span> 버튼을 클릭해요!</p>\n<div class=\"fig\"><img src=\"assets/c2-41.jpg\" alt=\"모델 학습 버튼 누르기\" style=\"width:1312px;height:774px;object-fit:contain\"></div>\n</section>"
+},
+{
+"id": "m-2",
+"title": "1단계: ‘세계 여러 나라 국기’ 이미지 분류 모델 만들기",
+"frags": 0,
+"body": "<section id=\"m-2\" class=\"c\" lang=\"ko\">\n<div class=\"hd\"><div class=\"tb\"><h2 class=\"sm\">1단계: ‘세계 여러 나라 국기’ 이미지 분류 모델 만들기</h2><div class=\"pills\"><p class=\"pill do\">실습</p><p class=\"pill per\">2교시</p></div></div></div>\n<p class=\"sub\">이미지 분류 모델은 클래스 4개로 만들어요</p>\n<div class=\"fig\"><img src=\"assets/c2-43.jpg\" alt=\"클래스 네 개 만들기: 브라질, 러시아, 스페인, 배경\" style=\"width:1713px;height:774px;object-fit:contain\"></div>\n</section>"
+},
+{
+"id": "m-3",
+"title": "1단계: ‘세계 여러 나라 국기’ 이미지 분류 모델 만들기",
+"frags": 0,
+"body": "<section id=\"m-3\" class=\"c\" lang=\"ko\">\n<div class=\"hd\"><div class=\"tb\"><h2 class=\"sm\">1단계: ‘세계 여러 나라 국기’ 이미지 분류 모델 만들기</h2><div class=\"pills\"><p class=\"pill do\">실습</p><p class=\"pill per\">2교시</p></div></div></div>\n<p class=\"sub\"><span class=\"b\">클래스의 이름을 수정한 후 </span><span class=\"p\">학습 데이터</span><span class=\"b\">를 </span><span class=\"p\">입력</span><span class=\"b\">해요</span></p>\n<div class=\"fig\"><img src=\"assets/c2-44.jpg\" alt=\"클래스 이름을 바꾸고 사진 찍기\" style=\"width:1792px;height:669px;object-fit:contain\"></div>\n</section>"
+},
+{
+"id": "data-quiz",
+"title": "어떤 사진을 모아야 똑똑해질까?",
+"frags": 3,
+"body": "<section id=\"data-quiz\" class=\"c\" lang=\"ko\">\n<div class=\"hd\"><div class=\"tb\"><h2>어떤 사진을 모아야 똑똑해질까?</h2><div class=\"pills\"><p class=\"pill quiz\">웹앱 퀴즈</p><p class=\"pill per\">2교시</p></div></div></div>\n<div class=\"rows few\"><div class=\"row\"><p class=\"n\">1</p><div class=\"q\"><h3>같은 자리에서 똑같은 사진만 30장 찍는다</h3><p class=\"op\">O / X</p></div><p class=\"ans fragment\">X</p></div><div class=\"row\"><p class=\"n\">2</p><div class=\"q\"><h3>가까이, 멀리, 기울여서 여러 모습으로 찍는다</h3><p class=\"op\">O / X</p></div><p class=\"ans fragment\">O</p></div><div class=\"row\"><p class=\"n\">3</p><div class=\"q\"><h3>국기가 없는 배경 사진은 찍지 않아도 된다</h3><p class=\"op\">O / X</p></div><p class=\"ans fragment\">X</p></div></div>\n</section>"
+},
+{
+"id": "m-4",
+"title": "1단계: ‘세계 여러 나라 국기’ 이미지 분류 모델 만들기",
+"frags": 0,
+"body": "<section id=\"m-4\" class=\"c\" lang=\"ko\">\n<div class=\"hd\"><div class=\"tb\"><h2 class=\"sm\">1단계: ‘세계 여러 나라 국기’ 이미지 분류 모델 만들기</h2><div class=\"pills\"><p class=\"pill do\">실습</p><p class=\"pill per\">2교시</p></div></div></div>\n<p class=\"sub\">사진을 찍어서 <span class=\"b\">여러 개의 학습 데이터</span>를 입력해요!</p>\n<div class=\"fig\"><img src=\"assets/c2-45.jpg\" alt=\"클래스마다 20~30장씩 학습 데이터 넣기\" style=\"width:1698px;height:774px;object-fit:contain\"></div>\n</section>"
+},
+{
+"id": "m-5",
+"title": "1단계: ‘세계 여러 나라 국기’ 이미지 분류 모델 만들기",
+"frags": 0,
+"body": "<section id=\"m-5\" class=\"c\" lang=\"ko\">\n<div class=\"hd\"><div class=\"tb\"><h2 class=\"sm\">1단계: ‘세계 여러 나라 국기’ 이미지 분류 모델 만들기</h2><div class=\"pills\"><p class=\"pill do\">실습</p><p class=\"pill per\">2교시</p></div></div></div>\n<p class=\"sub\">촬영한 이미지로 <span class=\"b\">모델 학습</span>을 시키고 <span class=\"p\">모델을 내보내요!</span></p>\n<div class=\"fig\"><img src=\"assets/c2-46.jpg\" alt=\"모델 학습시키고 내보내기\" style=\"width:1792px;height:765px;object-fit:contain\"></div>\n</section>"
+},
+{
+"id": "m-6",
+"title": "1단계: ‘세계 여러 나라 국기’ 이미지 분류 모델 만들기",
+"frags": 0,
+"body": "<section id=\"m-6\" class=\"c\" lang=\"ko\">\n<div class=\"hd\"><div class=\"tb\"><h2 class=\"sm\">1단계: ‘세계 여러 나라 국기’ 이미지 분류 모델 만들기</h2><div class=\"pills\"><p class=\"pill do\">실습</p><p class=\"pill link\">웹앱 활동</p><p class=\"pill per\">2교시</p></div></div></div>\n<p class=\"sub\"><span class=\"b\">‘뒤로’ </span>버튼을 클릭하면 <span class=\"p\">모델을 업로드 </span>할 수 있어요!</p>\n<div class=\"fig\"><img src=\"assets/c2-47.jpg\" alt=\"뒤로 버튼으로 모델 업로드\" style=\"width:1792px;height:704px;object-fit:contain\"></div>\n</section>"
+},
+{
+"id": "c-1",
+"title": "2단계: 국기 사진을 인식하면, 댄서가 음악에 맞춰 춤을 춰요",
+"frags": 0,
+"body": "<section id=\"c-1\" class=\"c\" lang=\"ko\">\n<div class=\"hd\"><div class=\"tb\"><h2 class=\"sm\">2단계: 국기 사진을 인식하면, 댄서가 음악에 맞춰 춤을 춰요</h2><div class=\"pills\"><p class=\"pill do\">실습</p><p class=\"pill per\">2교시</p></div></div></div>\n<p class=\"sub\"><span class=\"b\">‘깃발’을 클릭했을 때, </span><br>카메라를 켜고 학습한 이미지 모델을 가져와서 <span class=\"p\">이미지를 분류</span>해요</p>\n<div class=\"fig\"><img src=\"assets/c2-49.jpg\" alt=\"카메라를 켜고 이미지를 계속 분류하는 코드\" style=\"width:1558px;height:718px;object-fit:contain\"></div>\n</section>"
+},
+{
+"id": "c-2",
+"title": "2단계: 국기 사진을 인식하면, 댄서가 음악에 맞춰 춤을 춰요",
+"frags": 0,
+"body": "<section id=\"c-2\" class=\"c\" lang=\"ko\">\n<div class=\"hd\"><div class=\"tb\"><h2 class=\"sm\">2단계: 국기 사진을 인식하면, 댄서가 음악에 맞춰 춤을 춰요</h2><div class=\"pills\"><p class=\"pill quiz\">웹앱 퀴즈</p><p class=\"pill do\">실습</p><p class=\"pill per\">2교시</p></div></div></div>\n<p class=\"sub\">카메라에 <span class=\"b\">국기 사진</span>을 보여주고, <span class=\"b\">‘A’버튼</span>을 눌러 나라별 춤을 소개해요</p>\n<div class=\"fig\"><img src=\"assets/c2-51.jpg\" alt=\"버튼 A를 눌러 브라질의 삼바를 소개하는 코드\" style=\"width:1792px;height:690px;object-fit:contain\"></div>\n</section>"
+},
+{
+"id": "c-3",
+"title": "2단계: 국기 사진을 인식하면, 댄서가 음악에 맞춰 춤을 춰요",
+"frags": 0,
+"body": "<section id=\"c-3\" class=\"c\" lang=\"ko\">\n<div class=\"hd\"><div class=\"tb\"><h2 class=\"sm\">2단계: 국기 사진을 인식하면, 댄서가 음악에 맞춰 춤을 춰요</h2><div class=\"pills\"><p class=\"pill quiz\">웹앱 퀴즈</p><p class=\"pill do\">실습</p><p class=\"pill per\">2교시</p></div></div></div>\n<p class=\"sub\"><span class=\"b\">브라질의 댄서</span>가 무대에 나와서 ‘삼바’ 춤을 추도록 <span class=\"b\">신호를 보내고 기다려요!</span></p>\n<div class=\"fig\"><img src=\"assets/c2-52.jpg\" alt=\"노래를 재생하고 신호를 보내는 코드의 빈칸\" style=\"width:1732px;height:774px;object-fit:contain\"></div>\n</section>"
+},
+{
+"id": "c-4",
+"title": "2단계: 국기 사진을 인식하면, 댄서가 음악에 맞춰 춤을 춰요",
+"frags": 0,
+"body": "<section id=\"c-4\" class=\"c\" lang=\"ko\">\n<div class=\"hd\"><div class=\"tb\"><h2 class=\"sm\">2단계: 국기 사진을 인식하면, 댄서가 음악에 맞춰 춤을 춰요</h2><div class=\"pills\"><p class=\"pill do\">실습</p><p class=\"pill per\">2교시</p></div></div></div>\n<p class=\"sub\"><span class=\"b\">인식한 나라별</span>로 댄서가 춤을 추도록 신호를 보내고 기다려요!</p>\n<div class=\"fig\"><img src=\"assets/c2-53.jpg\" alt=\"러시아와 스페인 코드로 복사하기\" style=\"width:1754px;height:774px;object-fit:contain\"></div>\n</section>"
+},
+{
+"id": "c-5",
+"title": "2단계: 국기 사진을 인식하면, 댄서가 음악에 맞춰 춤을 춰요",
+"frags": 0,
+"body": "<section id=\"c-5\" class=\"c\" lang=\"ko\">\n<div class=\"hd\"><div class=\"tb\"><h2 class=\"sm\">2단계: 국기 사진을 인식하면, 댄서가 음악에 맞춰 춤을 춰요</h2><div class=\"pills\"><p class=\"pill do\">실습</p><p class=\"pill per\">2교시</p></div></div></div>\n<p class=\"sub\">공연을 시작하기 전에, <span class=\"p\">배경을 인식하면</span> <span class=\"b\">사회자</span>가 관객들에게 <span class=\"b\">인사를 해요</span></p>\n<div class=\"fig\"><img src=\"assets/c2-54.jpg\" alt=\"배경일 때 사회자가 인사하는 코드\" style=\"width:1792px;height:658px;object-fit:contain\"></div>\n</section>"
+},
+{
+"id": "beat",
+"title": "5초 동안 춤추게 하려면?",
+"frags": 1,
+"body": "<section id=\"beat\" class=\"c\" lang=\"ko\">\n<div class=\"hd\"><div class=\"tb\"><h2>5초 동안 춤추게 하려면?</h2><div class=\"pills\"><p class=\"pill quiz\">웹앱 퀴즈</p><p class=\"pill per\">2교시</p></div></div></div>\n<p class=\"sub\">삼바는 빨라요. 모양을 <span class=\"b\">0.1초</span>마다 바꾸면 몇 번 반복해야 할까요?</p>\n<div class=\"mid big\"><p class=\"eq\">0.1초 기다리기 × ( ? )번 반복 = 5초</p></div><div class=\"grid opt c34\" style=\"grid-template-columns:repeat(3,1fr)\"><div class=\"card \"><h3>10번</h3><p class=\"ct\"></p></div><div class=\"card \"><h3>50번</h3><p class=\"ct\"></p></div><div class=\"card \"><h3>100번</h3><p class=\"ct\"></p></div></div><div class=\"mid\"><p class=\"ans fragment\">50번</p></div>\n</section>"
+},
+{
+"id": "c-6",
+"title": "2단계: 국기 사진을 인식하면, 댄서가 음악에 맞춰 춤을 춰요",
+"frags": 0,
+"body": "<section id=\"c-6\" class=\"c\" lang=\"ko\">\n<div class=\"hd\"><div class=\"tb\"><h2 class=\"sm\">2단계: 국기 사진을 인식하면, 댄서가 음악에 맞춰 춤을 춰요</h2><div class=\"pills\"><p class=\"pill do\">실습</p><p class=\"pill per\">2교시</p></div></div></div>\n<p class=\"sub\"><span class=\"b\">‘브라질 삼바’ 신호</span>를 받았을 때, 댄서가 삼바 춤을 추도록 코딩해볼까요?</p>\n<div class=\"fig\"><img src=\"assets/c2-59.jpg\" alt=\"삼바 댄서가 모양을 바꾸며 춤추는 코드\" style=\"width:1792px;height:731px;object-fit:contain\"></div>\n</section>"
+},
+{
+"id": "l-1",
+"title": "3단계: 댄서가 춤추는 동안 LED로 그 나라와 춤의 느낌을 표현해요",
+"frags": 0,
+"body": "<section id=\"l-1\" class=\"c\" lang=\"ko\">\n<div class=\"hd\"><div class=\"tb\"><h2 class=\"sm\">3단계: 댄서가 춤추는 동안 LED로 그 나라와 춤의 느낌을 표현해요</h2><div class=\"pills\"><p class=\"pill do\">실습</p><p class=\"pill per\">2교시</p></div></div></div>\n<p class=\"sub\">댄서가 춤추는 동안, <span class=\"b\">무대 분위기에 어울리는 LED 조명</span>을 표현해 보세요!</p>\n<div class=\"fig\"><img src=\"assets/c2-61.jpg\" alt=\"춤추는 동안 LED 조명을 표현하는 코드\" style=\"width:1792px;height:718px;object-fit:contain\"></div>\n</section>"
+},
+{
+"id": "l-2",
+"title": "3단계: 댄서가 춤추는 동안 LED로 그 나라와 춤의 느낌을 표현해요",
+"frags": 0,
+"body": "<section id=\"l-2\" class=\"c\" lang=\"ko\">\n<div class=\"hd\"><div class=\"tb\"><h2 class=\"sm\">3단계: 댄서가 춤추는 동안 LED로 그 나라와 춤의 느낌을 표현해요</h2><div class=\"pills\"><p class=\"pill do\">실습</p><p class=\"pill per\">2교시</p></div></div></div>\n<p class=\"sub\">예시코드와 여러분이 표현한 코드를 비교해보며 실행해보세요!</p>\n<div class=\"fig\"><img src=\"assets/c2-62.jpg\" alt=\"브라질 국기 색으로 폭죽을 표현한 예시\" style=\"width:1792px;height:683px;object-fit:contain\"></div>\n</section>"
+},
+{
+"id": "mi-1",
+"title": "미션! 발레와 플라멩코 공연 완성하기",
+"frags": 0,
+"body": "<section id=\"mi-1\" class=\"c\" lang=\"ko\">\n<div class=\"hd\"><div class=\"tb\"><h2>미션! 발레와 플라멩코 공연 완성하기</h2><div class=\"pills\"><p class=\"pill do\">실습</p><p class=\"pill per\">2교시</p></div></div></div>\n<p class=\"sub\">신호를 받았을 때, <span class=\"b\">발레리나가 춤을 추고,</span><br>무대에 어울리는 <span class=\"p\">조명을 LED</span>로 표현해볼까요?</p>\n<div class=\"fig\"><img src=\"assets/c2-64.jpg\" alt=\"미션: 발레 공연 코드\" style=\"width:1792px;height:664px;object-fit:contain\"></div>\n</section>"
+},
+{
+"id": "mi-2",
+"title": "미션! 발레와 플라멩코 공연 완성하기",
+"frags": 0,
+"body": "<section id=\"mi-2\" class=\"c\" lang=\"ko\">\n<div class=\"hd\"><div class=\"tb\"><h2>미션! 발레와 플라멩코 공연 완성하기</h2><div class=\"pills\"><p class=\"pill do\">실습</p><p class=\"pill per\">2교시</p></div></div></div>\n<p class=\"sub\">예시코드와 여러분이 완성한 코드를 비교해보며 실행해보세요!</p>\n<div class=\"fig\"><img src=\"assets/c2-66.jpg\" alt=\"발레와 플라멩코 예시 코드\" style=\"width:1476px;height:774px;object-fit:contain\"></div>\n</section>"
+},
+{
+"id": "art",
+"title": "인공지능은 예술에 어떤 도움을 줄까?",
+"frags": 0,
+"body": "<section id=\"art\" class=\"c\" lang=\"ko\">\n<div class=\"hd\"><div class=\"tb\"><h2>인공지능은 예술에 어떤 도움을 줄까?</h2><div class=\"pills\"><p class=\"pill ask\">웹앱 의견</p><p class=\"pill per\">2교시</p></div></div></div>\n<p class=\"sub\">AI와 함께 만들고 싶은 작품을 <span class=\"p\">한 줄</span>로 써 봐요</p>\n<div class=\"grid big c38\" style=\"grid-template-columns:repeat(2,1fr)\"><div class=\"card \"><h3>영감</h3><p class=\"ct\">새로운 주제나 창작 영감을 받을 수 있어요</p></div><div class=\"card \"><h3>시간</h3><p class=\"ct\">음악이나 그림을 만드는 시간을 줄일 수<br>있어요</p></div><div class=\"card \"><h3>상상</h3><p class=\"ct\">상상만 했던 장면을 디지털 작품으로<br>표현해요</p></div><div class=\"card \"><h3>협업</h3><p class=\"ct\">사람과 AI가 함께 새로운 예술 작품을<br>만들어요</p></div></div>\n</section>"
+},
+{
+"id": "wrap-2",
+"title": "2교시 정리",
+"frags": 3,
+"body": "<section id=\"wrap-2\" class=\"c\" lang=\"ko\">\n<div class=\"hd\"><div class=\"tb\"><h2>2교시 정리</h2><div class=\"pills\"><p class=\"pill quiz\">웹앱 퀴즈</p><p class=\"pill per\">2교시</p></div></div></div>\n<div class=\"rows few\"><div class=\"row\"><p class=\"n\">1</p><div class=\"q\"><h3>기계가 사람처럼 생각하고 판단하게 만드는 기술은?</h3></div><p class=\"ans fragment\">인공지능</p></div><div class=\"row\"><p class=\"n\">2</p><div class=\"q\"><h3>많은 데이터를 보고 스스로 규칙을 찾아 학습하는 방법은?</h3></div><p class=\"ans fragment\">머신러닝</p></div><div class=\"row\"><p class=\"n\">3</p><div class=\"q\"><h3>국기 모델을 만든 순서는?</h3><p class=\"op\">예측 → 데이터 → 모델 / 데이터 → 모델 → 예측</p></div><p class=\"ans fragment\">데이터 → 모델 → 예측</p></div></div>\n</section>"
+},
+{
+"id": "p3",
+"title": "처음 만나는 실크로드",
+"frags": 0,
+"body": "<section id=\"p3\" class=\"dv\" lang=\"ko\">\n<div class=\"panel\"><p class=\"chip\">3교시</p><h1>처음 만나는 실크로드</h1><p class=\"ds\">물건이 오가던 길을 알아보고 코코틱스를 직접 운전해요</p></div>\n<img class=\"boy\" src=\"assets/b.png\" alt=\"노트북에서 로켓이 날아오르는 그림\"  style=\"width:560px;height:436px;object-fit:contain\">\n</section>",
+"sec": "3교시: 실크로드 이야기, 코코틱스 조립과 방향키 운전"
+},
+{
+"id": "goods",
+"title": "이 물건, 어디에서 왔을까?",
+"frags": 3,
+"body": "<section id=\"goods\" class=\"c\" lang=\"ko\">\n<div class=\"hd\"><div class=\"tb\"><h2>이 물건, 어디에서 왔을까?</h2><div class=\"pills\"><p class=\"pill quiz\">웹앱 퀴즈</p><p class=\"pill per\">3교시</p></div></div></div>\n<p class=\"sub\">이 물건들은 <span class=\"p\">어느 나라</span>에서 왔을까요?</p>\n<div class=\"flags three\"><div class=\"flag\"><img src=\"assets/g1.jpg\" alt=\"바나나, 망고, 파인애플\" style=\"width:460px;height:330px;object-fit:contain\"><div class=\"fl\"><p class=\"n\">1</p><p class=\"ans fragment\">필리핀, 베트남</p></div></div><div class=\"flag\"><img src=\"assets/g2.jpg\" alt=\"석유 드럼통\" style=\"width:460px;height:330px;object-fit:contain\"><div class=\"fl\"><p class=\"n\">2</p><p class=\"ans fragment\">사우디아라비아</p></div></div><div class=\"flag\"><img src=\"assets/g3.jpg\" alt=\"자동차\" style=\"width:460px;height:330px;object-fit:contain\"><div class=\"fl\"><p class=\"n\">3</p><p class=\"ans fragment\">독일</p></div></div></div>\n</section>"
+},
+{
+"id": "trade",
+"title": "이 물건, 어디에서 왔을까?",
+"frags": 0,
+"body": "<section id=\"trade\" class=\"c\" lang=\"ko\">\n<div class=\"hd\"><div class=\"tb\"><h2>이 물건, 어디에서 왔을까?</h2><div class=\"pills\"><p class=\"pill per\">3교시</p></div></div></div>\n<p class=\"sub\">왜 나라마다 무역을 하는 걸까요?</p>\n<div class=\"fig\"><img src=\"assets/c3-8.jpg\" alt=\"기후, 자원, 기술이 달라서 하는 무역\" style=\"width:1541px;height:774px;object-fit:contain\"></div>\n</section>"
+},
+{
+"id": "move",
+"title": "옛날과 지금, 길 위의 변화",
+"frags": 0,
+"body": "<section id=\"move\" class=\"c\" lang=\"ko\">\n<div class=\"hd\"><div class=\"tb\"><h2>옛날과 지금, 길 위의 변화</h2><div class=\"pills\"><p class=\"pill per\">3교시</p></div></div></div>\n<p class=\"sub\"><span class=\"b\">우리 집 근처에서도 다른 나라의 물건을 쉽게 살 수 있는 건,</span><br><span class=\"p\">발전된 이동수단 </span><span class=\"b\">덕분이에요!</span></p>\n<div class=\"fig\"><img src=\"assets/c3-11.jpg\" alt=\"고대, 중세, 현재의 이동수단\" style=\"width:1792px;height:611px;object-fit:contain\"></div>\n</section>"
+},
+{
+"id": "silk-1",
+"title": "비단길 위의 무역 이야기",
+"frags": 0,
+"body": "<section id=\"silk-1\" class=\"c\" lang=\"ko\">\n<div class=\"hd\"><div class=\"tb\"><h2>비단길 위의 무역 이야기</h2><div class=\"pills\"><p class=\"pill per\">3교시</p></div></div></div>\n<p class=\"sub\">그럼, 옛날 사람들은 어떻게 무역을 했을까요?</p>\n<div class=\"fig\"><img src=\"assets/c3-12.jpg\" alt=\"실크로드를 걷는 낙타 행렬\" style=\"width:1792px;height:750px;object-fit:contain\"></div>\n</section>"
+},
+{
+"id": "silk-2",
+"title": "비단길 위의 무역 이야기",
+"frags": 0,
+"body": "<section id=\"silk-2\" class=\"c\" lang=\"ko\">\n<div class=\"hd\"><div class=\"tb\"><h2>비단길 위의 무역 이야기</h2><div class=\"pills\"><p class=\"pill per\">3교시</p></div></div></div>\n<p class=\"sub\">옛날 실크로드에서는 중국, 우즈베키스탄, 투르크메니스탄, 페르시아를 비롯한<br>여러 나라들이 오아시스 도시를 지나며 무역을 했었어요!</p>\n<div class=\"fig\"><img src=\"assets/c3-13.jpg\" alt=\"오아시스 도시와 실크로드에서 오간 물건\" style=\"width:1792px;height:616px;object-fit:contain\"></div>\n</section>"
+},
+{
+"id": "silk-3",
+"title": "비단길 위의 무역 이야기",
+"frags": 0,
+"body": "<section id=\"silk-3\" class=\"c\" lang=\"ko\">\n<div class=\"hd\"><div class=\"tb\"><h2>비단길 위의 무역 이야기</h2><div class=\"pills\"><p class=\"pill per\">3교시</p></div></div></div>\n<p class=\"sub\">실크로드에는 여행자들이 쉴 수 있는<br>오아시스 도시와 카라반사라이가 있었어요!</p>\n<div class=\"fig\"><img src=\"assets/c3-14.jpg\" alt=\"오아시스 도시와 카라반사라이\" style=\"width:1632px;height:718px;object-fit:contain\"></div>\n</section>"
+},
+{
+"id": "silk-4",
+"title": "비단길 위의 무역 이야기",
+"frags": 0,
+"body": "<section id=\"silk-4\" class=\"c\" lang=\"ko\">\n<div class=\"hd\"><div class=\"tb\"><h2>비단길 위의 무역 이야기</h2><div class=\"pills\"><p class=\"pill per\">3교시</p></div></div></div>\n<p class=\"sub\">실크로드는 사막과 날씨뿐만 아니라<br>위험한 동물들과 도적들 때문에 여행이 아주 힘들었어요!</p>\n<div class=\"fig\"><img src=\"assets/c3-15.jpg\" alt=\"실크로드 여행의 위험\" style=\"width:1771px;height:718px;object-fit:contain\"></div>\n</section>"
+},
+{
+"id": "silk-quiz",
+"title": "실크로드 여행자 자격 시험",
+"frags": 4,
+"body": "<section id=\"silk-quiz\" class=\"c\" lang=\"ko\">\n<div class=\"hd\"><div class=\"tb\"><h2>실크로드 여행자 자격 시험</h2><div class=\"pills\"><p class=\"pill quiz\">웹앱 퀴즈</p><p class=\"pill per\">3교시</p></div></div></div>\n<div class=\"rows\"><div class=\"row\"><p class=\"n\">1</p><div class=\"q\"><h3>실크로드는 어느 나라 때부터 시작되었을까?</h3><p class=\"op\">중국 한나라 / 고려 / 로마</p></div><p class=\"ans fragment\">중국 한나라</p></div><div class=\"row\"><p class=\"n\">2</p><div class=\"q\"><h3>카라반사라이가 30~40km마다 있던 까닭은?</h3><p class=\"op\">낙타가 하루에 걷는 거리라서 / 나라에서 정한 숫자라서</p></div><p class=\"ans fragment\">낙타가 하루에 걷는 거리</p></div><div class=\"row\"><p class=\"n\">3</p><div class=\"q\"><h3>여행자들이 위험을 피하려고 만든 무리는?</h3><p class=\"op\">카라반 / 오아시스 / 파미르</p></div><p class=\"ans fragment\">카라반</p></div><div class=\"row\"><p class=\"n\">4</p><div class=\"q\"><h3>사막의 밤은 낮처럼 덥다</h3><p class=\"op\">O / X</p></div><p class=\"ans fragment\">X · 0도 아래로 내려가요</p></div></div>\n</section>"
+},
+{
+"id": "aix-in",
+"title": "AIX MATE에 들어가요",
+"frags": 0,
+"body": "<section id=\"aix-in\" class=\"c\" lang=\"ko\">\n<div class=\"hd\"><div class=\"tb\"><h2>AIX MATE에 들어가요</h2><div class=\"pills\"><p class=\"pill link\">웹앱 활동</p><p class=\"pill per\">3교시</p></div></div></div>\n<p class=\"sub\">사전 설문 코드와는 <span class=\"p\">다른 코드</span>예요</p>\n<div class=\"shots\"><div class=\"shot\"><img src=\"assets/x1.png\" alt=\"AIX MATE 첫 화면의 시작하기 버튼\" style=\"width:520px;height:323px;object-fit:cover\"><h3>1. 시작하기</h3><p class=\"ct\">사이트를 열고 오른쪽 위<br>[시작하기]를 눌러요</p></div><div class=\"shot\"><img src=\"assets/x2.png\" alt=\"접속 코드 칸에 서귀포E30을 넣은 화면\" style=\"width:520px;height:323px;object-fit:cover\"><h3>2. 접속 코드 입력</h3><p class=\"ct\">웹앱에 <b>내 번호</b>를 쓰면 코드가 나와요<br>7번이면 <b>서귀포E7</b></p></div><div class=\"shot\"><img src=\"assets/x3.png\" alt=\"배정받은 프로그램 코드 in AI 컬처로드\" style=\"width:520px;height:323px;object-fit:cover\"><h3>3. 프로그램 열기</h3><p class=\"ct\">‘코드 in AI 컬처로드’에서<br>[시작하기]를 눌러요</p></div></div><div class=\"mid\"><p class=\"btn\"><a href=\"https://aixmate.aixstudio.kr/login\">AIX MATE 열기</a></p></div>\n</section>"
+},
+{
+"id": "aix-3",
+"title": "AIX MATE 실크로드 여행 다이어리",
+"frags": 0,
+"body": "<section id=\"aix-3\" class=\"c\" lang=\"ko\">\n<div class=\"hd\"><div class=\"tb\"><h2>AIX MATE 실크로드 여행 다이어리</h2><div class=\"pills\"><p class=\"pill aix\"><a href=\"https://aixmate.aixstudio.kr/login\">AIX MATE 열기</a></p><p class=\"pill wb\">워크북</p><p class=\"pill per\">3교시</p></div></div></div>\n<p class=\"sub\">미래 실크로드 여행자가 되어<br><span class=\"b\">AIX MATE</span>에서 <span class=\"p\">나만의 여행 다이어리</span>를 만들어보세요!</p>\n<div class=\"fig\"><img src=\"assets/c3-17.jpg\" alt=\"AIX MATE에서 만드는 미래 실크로드 여행 다이어리\" style=\"width:1792px;height:662px;object-fit:contain\"></div>\n<p class=\"vid\"><a href=\"https://aixmate.aixstudio.kr/login\">접속 코드: 서귀포E + 내 번호</a></p>\n</section>"
+},
+{
+"id": "diary",
+"title": "이런 다이어리를 만들어요",
+"frags": 0,
+"body": "<section id=\"diary\" class=\"c\" lang=\"ko\">\n<div class=\"hd\"><div class=\"tb\"><h2>이런 다이어리를 만들어요</h2><div class=\"pills\"><p class=\"pill aix\"><a href=\"https://aixmate.aixstudio.kr/login\">AIX MATE 열기</a></p><p class=\"pill per\">3교시</p></div></div></div>\n<p class=\"sub\"><span class=\"p\">네 가지</span>를 채우면 나만의 다이어리가 완성돼요</p>\n<div class=\"two\"><img src=\"assets/diary.png\" alt=\"AIX MATE로 만든 실크로드 여행 다이어리 예시. 왼쪽에 경험한 일, 필요한 가치, 미래 기술이 있고 오른쪽에 여행 그림과 일기 칸이 있다\" style=\"width:1090px;height:770px;object-fit:contain\"><div class=\"lst\"><div class=\"li \"><h3>여행에서 경험한 일</h3><p>예시: 전통 시장 체험</p></div><div class=\"li \"><h3>미래에 꼭 필요한 가치</h3><p>예시: 다양성 존중과 공존</p></div><div class=\"li \"><h3>도움이 된 미래 기술</h3><p>예시: 인공지능, 사물인터넷</p></div><div class=\"li hi\"><h3>여행 그림과 일기</h3><p>장면을 떠올려 내 말로 써요</p></div></div></div>\n</section>"
+},
+{
+"id": "kit",
+"title": "코코틱스 RC카 확장쉴드 키트",
+"frags": 0,
+"body": "<section id=\"kit\" class=\"c\" lang=\"ko\">\n<div class=\"hd\"><div class=\"tb\"><h2>코코틱스 RC카 확장쉴드 키트</h2><div class=\"pills\"><p class=\"pill wb\">워크북</p><p class=\"pill per\">3교시</p></div></div></div>\n<div class=\"fig\"><img src=\"assets/c3-21.jpg\" alt=\"코코틱스의 DC모터, 초음파 센서, 적외선 센서, LED, 배터리 팩\" style=\"width:1573px;height:852px;object-fit:contain\"></div>\n</section>"
+},
+{
+"id": "actu",
+"title": "로봇의 액추에이터: 어떤 걸 쓸까?",
+"frags": 4,
+"body": "<section id=\"actu\" class=\"c\" lang=\"ko\">\n<div class=\"hd\"><div class=\"tb\"><h2>로봇의 액추에이터: 어떤 걸 쓸까?</h2><div class=\"pills\"><p class=\"pill quiz\">웹앱 퀴즈</p><p class=\"pill per\">3교시</p></div></div></div>\n<div class=\"rows\"><div class=\"row\"><p class=\"n\">1</p><div class=\"q\"><h3>바퀴를 계속 굴려서 앞으로 간다</h3><p class=\"op\">DC모터 / 부저 / LED</p></div><p class=\"ans fragment\">DC모터</p></div><div class=\"row\"><p class=\"n\">2</p><div class=\"q\"><h3>로봇 팔을 정해진 각도로 움직인다</h3><p class=\"op\">DC모터 / 서보모터 / 부저</p></div><p class=\"ans fragment\">서보모터</p></div><div class=\"row\"><p class=\"n\">3</p><div class=\"q\"><h3>위험할 때 “삐” 소리를 낸다</h3><p class=\"op\">LED / 부저 / 초음파 센서</p></div><p class=\"ans fragment\">부저</p></div><div class=\"row\"><p class=\"n\">4</p><div class=\"q\"><h3>어두울 때 빛으로 알려 준다</h3><p class=\"op\">LED / 서보모터 / 적외선 센서</p></div><p class=\"ans fragment\">LED</p></div></div>\n</section>"
+},
+{
+"id": "join",
+"title": "코코보드와 코코틱스 연결하기",
+"frags": 0,
+"body": "<section id=\"join\" class=\"c\" lang=\"ko\">\n<div class=\"hd\"><div class=\"tb\"><h2>코코보드와 코코틱스 연결하기</h2><div class=\"pills\"><p class=\"pill do\">실습</p><p class=\"pill per\">3교시</p></div></div></div>\n<div class=\"fig\"><img src=\"assets/c3-22.jpg\" alt=\"코코보드를 코코틱스에 꽂는 순서\" style=\"width:1577px;height:852px;object-fit:contain\"></div>\n</section>"
+},
+{
+"id": "re-3",
+"title": "코코보드와 코코틱스 연결하기",
+"frags": 0,
+"body": "<section id=\"re-3\" class=\"c\" lang=\"ko\">\n<div class=\"hd\"><div class=\"tb\"><h2>코코보드와 코코틱스 연결하기</h2><div class=\"pills\"><p class=\"pill do\">실습</p><p class=\"pill link\">웹앱 활동</p><p class=\"pill per\">3교시</p></div></div></div>\n<div class=\"grid big num c34\" style=\"grid-template-columns:repeat(4,1fr)\"><div class=\"card \"><h3>1</h3><p class=\"ct\">스크래치 링크를<br>먼저 켜고<br>비트블록AI를 열어요</p></div><div class=\"card \"><h3>2</h3><p class=\"ct\">코코틱스 전원을<br>켜고 LED가 하나씩<br>켜지는지 봐요</p></div><div class=\"card \"><h3>3</h3><p class=\"ct\">확장 기능에서<br>코코보드를 고르고<br>기기번호를 맞춰<br>연결해요</p></div><div class=\"card \"><h3>4</h3><p class=\"ct\">확장 기능에서<br><b>코코틱스</b>도 추가해요</p></div></div><p class=\"tip\">LED가 켜지지 않으면 보드 뒷면의 <b>리셋 버튼</b>을 눌러요</p>\n</section>"
+},
+{
+"id": "open-3",
+"title": "‘처음 만나는 실크로드’ 배포파일 열기",
+"frags": 0,
+"body": "<section id=\"open-3\" class=\"c\" lang=\"ko\">\n<div class=\"hd\"><div class=\"tb\"><h2>‘처음 만나는 실크로드’ 배포파일 열기</h2><div class=\"pills\"><p class=\"pill do\">실습</p><p class=\"pill link\">웹앱 활동</p><p class=\"pill per\">3교시</p></div></div></div>\n<p class=\"sub\">배포파일(3차시_처음 만나는 실크로드_배포.sb3)을 열어주세요!</p>\n<div class=\"fig\"><img src=\"assets/c3-28.jpg\" alt=\"3차시 배포 파일 열기\" style=\"width:1792px;height:727px;object-fit:contain\"></div>\n</section>"
+},
+{
+"id": "init",
+"title": "코코틱스 초기화 블록 실행하기",
+"frags": 0,
+"body": "<section id=\"init\" class=\"c\" lang=\"ko\">\n<div class=\"hd\"><div class=\"tb\"><h2>코코틱스 초기화 블록 실행하기</h2><div class=\"pills\"><p class=\"pill do\">실습</p><p class=\"pill per\">3교시</p></div></div></div>\n<p class=\"sub\"><span class=\"b\">코코틱스</span>를 연결할 때마다 최초 한 번 <span class=\"p\">초기화 블록</span>을 실행해주세요!</p>\n<div class=\"fig\"><img src=\"assets/c3-29.jpg\" alt=\"초기화 블록은 한 번만 실행하기\" style=\"width:1792px;height:687px;object-fit:contain\"></div>\n</section>"
+},
+{
+"id": "motor-quiz",
+"title": "바퀴를 어떻게 굴릴까?",
+"frags": 4,
+"body": "<section id=\"motor-quiz\" class=\"c\" lang=\"ko\">\n<div class=\"hd\"><div class=\"tb\"><h2>바퀴를 어떻게 굴릴까?</h2><div class=\"pills\"><p class=\"pill quiz\">웹앱 퀴즈</p><p class=\"pill per\">3교시</p></div></div></div>\n<p class=\"sub\">두 바퀴의 방향을 보고 코코틱스가 <span class=\"p\">어디로 갈지</span> 맞혀 봐요</p>\n<div class=\"rows\"><div class=\"row\"><p class=\"n\">1</p><div class=\"q\"><h3>왼쪽 앞으로 · 오른쪽 앞으로</h3><p class=\"op\">직진 / 후진 / 좌회전 / 우회전</p></div><p class=\"ans fragment\">직진</p></div><div class=\"row\"><p class=\"n\">2</p><div class=\"q\"><h3>왼쪽 뒤로 · 오른쪽 뒤로</h3><p class=\"op\">직진 / 후진 / 좌회전 / 우회전</p></div><p class=\"ans fragment\">후진</p></div><div class=\"row\"><p class=\"n\">3</p><div class=\"q\"><h3>왼쪽 앞으로 · 오른쪽 뒤로</h3><p class=\"op\">직진 / 후진 / 좌회전 / 우회전</p></div><p class=\"ans fragment\">우회전</p></div><div class=\"row\"><p class=\"n\">4</p><div class=\"q\"><h3>왼쪽 뒤로 · 오른쪽 앞으로</h3><p class=\"op\">직진 / 후진 / 좌회전 / 우회전</p></div><p class=\"ans fragment\">좌회전</p></div></div>\n</section>"
+},
+{
+"id": "go-1",
+"title": "코코틱스 앞으로 이동하기",
+"frags": 0,
+"body": "<section id=\"go-1\" class=\"c\" lang=\"ko\">\n<div class=\"hd\"><div class=\"tb\"><h2>코코틱스 앞으로 이동하기</h2><div class=\"pills\"><p class=\"pill do\">실습</p><p class=\"pill wb\">워크북</p><p class=\"pill per\">3교시</p></div></div></div>\n<p class=\"sub\">코코틱스를 <span class=\"p\">앞, 뒤로 </span>움직여볼까요?</p>\n<div class=\"fig\"><img src=\"assets/c3-30.jpg\" alt=\"코코틱스를 앞뒤로 움직이는 블록\" style=\"width:1704px;height:774px;object-fit:contain\"></div>\n</section>"
+},
+{
+"id": "go-2",
+"title": "코코틱스 오른쪽으로 이동하기",
+"frags": 0,
+"body": "<section id=\"go-2\" class=\"c\" lang=\"ko\">\n<div class=\"hd\"><div class=\"tb\"><h2>코코틱스 오른쪽으로 이동하기</h2><div class=\"pills\"><p class=\"pill do\">실습</p><p class=\"pill wb\">워크북</p><p class=\"pill per\">3교시</p></div></div></div>\n<p class=\"sub\">코코틱스가 <span class=\"b\">오른쪽으로 회전</span>할 수 있도록 코딩해볼까요?</p>\n<div class=\"fig\"><img src=\"assets/c3-31.jpg\" alt=\"오른쪽으로 회전하는 블록\" style=\"width:1603px;height:774px;object-fit:contain\"></div>\n</section>"
+},
+{
+"id": "go-3",
+"title": "코코틱스 왼쪽으로 이동하기",
+"frags": 0,
+"body": "<section id=\"go-3\" class=\"c\" lang=\"ko\">\n<div class=\"hd\"><div class=\"tb\"><h2>코코틱스 왼쪽으로 이동하기</h2><div class=\"pills\"><p class=\"pill do\">실습</p><p class=\"pill wb\">워크북</p><p class=\"pill per\">3교시</p></div></div></div>\n<p class=\"sub\">이번에는 <span class=\"p\">왼쪽 방향으로 회전</span>할 수 있도록 코딩해보세요!</p>\n<div class=\"fig\"><img src=\"assets/c3-32.jpg\" alt=\"왼쪽으로 회전하는 블록\" style=\"width:1625px;height:774px;object-fit:contain\"></div>\n</section>"
+},
+{
+"id": "turn",
+"title": "회전 방식은 세 가지예요",
+"frags": 0,
+"body": "<section id=\"turn\" class=\"c\" lang=\"ko\">\n<div class=\"hd\"><div class=\"tb\"><h2>회전 방식은 세 가지예요</h2><div class=\"pills\"><p class=\"pill per\">3교시</p></div></div></div>\n<p class=\"sub\">방금 만든 회전은 <span class=\"p\">포인트턴</span>이에요. 다른 방법도 있어요</p>\n<div class=\"shots\"><div class=\"shot\"><svg xmlns=\"http://www.w3.org/2000/svg\" width=\"400\" height=\"400\" viewBox=\"0 0 460 460\" style=\"width:400px;height:400px\"><g transform=\"translate(230 230)\"><g><animateTransform attributeName=\"transform\" type=\"rotate\" from=\"0\" to=\"360\" dur=\"6s\" repeatCount=\"indefinite\"/><g transform=\"translate(0 0)\"><path d=\"M-38 44V-30Q0 -86 38 -30V44Q38 54 28 54H-28Q-38 54 -38 44Z\" fill=\"#90CBAB\" stroke=\"#0B2239\" stroke-width=\"5\"/><circle cx=\"-14\" cy=\"-40\" r=\"6\" fill=\"#2F5597\"/><circle cx=\"14\" cy=\"-40\" r=\"6\" fill=\"#2F5597\"/><rect x=\"-24\" y=\"-12\" width=\"48\" height=\"50\" rx=\"6\" fill=\"#0B2239\"/><rect x=\"-58\" y=\"-28\" width=\"18\" height=\"56\" rx=\"7\" fill=\"#0B2239\"/><rect x=\"40\" y=\"-28\" width=\"18\" height=\"56\" rx=\"7\" fill=\"#0B2239\"/><path d=\"M-76 30V-16\" stroke=\"#C93A5B\" stroke-width=\"9\" stroke-linecap=\"round\" fill=\"none\"/><path d=\"M-90 -12L-76 -32L-62 -12Z\" fill=\"#C93A5B\"/><path d=\"M76 -30V16\" stroke=\"#C93A5B\" stroke-width=\"9\" stroke-linecap=\"round\" fill=\"none\"/><path d=\"M62 12L76 32L90 12Z\" fill=\"#C93A5B\"/></g></g><circle r=\"13\" fill=\"#FFE98A\" stroke=\"#C93A5B\" stroke-width=\"6\"/></g></svg><h3>포인트턴</h3><p class=\"ct\">두 바퀴가 <b>반대로</b> 돌아요<br>제자리에서 빙글 돌아요</p></div><div class=\"shot\"><svg xmlns=\"http://www.w3.org/2000/svg\" width=\"400\" height=\"400\" viewBox=\"0 0 460 460\" style=\"width:400px;height:400px\"><g transform=\"translate(230 230)\"><circle r=\"50\" fill=\"none\" stroke=\"#2F5597\" stroke-width=\"5\" stroke-dasharray=\"12 12\"/><g><animateTransform attributeName=\"transform\" type=\"rotate\" from=\"0\" to=\"360\" dur=\"9s\" repeatCount=\"indefinite\"/><g transform=\"translate(-50 0)\"><path d=\"M-38 44V-30Q0 -86 38 -30V44Q38 54 28 54H-28Q-38 54 -38 44Z\" fill=\"#90CBAB\" stroke=\"#0B2239\" stroke-width=\"5\"/><circle cx=\"-14\" cy=\"-40\" r=\"6\" fill=\"#2F5597\"/><circle cx=\"14\" cy=\"-40\" r=\"6\" fill=\"#2F5597\"/><rect x=\"-24\" y=\"-12\" width=\"48\" height=\"50\" rx=\"6\" fill=\"#0B2239\"/><rect x=\"-58\" y=\"-28\" width=\"18\" height=\"56\" rx=\"7\" fill=\"#0B2239\"/><rect x=\"40\" y=\"-28\" width=\"18\" height=\"56\" rx=\"7\" fill=\"#8A96A6\"/><path d=\"M-76 30V-16\" stroke=\"#C93A5B\" stroke-width=\"9\" stroke-linecap=\"round\" fill=\"none\"/><path d=\"M-90 -12L-76 -32L-62 -12Z\" fill=\"#C93A5B\"/><rect x=\"66\" y=\"-10\" width=\"20\" height=\"20\" rx=\"3\" fill=\"#44546A\"/></g></g><circle r=\"13\" fill=\"#FFE98A\" stroke=\"#C93A5B\" stroke-width=\"6\"/></g></svg><h3>스윙턴</h3><p class=\"ct\"><b>한 바퀴만</b> 돌아요<br>멈춘 바퀴를 중심으로 돌아요</p></div><div class=\"shot\"><svg xmlns=\"http://www.w3.org/2000/svg\" width=\"400\" height=\"400\" viewBox=\"0 0 460 460\" style=\"width:400px;height:400px\"><g transform=\"translate(230 230)\"><circle r=\"125\" fill=\"none\" stroke=\"#2F5597\" stroke-width=\"5\" stroke-dasharray=\"12 12\"/><g><animateTransform attributeName=\"transform\" type=\"rotate\" from=\"0\" to=\"360\" dur=\"12s\" repeatCount=\"indefinite\"/><g transform=\"translate(-125 0)\"><path d=\"M-38 44V-30Q0 -86 38 -30V44Q38 54 28 54H-28Q-38 54 -38 44Z\" fill=\"#90CBAB\" stroke=\"#0B2239\" stroke-width=\"5\"/><circle cx=\"-14\" cy=\"-40\" r=\"6\" fill=\"#2F5597\"/><circle cx=\"14\" cy=\"-40\" r=\"6\" fill=\"#2F5597\"/><rect x=\"-24\" y=\"-12\" width=\"48\" height=\"50\" rx=\"6\" fill=\"#0B2239\"/><rect x=\"-58\" y=\"-28\" width=\"18\" height=\"56\" rx=\"7\" fill=\"#0B2239\"/><rect x=\"40\" y=\"-28\" width=\"18\" height=\"56\" rx=\"7\" fill=\"#0B2239\"/><path d=\"M-76 30V-34\" stroke=\"#C93A5B\" stroke-width=\"9\" stroke-linecap=\"round\" fill=\"none\"/><path d=\"M-90 -30L-76 -50L-62 -30Z\" fill=\"#C93A5B\"/><path d=\"M76 12V-4\" stroke=\"#C93A5B\" stroke-width=\"9\" stroke-linecap=\"round\" fill=\"none\"/><path d=\"M62 0L76 -20L90 0Z\" fill=\"#C93A5B\"/></g></g><circle r=\"13\" fill=\"#FFE98A\" stroke=\"#C93A5B\" stroke-width=\"6\"/></g></svg><h3>커브턴</h3><p class=\"ct\">두 바퀴의 <b>속도가 달라요</b><br>둥글게 휘어 나아가요</p></div></div>\n</section>"
+},
+{
+"id": "turn-p",
+"title": "포인트턴",
+"frags": 0,
+"body": "<section id=\"turn-p\" class=\"c\" lang=\"ko\">\n<div class=\"hd\"><div class=\"tb\"><h2>포인트턴</h2><div class=\"pills\"><p class=\"pill do\">실습</p><p class=\"pill per\">3교시</p></div></div></div>\n<p class=\"sub\"><span class=\"p\">제자리</span>에서 방향만 바꿔요</p>\n<div class=\"two trn\"><div class=\"tv\"><svg xmlns=\"http://www.w3.org/2000/svg\" width=\"640\" height=\"640\" viewBox=\"0 0 460 460\" style=\"width:640px;height:640px\"><g transform=\"translate(230 230)\"><g><animateTransform attributeName=\"transform\" type=\"rotate\" from=\"0\" to=\"360\" dur=\"6s\" repeatCount=\"indefinite\"/><g transform=\"translate(0 0)\"><path d=\"M-38 44V-30Q0 -86 38 -30V44Q38 54 28 54H-28Q-38 54 -38 44Z\" fill=\"#90CBAB\" stroke=\"#0B2239\" stroke-width=\"5\"/><circle cx=\"-14\" cy=\"-40\" r=\"6\" fill=\"#2F5597\"/><circle cx=\"14\" cy=\"-40\" r=\"6\" fill=\"#2F5597\"/><rect x=\"-24\" y=\"-12\" width=\"48\" height=\"50\" rx=\"6\" fill=\"#0B2239\"/><rect x=\"-58\" y=\"-28\" width=\"18\" height=\"56\" rx=\"7\" fill=\"#0B2239\"/><rect x=\"40\" y=\"-28\" width=\"18\" height=\"56\" rx=\"7\" fill=\"#0B2239\"/><path d=\"M-76 30V-16\" stroke=\"#C93A5B\" stroke-width=\"9\" stroke-linecap=\"round\" fill=\"none\"/><path d=\"M-90 -12L-76 -32L-62 -12Z\" fill=\"#C93A5B\"/><path d=\"M76 -30V16\" stroke=\"#C93A5B\" stroke-width=\"9\" stroke-linecap=\"round\" fill=\"none\"/><path d=\"M62 12L76 32L90 12Z\" fill=\"#C93A5B\"/></g></g><circle r=\"13\" fill=\"#FFE98A\" stroke=\"#C93A5B\" stroke-width=\"6\"/></g></svg></div><div class=\"lst\"><div class=\"li\"><h3>두 바퀴</h3><p>같은 속도로 서로 <b>반대 방향</b></p></div><div class=\"li\"><h3>회전 중심 <span class=\"p\">(노란 점)</span></h3><p>두 바퀴의 <b>한가운데</b></p></div><div class=\"blk\"><p>왼쪽 <span class=\"dd\">앞으로</span> 속도 <span class=\"nn\">50</span> , 오른쪽 <span class=\"dd\">뒤로</span> 속도 <span class=\"nn\">50</span> 이동</p></div><div class=\"li hi\"><h3>이럴 때 좋아요</h3><p>좁은 곳에서 방향을 바꿀 때</p></div><p class=\"btn yt\"><a href=\"https://youtu.be/sehcdJ6LCHM\">포인트턴 영상 보기</a></p></div></div>\n</section>"
+},
+{
+"id": "turn-s",
+"title": "스윙턴",
+"frags": 0,
+"body": "<section id=\"turn-s\" class=\"c\" lang=\"ko\">\n<div class=\"hd\"><div class=\"tb\"><h2>스윙턴</h2><div class=\"pills\"><p class=\"pill do\">실습</p><p class=\"pill per\">3교시</p></div></div></div>\n<p class=\"sub\"><span class=\"p\">한쪽 바퀴</span>를 세워 두고 돌아요</p>\n<div class=\"two trn\"><div class=\"tv\"><svg xmlns=\"http://www.w3.org/2000/svg\" width=\"640\" height=\"640\" viewBox=\"0 0 460 460\" style=\"width:640px;height:640px\"><g transform=\"translate(230 230)\"><circle r=\"50\" fill=\"none\" stroke=\"#2F5597\" stroke-width=\"5\" stroke-dasharray=\"12 12\"/><g><animateTransform attributeName=\"transform\" type=\"rotate\" from=\"0\" to=\"360\" dur=\"9s\" repeatCount=\"indefinite\"/><g transform=\"translate(-50 0)\"><path d=\"M-38 44V-30Q0 -86 38 -30V44Q38 54 28 54H-28Q-38 54 -38 44Z\" fill=\"#90CBAB\" stroke=\"#0B2239\" stroke-width=\"5\"/><circle cx=\"-14\" cy=\"-40\" r=\"6\" fill=\"#2F5597\"/><circle cx=\"14\" cy=\"-40\" r=\"6\" fill=\"#2F5597\"/><rect x=\"-24\" y=\"-12\" width=\"48\" height=\"50\" rx=\"6\" fill=\"#0B2239\"/><rect x=\"-58\" y=\"-28\" width=\"18\" height=\"56\" rx=\"7\" fill=\"#0B2239\"/><rect x=\"40\" y=\"-28\" width=\"18\" height=\"56\" rx=\"7\" fill=\"#8A96A6\"/><path d=\"M-76 30V-16\" stroke=\"#C93A5B\" stroke-width=\"9\" stroke-linecap=\"round\" fill=\"none\"/><path d=\"M-90 -12L-76 -32L-62 -12Z\" fill=\"#C93A5B\"/><rect x=\"66\" y=\"-10\" width=\"20\" height=\"20\" rx=\"3\" fill=\"#44546A\"/></g></g><circle r=\"13\" fill=\"#FFE98A\" stroke=\"#C93A5B\" stroke-width=\"6\"/></g></svg></div><div class=\"lst\"><div class=\"li\"><h3>두 바퀴</h3><p>왼쪽은 <b>앞으로</b>, 오른쪽은 <b>멈춤</b></p></div><div class=\"li\"><h3>회전 중심 <span class=\"p\">(노란 점)</span></h3><p><b>멈춘 바퀴</b></p></div><div class=\"blk\"><p>왼쪽 <span class=\"dd\">앞으로</span> 속도 <span class=\"nn\">50</span> , 오른쪽 <span class=\"dd\">앞으로</span> 속도 <span class=\"nn\">0</span> 이동</p></div><div class=\"li hi\"><h3>이럴 때 좋아요</h3><p>모퉁이를 천천히 돌 때</p></div><p class=\"btn yt\"><a href=\"https://youtu.be/vj6PWxBknRk?si=cvY4GIR7_56PER_8\">스윙턴 영상 보기</a></p></div></div>\n</section>"
+},
+{
+"id": "turn-c",
+"title": "커브턴",
+"frags": 0,
+"body": "<section id=\"turn-c\" class=\"c\" lang=\"ko\">\n<div class=\"hd\"><div class=\"tb\"><h2>커브턴</h2><div class=\"pills\"><p class=\"pill do\">실습</p><p class=\"pill per\">3교시</p></div></div></div>\n<p class=\"sub\">앞으로 가면서 <span class=\"p\">둥글게</span> 돌아요</p>\n<div class=\"two trn\"><div class=\"tv\"><svg xmlns=\"http://www.w3.org/2000/svg\" width=\"640\" height=\"640\" viewBox=\"0 0 460 460\" style=\"width:640px;height:640px\"><g transform=\"translate(230 230)\"><circle r=\"125\" fill=\"none\" stroke=\"#2F5597\" stroke-width=\"5\" stroke-dasharray=\"12 12\"/><g><animateTransform attributeName=\"transform\" type=\"rotate\" from=\"0\" to=\"360\" dur=\"12s\" repeatCount=\"indefinite\"/><g transform=\"translate(-125 0)\"><path d=\"M-38 44V-30Q0 -86 38 -30V44Q38 54 28 54H-28Q-38 54 -38 44Z\" fill=\"#90CBAB\" stroke=\"#0B2239\" stroke-width=\"5\"/><circle cx=\"-14\" cy=\"-40\" r=\"6\" fill=\"#2F5597\"/><circle cx=\"14\" cy=\"-40\" r=\"6\" fill=\"#2F5597\"/><rect x=\"-24\" y=\"-12\" width=\"48\" height=\"50\" rx=\"6\" fill=\"#0B2239\"/><rect x=\"-58\" y=\"-28\" width=\"18\" height=\"56\" rx=\"7\" fill=\"#0B2239\"/><rect x=\"40\" y=\"-28\" width=\"18\" height=\"56\" rx=\"7\" fill=\"#0B2239\"/><path d=\"M-76 30V-34\" stroke=\"#C93A5B\" stroke-width=\"9\" stroke-linecap=\"round\" fill=\"none\"/><path d=\"M-90 -30L-76 -50L-62 -30Z\" fill=\"#C93A5B\"/><path d=\"M76 12V-4\" stroke=\"#C93A5B\" stroke-width=\"9\" stroke-linecap=\"round\" fill=\"none\"/><path d=\"M62 0L76 -20L90 0Z\" fill=\"#C93A5B\"/></g></g><circle r=\"13\" fill=\"#FFE98A\" stroke=\"#C93A5B\" stroke-width=\"6\"/></g></svg></div><div class=\"lst\"><div class=\"li\"><h3>두 바퀴</h3><p>둘 다 <b>앞으로</b>, 속도만 <b>다르게</b></p></div><div class=\"li\"><h3>회전 중심 <span class=\"p\">(노란 점)</span></h3><p>로봇의 <b>바깥쪽</b>, 느린 바퀴 쪽</p></div><div class=\"blk\"><p>왼쪽 <span class=\"dd\">앞으로</span> 속도 <span class=\"nn\">70</span> , 오른쪽 <span class=\"dd\">앞으로</span> 속도 <span class=\"nn\">30</span> 이동</p></div><div class=\"li hi\"><h3>이럴 때 좋아요</h3><p>굽은 길을 부드럽게 달릴 때</p></div><p class=\"btn yt\"><a href=\"https://youtu.be/dM4AsZa2LUg?si=Ush2yEXY999sgwBH\">커브턴 영상 보기</a></p></div></div>\n</section>"
+},
+{
+"id": "turn-quiz",
+"title": "어떤 회전일까?",
+"frags": 4,
+"body": "<section id=\"turn-quiz\" class=\"c\" lang=\"ko\">\n<div class=\"hd\"><div class=\"tb\"><h2>어떤 회전일까?</h2><div class=\"pills\"><p class=\"pill quiz\">웹앱 퀴즈</p><p class=\"pill per\">3교시</p></div></div></div>\n<p class=\"sub\">두 바퀴의 <span class=\"p\">방향과 속도</span>를 보고 골라요</p>\n<div class=\"rows\"><div class=\"row\"><p class=\"n\">1</p><div class=\"q\"><h3>왼쪽 앞으로 50 · 오른쪽 앞으로 0</h3><p class=\"op\">포인트턴 / 스윙턴 / 커브턴</p></div><p class=\"ans fragment\">스윙턴</p></div><div class=\"row\"><p class=\"n\">2</p><div class=\"q\"><h3>왼쪽 앞으로 50 · 오른쪽 뒤로 50</h3><p class=\"op\">포인트턴 / 스윙턴 / 커브턴</p></div><p class=\"ans fragment\">포인트턴</p></div><div class=\"row\"><p class=\"n\">3</p><div class=\"q\"><h3>왼쪽 앞으로 70 · 오른쪽 앞으로 30</h3><p class=\"op\">포인트턴 / 스윙턴 / 커브턴</p></div><p class=\"ans fragment\">커브턴</p></div><div class=\"row\"><p class=\"n\">4</p><div class=\"q\"><h3>막다른 골목에서 제자리로 돌아서려면?</h3><p class=\"op\">포인트턴 / 스윙턴 / 커브턴</p></div><p class=\"ans fragment\">포인트턴</p></div></div>\n</section>"
+},
+{
+"id": "key-1",
+"title": "방향키로 코코틱스 운전하기",
+"frags": 0,
+"body": "<section id=\"key-1\" class=\"c\" lang=\"ko\">\n<div class=\"hd\"><div class=\"tb\"><h2>방향키로 코코틱스 운전하기</h2><div class=\"pills\"><p class=\"pill do\">실습</p><p class=\"pill per\">3교시</p></div></div></div>\n<p class=\"sub\"><span class=\"p\">화살표 방향키</span>에 따라<br>코코틱스를 직접 조종하는 코드를 만들어볼까요?</p>\n<div class=\"fig\"><img src=\"assets/c3-34.jpg\" alt=\"방향키와 코코틱스의 움직임\" style=\"width:1438px;height:718px;object-fit:contain\"></div>\n</section>"
+},
+{
+"id": "key-2",
+"title": "방향키로 코코틱스 운전하기",
+"frags": 0,
+"body": "<section id=\"key-2\" class=\"c\" lang=\"ko\">\n<div class=\"hd\"><div class=\"tb\"><h2>방향키로 코코틱스 운전하기</h2><div class=\"pills\"><p class=\"pill do\">실습</p><p class=\"pill per\">3교시</p></div></div></div>\n<p class=\"sub\">키보드 <span class=\"p\">위쪽</span> 화살표를 누르면<br>코코틱스가 <span class=\"p\">직진</span>하도록 코드를 만들어봐요!</p>\n<div class=\"fig\"><img src=\"assets/c3-35.jpg\" alt=\"위쪽 화살표를 누르면 직진하는 코드\" style=\"width:1792px;height:389px;object-fit:contain\"></div>\n</section>"
+},
+{
+"id": "key-3",
+"title": "방향키로 코코틱스 운전하기",
+"frags": 0,
+"body": "<section id=\"key-3\" class=\"c\" lang=\"ko\">\n<div class=\"hd\"><div class=\"tb\"><h2>방향키로 코코틱스 운전하기</h2><div class=\"pills\"><p class=\"pill quiz\">웹앱 퀴즈</p><p class=\"pill do\">실습</p><p class=\"pill per\">3교시</p></div></div></div>\n<p class=\"sub\"><span class=\"p\">왼쪽, 아래쪽, 오른쪽</span> 화살표의 빈칸도 채워 봐요</p>\n<div class=\"stack\"><img src=\"assets/c3-36.jpg\" alt=\"왼쪽 화살표: 좌회전 코드\" style=\"width:1105px;height:238px;object-fit:contain\"><img src=\"assets/c3-37.jpg\" alt=\"아래쪽 화살표: 후진 코드\" style=\"width:1103px;height:238px;object-fit:contain\"><img src=\"assets/c3-38.jpg\" alt=\"오른쪽 화살표: 우회전 코드\" style=\"width:1131px;height:238px;object-fit:contain\"></div>\n</section>"
+},
+{
+"id": "key-4",
+"title": "방향키로 코코틱스 운전하기",
+"frags": 0,
+"body": "<section id=\"key-4\" class=\"c\" lang=\"ko\">\n<div class=\"hd\"><div class=\"tb\"><h2>방향키로 코코틱스 운전하기</h2><div class=\"pills\"><p class=\"pill do\">실습</p><p class=\"pill per\">3교시</p></div></div></div>\n<p class=\"sub\"><span class=\"p\">스페이스 키</span>를 누르면<br>코코틱스가 <span class=\"p\">멈추도록</span> 코드를 만들어봐요!</p>\n<div class=\"fig\"><img src=\"assets/c3-39.jpg\" alt=\"스페이스 키를 누르면 멈추는 코드\" style=\"width:1786px;height:718px;object-fit:contain\"></div>\n</section>"
+},
+{
+"id": "key-5",
+"title": "수동 운전 모드 코딩하기",
+"frags": 0,
+"body": "<section id=\"key-5\" class=\"c\" lang=\"ko\">\n<div class=\"hd\"><div class=\"tb\"><h2>수동 운전 모드 코딩하기</h2><div class=\"pills\"><p class=\"pill do\">실습</p><p class=\"pill link\">웹앱 활동</p><p class=\"pill per\">3교시</p></div></div></div>\n<p class=\"sub\">방향키에 따라서 코코틱스가 잘 움직이는지 실행해보세요!</p>\n<div class=\"fig\"><img src=\"assets/c3-40.jpg\" alt=\"방향키로 운전하는 완성 코드\" style=\"width:1529px;height:774px;object-fit:contain\"></div>\n</section>"
+},
+{
+"id": "line-1",
+"title": "코코틱스의 라인센서(적외선 센서)",
+"frags": 0,
+"body": "<section id=\"line-1\" class=\"c\" lang=\"ko\">\n<div class=\"hd\"><div class=\"tb\"><h2>코코틱스의 라인센서(적외선 센서)</h2><div class=\"pills\"><p class=\"pill per\">3교시</p></div></div></div>\n<p class=\"sub\">코코틱스는 바닥에 있는 <span class=\"p\">세 개의 라인센서</span>로 <span class=\"b\">라인을 인식해요!</span></p>\n<div class=\"fig\"><img src=\"assets/c3-44.jpg\" alt=\"코코틱스 바닥의 라인센서 세 개\" style=\"width:1792px;height:726px;object-fit:contain\"></div>\n</section>"
+},
+{
+"id": "line-2",
+"title": "방향에 따른 라인센서(적외선 센서) 값",
+"frags": 0,
+"body": "<section id=\"line-2\" class=\"c\" lang=\"ko\">\n<div class=\"hd\"><div class=\"tb\"><h2>방향에 따른 라인센서(적외선 센서) 값</h2><div class=\"pills\"><p class=\"pill wb\">워크북</p><p class=\"pill per\">3교시</p></div></div></div>\n<p class=\"sub\">코코틱스는 바닥에 있는 <span class=\"p\">세 개의 라인센서</span>로 <span class=\"b\">라인을 인식해요!</span></p>\n<div class=\"fig\"><img src=\"assets/c3-45.jpg\" alt=\"라인센서 값에 따른 이동 방향\" style=\"width:1543px;height:774px;object-fit:contain\"></div>\n</section>"
+},
+{
+"id": "now",
+"title": "실크로드의 현재 모습",
+"frags": 0,
+"body": "<section id=\"now\" class=\"c\" lang=\"ko\">\n<div class=\"hd\"><div class=\"tb\"><h2>실크로드의 현재 모습</h2><div class=\"pills\"><p class=\"pill per\">3교시</p></div></div></div>\n<p class=\"sub\">과거의 실크로드였던 지역은 현재 어떻게 변화했을까요?</p>\n<div class=\"fig\"><img src=\"assets/c3-47.jpg\" alt=\"부하라 기차역과 파미르 고원 도로\" style=\"width:1689px;height:734px;object-fit:contain\"></div>\n<p class=\"cr\">이미지 출처: Talgo 250 Afrosiyob 05-06, Bukhara station © Koshekans, Wikimedia Commons, CC BY 4.0, (CC0 1.0)</p>\n</section>"
+},
+{
+"id": "auto",
+"title": "자율주행은 어떻게 안전한 이동을 도울까?",
+"frags": 0,
+"body": "<section id=\"auto\" class=\"c\" lang=\"ko\">\n<div class=\"hd\"><div class=\"tb\"><h2>자율주행은 어떻게 안전한 이동을 도울까?</h2><div class=\"pills\"><p class=\"pill ask\">웹앱 의견</p><p class=\"pill per\">3교시</p></div></div></div>\n<p class=\"sub\">실크로드를 <span class=\"b\">자율주행차</span>로 달린다면 무엇이 달라질까요?</p>\n<div class=\"grid big c38\" style=\"grid-template-columns:repeat(2,1fr)\"><div class=\"card \"><h3>도로 살피기</h3><p class=\"ct\">도로 상태를 바로바로 확인해 위험한 길을<br>피해요</p></div><div class=\"card \"><h3>부딪힘 막기</h3><p class=\"ct\">센서로 장애물과 동물을 감지해요</p></div><div class=\"card \"><h3>길 찾기</h3><p class=\"ct\">사막에서도 위치를 확인해 목적지를 찾아요</p></div><div class=\"card \"><h3>운전 돕기</h3><p class=\"ct\">운전자가 피곤해도 안전하게 운전을 도와요</p></div></div>\n</section>"
+},
+{
+"id": "wrap-3",
+"title": "3교시 정리",
+"frags": 3,
+"body": "<section id=\"wrap-3\" class=\"c\" lang=\"ko\">\n<div class=\"hd\"><div class=\"tb\"><h2>3교시 정리</h2><div class=\"pills\"><p class=\"pill quiz\">웹앱 퀴즈</p><p class=\"pill per\">3교시</p></div></div></div>\n<div class=\"rows few\"><div class=\"row\"><p class=\"n\">1</p><div class=\"q\"><h3>옛날보다 다른 나라 물건을 쉽게 살 수 있는 까닭은?</h3></div><p class=\"ans fragment\">이동수단의 발달</p></div><div class=\"row\"><p class=\"n\">2</p><div class=\"q\"><h3>오른쪽으로 포인트턴 하려면 두 바퀴를 어떻게?</h3></div><p class=\"ans fragment\">왼쪽 앞으로, 오른쪽 뒤로</p></div><div class=\"row\"><p class=\"n\">3</p><div class=\"q\"><h3>스스로 선을 따라가게 해 주는 센서는?</h3></div><p class=\"ans fragment\">라인(적외선) 센서</p></div></div>\n</section>"
+},
+{
+"id": "p4",
+"title": "코코낙타와 함께 실크로드 여행",
+"frags": 0,
+"body": "<section id=\"p4\" class=\"dv\" lang=\"ko\">\n<div class=\"panel\"><p class=\"chip\">4교시</p><h1>코코낙타와 함께<br>실크로드 여행</h1><p class=\"ds\">라인센서로 길을 따라 스스로 달리게 만들어요</p></div>\n<img class=\"boy\" src=\"assets/b.png\" alt=\"노트북에서 로켓이 날아오르는 그림\"  style=\"width:560px;height:436px;object-fit:contain\">\n</section>",
+"sec": "4교시: 라인센서, 코코낙타 자율주행, 안전안내 신호"
+},
+{
+"id": "line-quiz",
+"title": "센서 값을 보고 움직여 봐요",
+"frags": 4,
+"body": "<section id=\"line-quiz\" class=\"c\" lang=\"ko\">\n<div class=\"hd\"><div class=\"tb\"><h2>센서 값을 보고 움직여 봐요</h2><div class=\"pills\"><p class=\"pill quiz\">웹앱 퀴즈</p><p class=\"pill per\">4교시</p></div></div></div>\n<p class=\"sub\">라인을 인식하면 <span class=\"p\">1</span>, 인식하지 않으면 <span class=\"b\">0</span>이에요</p>\n<div class=\"rows\"><div class=\"row\"><p class=\"n\">1</p><div class=\"q\"><h3>010</h3><p class=\"op\">좌회전 / 직진 / 우회전 / 멈춤</p></div><p class=\"ans fragment\">직진</p></div><div class=\"row\"><p class=\"n\">2</p><div class=\"q\"><h3>100</h3><p class=\"op\">좌회전 / 직진 / 우회전 / 멈춤</p></div><p class=\"ans fragment\">좌회전</p></div><div class=\"row\"><p class=\"n\">3</p><div class=\"q\"><h3>001</h3><p class=\"op\">좌회전 / 직진 / 우회전 / 멈춤</p></div><p class=\"ans fragment\">우회전</p></div><div class=\"row\"><p class=\"n\">4</p><div class=\"q\"><h3>111</h3><p class=\"op\">좌회전 / 직진 / 우회전 / 멈춤</p></div><p class=\"ans fragment\">멈춤 (쉼터 도착)</p></div></div>\n</section>"
+},
+{
+"id": "re-4",
+"title": "코코틱스 다시 연결하기",
+"frags": 0,
+"body": "<section id=\"re-4\" class=\"c\" lang=\"ko\">\n<div class=\"hd\"><div class=\"tb\"><h2>코코틱스 다시 연결하기</h2><div class=\"pills\"><p class=\"pill do\">실습</p><p class=\"pill link\">웹앱 활동</p><p class=\"pill per\">4교시</p></div></div></div>\n<div class=\"grid big num c34\" style=\"grid-template-columns:repeat(4,1fr)\"><div class=\"card \"><h3>1</h3><p class=\"ct\">스크래치 링크를<br>먼저 켜고<br>비트블록AI를 열어요</p></div><div class=\"card \"><h3>2</h3><p class=\"ct\">코코틱스 전원을<br>켜고 LED가 하나씩<br>켜지는지 봐요</p></div><div class=\"card \"><h3>3</h3><p class=\"ct\">기기번호를 맞춰<br>연결해요</p></div><div class=\"card \"><h3>4</h3><p class=\"ct\">확장 기능에<br>코코틱스가 있는지<br>봐요</p></div></div><p class=\"tip\">배터리가 약하면 선을 잘 못 따라가요. 느려졌다면 선생님께 말해요</p>\n</section>"
+},
+{
+"id": "ls-1",
+"title": "라인센서 블록 알아보기",
+"frags": 0,
+"body": "<section id=\"ls-1\" class=\"c\" lang=\"ko\">\n<div class=\"hd\"><div class=\"tb\"><h2>라인센서 블록 알아보기</h2><div class=\"pills\"><p class=\"pill do\">실습</p><p class=\"pill per\">4교시</p></div></div></div>\n<p class=\"sub\">라인센서 블록을 알아볼까요?</p>\n<div class=\"fig\"><img src=\"assets/c4-13.jpg\" alt=\"라인센서 블록 종류\" style=\"width:1792px;height:664px;object-fit:contain\"></div>\n</section>"
+},
+{
+"id": "ls-2",
+"title": "방향별 라인센서의 값 확인하기",
+"frags": 0,
+"body": "<section id=\"ls-2\" class=\"c\" lang=\"ko\">\n<div class=\"hd\"><div class=\"tb\"><h2>방향별 라인센서의 값 확인하기</h2><div class=\"pills\"><p class=\"pill do\">실습</p><p class=\"pill link\">웹앱 활동</p><p class=\"pill per\">4교시</p></div></div></div>\n<p class=\"sub\">라인센서로 <span class=\"p\">선을 감지할 때</span>와 <span class=\"b\">감지하지 않을 때</span>의 값을 직접 확인해보세요!</p>\n<div class=\"fig\"><img src=\"assets/c4-14.jpg\" alt=\"라인센서 값을 말하게 하는 코드\" style=\"width:1792px;height:694px;object-fit:contain\"></div>\n</section>"
+},
+{
+"id": "robot",
+"title": "로봇은 이렇게 움직여요",
+"frags": 2,
+"body": "<section id=\"robot\" class=\"c\" lang=\"ko\">\n<div class=\"hd\"><div class=\"tb\"><h2>로봇은 이렇게 움직여요</h2><div class=\"pills\"><p class=\"pill quiz\">웹앱 퀴즈</p><p class=\"pill per\">4교시</p></div></div></div>\n<p class=\"sub\">빈칸에 들어갈 말을 골라요</p>\n<div class=\"tb3\"><div class=\"r h\"><p>로봇</p><p>센서가 알아채요</p><p>코드가 정해요</p><p>액추에이터가 움직여요</p></div><div class=\"r\"><p>자동문</p><p>사람이 왔다</p><p>오면 문을 연다</p><p>모터가 문을 연다</p></div><div class=\"r\"><p>로봇청소기</p><p>앞에 벽이 있다</p><p>막히면 방향을 바꾼다</p><p class=\"ans fragment\">바퀴 모터가 돈다</p></div><div class=\"r\"><p>코코낙타</p><p class=\"ans fragment\">라인센서 값이 111이다</p><p>111이면 쉰다</p><p>바퀴 모터가 멈춘다</p></div></div>\n</section>"
+},
+{
+"id": "ready",
+"title": "‘코코낙타와 실크로드 여행’ 준비하기",
+"frags": 0,
+"body": "<section id=\"ready\" class=\"c\" lang=\"ko\">\n<div class=\"hd\"><div class=\"tb\"><h2>‘코코낙타와 실크로드 여행’ 준비하기</h2><div class=\"pills\"><p class=\"pill do\">실습</p><p class=\"pill per\">4교시</p></div></div></div>\n<p class=\"sub\">실크로드 여행을 떠날 준비를 해볼까요?</p>\n<div class=\"fig\"><img src=\"assets/c4-17.jpg\" alt=\"도자기와 양탄자를 접어 코코틱스에 올리기\" style=\"width:1792px;height:705px;object-fit:contain\"></div>\n</section>"
+},
+{
+"id": "demo-4",
+"title": "‘코코낙타와 실크로드 여행’ 실행 영상",
+"frags": 0,
+"body": "<section id=\"demo-4\" class=\"c\" lang=\"ko\">\n<div class=\"hd\"><div class=\"tb\"><h2>‘코코낙타와 실크로드 여행’ 실행 영상</h2><div class=\"pills\"><p class=\"pill per\">4교시</p></div></div></div>\n<div class=\"fig\"><video controls playsinline preload=\"none\" poster=\"assets/c4-18.jpg\" src=\"assets/v4.mp4\" style=\"width:1780px;height:760px;object-fit:contain\"></video></div>\n</section>"
+},
+{
+"id": "step-4",
+"title": "실크로드 여행 3단계",
+"frags": 0,
+"body": "<section id=\"step-4\" class=\"c\" lang=\"ko\">\n<div class=\"hd\"><div class=\"tb\"><h2>실크로드 여행 3단계</h2><div class=\"pills\"><p class=\"pill do\">실습</p><p class=\"pill per\">4교시</p></div></div></div>\n<div class=\"grid big c38\" style=\"grid-template-columns:repeat(3,1fr)\"><div class=\"card \"><h3>STEP 1</h3><p class=\"ct\">코코낙타가 <b>라인을 따라</b><br>실크로드를 이동해요</p></div><div class=\"card \"><h3>STEP 2</h3><p class=\"ct\">오아시스 도시와<br>카라반사라이에 도착하면<br><b>멈추었다가</b> 이동해요</p></div><div class=\"card \"><h3>STEP 3</h3><p class=\"ct\">모래폭풍을 만나면 <b>부저와<br>LED</b>로 안전안내를 해요</p></div></div>\n</section>"
+},
+{
+"id": "open-4",
+"title": "‘코코낙타와 실크로드 여행’ 배포파일 열기",
+"frags": 0,
+"body": "<section id=\"open-4\" class=\"c\" lang=\"ko\">\n<div class=\"hd\"><div class=\"tb\"><h2>‘코코낙타와 실크로드 여행’ 배포파일 열기</h2><div class=\"pills\"><p class=\"pill do\">실습</p><p class=\"pill link\">웹앱 활동</p><p class=\"pill per\">4교시</p></div></div></div>\n<p class=\"sub\">배포파일(4차시_코코낙타와 실크로드 여행_배포.sb3)을 열어주세요!</p>\n<div class=\"fig\"><img src=\"assets/c4-20.jpg\" alt=\"4차시 배포 파일 열기\" style=\"width:1792px;height:706px;object-fit:contain\"></div>\n</section>"
+},
+{
+"id": "s1-1",
+"title": "1단계: 코코낙타가 라인을 따라 이동해요",
+"frags": 0,
+"body": "<section id=\"s1-1\" class=\"c\" lang=\"ko\">\n<div class=\"hd\"><div class=\"tb\"><h2>1단계: 코코낙타가 라인을 따라 이동해요</h2><div class=\"pills\"><p class=\"pill do\">실습</p><p class=\"pill per\">4교시</p></div></div></div>\n<p class=\"sub\">낙타 스프라이트에서 실크로드 여행을 시작해요!</p>\n<div class=\"fig\"><img src=\"assets/c4-21.jpg\" alt=\"초기화하고 실크로드 여행 신호 보내기\" style=\"width:1792px;height:714px;object-fit:contain\"></div>\n</section>"
+},
+{
+"id": "s1-2",
+"title": "1단계: 코코낙타가 라인을 따라 이동해요",
+"frags": 0,
+"body": "<section id=\"s1-2\" class=\"c\" lang=\"ko\">\n<div class=\"hd\"><div class=\"tb\"><h2>1단계: 코코낙타가 라인을 따라 이동해요</h2><div class=\"pills\"><p class=\"pill quiz\">웹앱 퀴즈</p><p class=\"pill do\">실습</p><p class=\"pill per\">4교시</p></div></div></div>\n<p class=\"sub\">코코낙타가 실크로드를 따라 이동하도록<br><span class=\"b\">아래의 라인트레이싱 코드를 완성</span>해보세요!</p>\n<div class=\"fig\"><img src=\"assets/c4-22.jpg\" alt=\"라인트레이싱 코드의 빈칸\" style=\"width:1620px;height:718px;object-fit:contain\"></div>\n</section>"
+},
+{
+"id": "s1-3",
+"title": "1단계: 코코낙타가 라인을 따라 이동해요",
+"frags": 0,
+"body": "<section id=\"s1-3\" class=\"c\" lang=\"ko\">\n<div class=\"hd\"><div class=\"tb\"><h2>1단계: 코코낙타가 라인을 따라 이동해요</h2><div class=\"pills\"><p class=\"pill do\">실습</p><p class=\"pill per\">4교시</p></div></div></div>\n<p class=\"sub\">코코낙타가 라인을 따라 잘 이동하는지 실행해보세요!</p>\n<div class=\"fig\"><img src=\"assets/c4-23.jpg\" alt=\"라인트레이싱 완성 코드\" style=\"width:1774px;height:774px;object-fit:contain\"></div>\n</section>"
+},
+{
+"id": "s2-1",
+"title": "2단계: 코코낙타가 쉼터에 도착하면 멈추었다가 이동해요",
+"frags": 0,
+"body": "<section id=\"s2-1\" class=\"c\" lang=\"ko\">\n<div class=\"hd\"><div class=\"tb\"><h2 class=\"sm\">2단계: 코코낙타가 쉼터에 도착하면 멈추었다가 이동해요</h2><div class=\"pills\"><p class=\"pill do\">실습</p><p class=\"pill per\">4교시</p></div></div></div>\n<p class=\"sub\">코코낙타는 <span class=\"b\">3개의 라인센서에 불</span>이 들어오면 주행을 멈춰요</p>\n<div class=\"fig\"><img src=\"assets/c4-24.jpg\" alt=\"센서 값 111에서 3초 멈추는 코드\" style=\"width:1730px;height:774px;object-fit:contain\"></div>\n</section>"
+},
+{
+"id": "stuck",
+"title": "코코낙타가 쉼터에서 안 움직여요!",
+"frags": 3,
+"body": "<section id=\"stuck\" class=\"c\" lang=\"ko\">\n<div class=\"hd\"><div class=\"tb\"><h2>코코낙타가 쉼터에서 안 움직여요!</h2><div class=\"pills\"><p class=\"pill quiz\">웹앱 퀴즈</p><p class=\"pill per\">4교시</p></div></div></div>\n<div class=\"rows few\"><div class=\"row\"><p class=\"n\">1</p><div class=\"q\"><h3>3초 쉰 뒤에도 센서 값은 여전히 111이다</h3><p class=\"op\">O / X</p></div><p class=\"ans fragment\">O</p></div><div class=\"row\"><p class=\"n\">2</p><div class=\"q\"><h3>그래서 코드는 어떻게 될까?</h3><p class=\"op\">다시 출발한다 / 계속 멈추기만 한다</p></div><p class=\"ans fragment\">계속 멈추기만 한다</p></div><div class=\"row\"><p class=\"n\">3</p><div class=\"q\"><h3>다시 출발하려면?</h3><p class=\"op\">뒤집는다 / 앞으로 조금 움직여 라인에서 벗어난다</p></div><p class=\"ans fragment\">앞으로 조금 움직인다</p></div></div>\n</section>"
+},
+{
+"id": "s2-2",
+"title": "2단계: 코코낙타가 쉼터에 도착하면 멈추었다가 이동해요",
+"frags": 0,
+"body": "<section id=\"s2-2\" class=\"c\" lang=\"ko\">\n<div class=\"hd\"><div class=\"tb\"><h2 class=\"sm\">2단계: 코코낙타가 쉼터에 도착하면 멈추었다가 이동해요</h2><div class=\"pills\"><p class=\"pill do\">실습</p><p class=\"pill per\">4교시</p></div></div></div>\n<p class=\"sub\">코코낙타가 멈췄다가<span class=\"b\"> 다시 출발하려면</span> 어떻게 해야 할까요?</p>\n<div class=\"fig\"><img src=\"assets/c4-25.jpg\" alt=\"라인에서 벗어나 다시 출발하는 코드\" style=\"width:1666px;height:774px;object-fit:contain\"></div>\n</section>"
+},
+{
+"id": "s2-3",
+"title": "2단계: 코코낙타가 쉼터에 도착하면 멈추었다가 이동해요",
+"frags": 0,
+"body": "<section id=\"s2-3\" class=\"c\" lang=\"ko\">\n<div class=\"hd\"><div class=\"tb\"><h2 class=\"sm\">2단계: 코코낙타가 쉼터에 도착하면 멈추었다가 이동해요</h2><div class=\"pills\"><p class=\"pill do\">실습</p><p class=\"pill link\">웹앱 활동</p><p class=\"pill per\">4교시</p></div></div></div>\n<p class=\"sub\">코코낙타가 실크로드 라인 트레이싱을 잘 완주하는지 실행해 볼까요?</p>\n<div class=\"fig\"><img src=\"assets/c4-26.jpg\" alt=\"2단계까지 완성한 코드\" style=\"width:1195px;height:774px;object-fit:contain\"></div>\n</section>"
+},
+{
+"id": "s3-1",
+"title": "3단계: 모래폭풍을 만나면 안전안내를 해요",
+"frags": 0,
+"body": "<section id=\"s3-1\" class=\"c\" lang=\"ko\">\n<div class=\"hd\"><div class=\"tb\"><h2>3단계: 모래폭풍을 만나면 안전안내를 해요</h2><div class=\"pills\"><p class=\"pill do\">실습</p><p class=\"pill per\">4교시</p></div></div></div>\n<p class=\"sub\">실크로드를 여행하던 코코낙타가 <span class=\"b\">모래폭풍을 만났을 때</span>,<br>부저와 LED로 <span class=\"p\">위험을 알리는 코드</span>를 만들어볼까요?</p>\n<div class=\"fig\"><img src=\"assets/c4-27.jpg\" alt=\"모래폭풍을 누르면 안전안내 신호를 보내는 코드\" style=\"width:1790px;height:718px;object-fit:contain\"></div>\n</section>"
+},
+{
+"id": "s3-2",
+"title": "3단계: 모래폭풍을 만나면 안전안내를 해요",
+"frags": 0,
+"body": "<section id=\"s3-2\" class=\"c\" lang=\"ko\">\n<div class=\"hd\"><div class=\"tb\"><h2>3단계: 모래폭풍을 만나면 안전안내를 해요</h2><div class=\"pills\"><p class=\"pill quiz\">웹앱 퀴즈</p><p class=\"pill do\">실습</p><p class=\"pill per\">4교시</p></div></div></div>\n<p class=\"sub\">코코낙타가 ‘안전안내’ 신호를 받았을 때,<br>멈추도록 코딩해볼까요?</p>\n<div class=\"fig\"><img src=\"assets/c4-28.jpg\" alt=\"안전안내 신호를 받으면 멈추는 코드\" style=\"width:1792px;height:461px;object-fit:contain\"></div>\n</section>"
+},
+{
+"id": "s3-3",
+"title": "3단계: 모래폭풍을 만나면 안전안내를 해요",
+"frags": 0,
+"body": "<section id=\"s3-3\" class=\"c\" lang=\"ko\">\n<div class=\"hd\"><div class=\"tb\"><h2>3단계: 모래폭풍을 만나면 안전안내를 해요</h2><div class=\"pills\"><p class=\"pill do\">실습</p><p class=\"pill link\">웹앱 활동</p><p class=\"pill per\">4교시</p></div></div></div>\n<p class=\"sub\">여러분이 생각한 모래폭풍의 <span class=\"p\">아이콘</span>과 <span class=\"p\">경보음</span>을 직접 표현해보세요!</p>\n<div class=\"fig\"><img src=\"assets/c4-29.jpg\" alt=\"모래폭풍 아이콘과 경보음 표현하기\" style=\"width:1758px;height:774px;object-fit:contain\"></div>\n</section>"
+},
+{
+"id": "s3-4",
+"title": "3단계: 모래폭풍을 만나면 안전안내를 해요",
+"frags": 0,
+"body": "<section id=\"s3-4\" class=\"c\" lang=\"ko\">\n<div class=\"hd\"><div class=\"tb\"><h2>3단계: 모래폭풍을 만나면 안전안내를 해요</h2><div class=\"pills\"><p class=\"pill do\">실습</p><p class=\"pill per\">4교시</p></div></div></div>\n<p class=\"sub\">예시코드와 여러분이 만든 코드를 비교해 보며 실행해보세요!</p>\n<div class=\"fig\"><img src=\"assets/c4-30.jpg\" alt=\"모래폭풍 안전안내 예시 코드\" style=\"width:1291px;height:774px;object-fit:contain\"></div>\n</section>"
+},
+{
+"id": "water",
+"title": "미션! 물이 부족할 때 알려주는 코드 만들기",
+"frags": 0,
+"body": "<section id=\"water\" class=\"c\" lang=\"ko\">\n<div class=\"hd\"><div class=\"tb\"><h2>미션! 물이 부족할 때 알려주는 코드 만들기</h2><div class=\"pills\"><p class=\"pill do\">실습</p><p class=\"pill per\">4교시</p></div></div></div>\n<p class=\"sub\">실크로드에서 물이 부족할 때, 부저와 LED로 어떻게 표현할 수 있을까요?</p>\n<div class=\"fig\"><img src=\"assets/c4-31.jpg\" alt=\"미션: 물이 부족할 때 알려 주는 코드\" style=\"width:1777px;height:774px;object-fit:contain\"></div>\n</section>"
+},
+{
+"id": "water-2",
+"title": "미션! 물이 부족할 때 알려주는 코드 만들기",
+"frags": 0,
+"body": "<section id=\"water-2\" class=\"c\" lang=\"ko\">\n<div class=\"hd\"><div class=\"tb\"><h2>미션! 물이 부족할 때 알려주는 코드 만들기</h2><div class=\"pills\"><p class=\"pill do\">실습</p><p class=\"pill per\">4교시</p></div></div></div>\n<p class=\"sub\">물이 부족할 때 울리는 예시코드와<br>여러분의 코드를 비교해 보며 실행해 볼까요?</p>\n<div class=\"fig\"><img src=\"assets/c4-32.jpg\" alt=\"물 부족 안내 예시 코드\" style=\"width:1307px;height:718px;object-fit:contain\"></div>\n</section>"
+},
+{
+"id": "trip",
+"title": "코코낙타와 함께 실크로드를 여행해요!",
+"frags": 0,
+"body": "<section id=\"trip\" class=\"c\" lang=\"ko\">\n<div class=\"hd\"><div class=\"tb\"><h2>코코낙타와 함께 실크로드를 여행해요!</h2><div class=\"pills\"><p class=\"pill do\">실습</p><p class=\"pill per\">4교시</p></div></div></div>\n<p class=\"sub\">코코낙타와 함께 라인을 따라 실크로드를 이동해봐요!</p>\n<div class=\"fig\"><img src=\"assets/c4-34.jpg\" alt=\"실크로드 지도 위를 달리는 코코틱스\" style=\"width:1095px;height:774px;object-fit:contain\"></div>\n</section>"
+},
+{
+"id": "sign",
+"title": "나만의 실크로드 안내 신호 만들기",
+"frags": 0,
+"body": "<section id=\"sign\" class=\"c\" lang=\"ko\">\n<div class=\"hd\"><div class=\"tb\"><h2>나만의 실크로드 안내 신호 만들기</h2><div class=\"pills\"><p class=\"pill link\">웹앱 활동</p><p class=\"pill wb\">워크북</p><p class=\"pill per\">4교시</p></div></div></div>\n<p class=\"sub\">실크로드 여행에서 필요한 나만의 안내 신호를 만들어볼까요?</p>\n<div class=\"fig\"><img src=\"assets/c4-35.jpg\" alt=\"나만의 안내 신호 그리기\" style=\"width:1792px;height:690px;object-fit:contain\"></div>\n</section>"
+},
+{
+"id": "future",
+"title": "자율주행은 문화 교류를 어떻게 바꿀까?",
+"frags": 0,
+"body": "<section id=\"future\" class=\"c\" lang=\"ko\">\n<div class=\"hd\"><div class=\"tb\"><h2>자율주행은 문화 교류를 어떻게 바꿀까?</h2><div class=\"pills\"><p class=\"pill ask\">웹앱 의견</p><p class=\"pill per\">4교시</p></div></div></div>\n<p class=\"sub\">과거의 실크로드처럼 <span class=\"p\">미래의 길</span>은 사람과 문화를 어떻게 이어 줄까요?</p>\n<div class=\"grid big c38\" style=\"grid-template-columns:repeat(2,1fr)\"><div class=\"card \"><h3>배송 드론</h3><p class=\"ct\">세계 여러 나라의 음식과 물건을 집에서 빨리<br>받아요</p></div><div class=\"card \"><h3>무인 유람선</h3><p class=\"ct\">섬에 사는 사람과 관광객의 이동을 도와줘요</p></div><div class=\"card \"><h3>무인 셔틀</h3><p class=\"ct\">국경을 넘어 다른 나라의 축제와 유적지에<br>쉽게 가요</p></div><div class=\"card \"><h3>교통 약자 모빌리티</h3><p class=\"ct\">나이나 장애에 상관없이 누구나 문화 공간을<br>다녀요</p></div></div>\n</section>"
+},
+{
+"id": "bell",
+"title": "마지막 골든벨",
+"frags": 5,
+"body": "<section id=\"bell\" class=\"c\" lang=\"ko\">\n<div class=\"hd\"><div class=\"tb\"><h2>마지막 골든벨</h2><div class=\"pills\"><p class=\"pill quiz\">웹앱 퀴즈</p><p class=\"pill per\">4교시</p></div></div></div>\n<div class=\"rows\"><div class=\"row\"><p class=\"n\">1</p><div class=\"q\"><h3>네모가 아닌 국기를 쓰는 나라는?</h3></div><p class=\"ans fragment\">네팔</p></div><div class=\"row\"><p class=\"n\">2</p><div class=\"q\"><h3>라인센서는 센서일까, 액추에이터일까?</h3></div><p class=\"ans fragment\">센서</p></div><div class=\"row\"><p class=\"n\">3</p><div class=\"q\"><h3>머신러닝은 무엇을 보고 규칙을 찾을까?</h3></div><p class=\"ans fragment\">데이터</p></div><div class=\"row\"><p class=\"n\">4</p><div class=\"q\"><h3>라인센서 값이 100이면 어느 쪽으로?</h3></div><p class=\"ans fragment\">좌회전</p></div><div class=\"row\"><p class=\"n\">5</p><div class=\"q\"><h3>실크로드의 여행자 숙소 이름은?</h3></div><p class=\"ans fragment\">카라반사라이</p></div></div>\n</section>"
+},
+{
+"id": "wrap-4",
+"title": "오늘 배운 내용을 정리해 봐요",
+"frags": 0,
+"body": "<section id=\"wrap-4\" class=\"c\" lang=\"ko\">\n<div class=\"hd\"><div class=\"tb\"><h2>오늘 배운 내용을 정리해 봐요</h2><div class=\"pills\"><p class=\"pill per\">4교시</p></div></div></div>\n<div class=\"grid big c38\" style=\"grid-template-columns:repeat(2,1fr)\"><div class=\"card \"><h3>1교시</h3><p class=\"ct\">국기에는 그 나라가 소중하게 여기는 가치가<br>담겨 있어요</p></div><div class=\"card \"><h3>2교시</h3><p class=\"ct\">인공지능은 데이터를 보고 규칙을 찾아<br>배워요</p></div><div class=\"card \"><h3>3교시</h3><p class=\"ct\">이동수단이 발달하면서 세계의 무역과 교류가<br>달라졌어요</p></div><div class=\"card \"><h3>4교시</h3><p class=\"ct\">라인센서가 감지한 값으로 코코낙타가 스스로<br>달렸어요</p></div></div>\n</section>"
+},
+{
+"id": "end",
+"title": "함께해서 즐거웠어요",
+"frags": 0,
+"body": "<section id=\"end\" class=\"dv\" lang=\"ko\">\n<div class=\"endb\"><img src=\"assets/d.png\" alt=\"세계를 상상하며 책을 읽는 아이\" style=\"width:640px;height:720px;object-fit:contain\"><h1>함께해서 즐거웠어요</h1><p class=\"ds\">※ 이 자료에는 생성형 인공지능(AI)으로 만든 이미지가 일부 들어 있습니다.</p></div>\n</section>"
+}
+]
+}
