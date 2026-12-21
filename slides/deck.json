@@ -698,9 +698,9 @@
 },
 {
 "id": "robot",
-"title": "로봇은 이렇게 움직여요",
-"frags": 2,
-"body": "<section id=\"robot\" class=\"c\" lang=\"ko\">\n<div class=\"hd\"><div class=\"tb\"><h2>로봇은 이렇게 움직여요</h2><div class=\"pills\"><p class=\"pill quiz\">웹앱 퀴즈</p><p class=\"pill per\">4교시</p></div></div></div>\n<p class=\"sub\">빈칸에 들어갈 말을 골라요</p>\n<div class=\"tb3\"><div class=\"r h\"><p>로봇</p><p>센서가 알아채요</p><p>코드가 정해요</p><p>액추에이터가 움직여요</p></div><div class=\"r\"><p>자동문</p><p>사람이 왔다</p><p>오면 문을 연다</p><p>모터가 문을 연다</p></div><div class=\"r\"><p>로봇청소기</p><p>앞에 벽이 있다</p><p>막히면 방향을 바꾼다</p><p class=\"ans fragment\">바퀴 모터가 돈다</p></div><div class=\"r\"><p>코코낙타</p><p class=\"ans fragment\">라인센서 값이 111이다</p><p>111이면 쉰다</p><p>바퀴 모터가 멈춘다</p></div></div>\n</section>"
+"title": "코코낙타는 어떻게 길을 따라갈까?",
+"frags": 3,
+"body": "<section id=\"robot\" class=\"c\" lang=\"ko\">\n<div class=\"hd\"><div class=\"tb\"><h2>코코낙타는 어떻게 길을 따라갈까?</h2><div class=\"pills\"><p class=\"pill quiz\">웹앱 퀴즈</p><p class=\"pill per\">4교시</p></div></div></div>\n<p class=\"sub\">코코낙타의 <span class=\"b\">눈</span>, <span class=\"p\">머리</span>, <span class=\"b\">다리</span>가 하는 일을 찾아봐요</p>\n<div class=\"rows few\"><div class=\"row\"><p class=\"n\">1</p><div class=\"q\"><h3>바닥에 검은 선이 있는지 살피는 것은?</h3><p class=\"op\">라인센서 / 코드 / 바퀴 모터</p></div><p class=\"ans fragment\">라인센서</p></div><div class=\"row\"><p class=\"n\">2</p><div class=\"q\"><h3>“선이 왼쪽에 있으면 왼쪽으로 돌자”라고 정하는 것은?</h3><p class=\"op\">라인센서 / 코드 / 바퀴 모터</p></div><p class=\"ans fragment\">코드</p></div><div class=\"row\"><p class=\"n\">3</p><div class=\"q\"><h3>바퀴를 굴려서 몸을 움직이는 것은?</h3><p class=\"op\">라인센서 / 코드 / 바퀴 모터</p></div><p class=\"ans fragment\">바퀴 모터</p></div></div>\n</section>"
 },
 {
 "id": "ready",
