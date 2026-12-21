@@ -54,7 +54,7 @@ function gate() {
         await setDoc(memberRef(user.uid), { name: maskName(name), nick, help: false, at: serverTimestamp() });
       } catch (x) { console.error(x); toast(errMsg(x), 4000); btn.disabled = false; }
     } }, el("label", { for: "nm" }, "내 이름"), inp, btn),
-    el("p", { class: "muted small" }, "이름은 가운데 글자를 가린 채로만 저장해요. 보드에는 별명만 보여요."))));
+    el("p", { class: "muted small" }, "이름은 가운데 글자를 가린 채로만 저장해요. 보드에는 자동으로 정해진 별명만 보여요."))));
 }
 
 function layout() {
