@@ -636,41 +636,41 @@
 "body": "<section id=\"key-5\" class=\"c\" lang=\"ko\">\n<div class=\"hd\"><div class=\"tb\"><h2>수동 운전 모드 코딩하기</h2><div class=\"pills\"><p class=\"pill do\">실습</p><p class=\"pill link\">웹앱 활동</p><p class=\"pill per\">3교시</p></div></div></div>\n<p class=\"sub\">방향키에 따라서 코코틱스가 잘 움직이는지 실행해보세요!</p>\n<div class=\"fig\"><img src=\"assets/c3-40.jpg\" alt=\"방향키로 운전하는 완성 코드\" style=\"width:1529px;height:774px;object-fit:contain\"></div>\n</section>"
 },
 {
-"id": "line-1",
-"title": "코코틱스의 라인센서(적외선 센서)",
-"frags": 0,
-"body": "<section id=\"line-1\" class=\"c\" lang=\"ko\">\n<div class=\"hd\"><div class=\"tb\"><h2>코코틱스의 라인센서(적외선 센서)</h2><div class=\"pills\"><p class=\"pill per\">3교시</p></div></div></div>\n<p class=\"sub\">코코틱스는 바닥에 있는 <span class=\"p\">세 개의 라인센서</span>로 <span class=\"b\">라인을 인식해요!</span></p>\n<div class=\"fig\"><img src=\"assets/c3-44.jpg\" alt=\"코코틱스 바닥의 라인센서 세 개\" style=\"width:1792px;height:726px;object-fit:contain\"></div>\n</section>"
-},
-{
-"id": "line-2",
-"title": "방향에 따른 라인센서(적외선 센서) 값",
-"frags": 0,
-"body": "<section id=\"line-2\" class=\"c\" lang=\"ko\">\n<div class=\"hd\"><div class=\"tb\"><h2>방향에 따른 라인센서(적외선 센서) 값</h2><div class=\"pills\"><p class=\"pill wb\">워크북</p><p class=\"pill per\">3교시</p></div></div></div>\n<p class=\"sub\">코코틱스는 바닥에 있는 <span class=\"p\">세 개의 라인센서</span>로 <span class=\"b\">라인을 인식해요!</span></p>\n<div class=\"fig\"><img src=\"assets/c3-45.jpg\" alt=\"라인센서 값에 따른 이동 방향\" style=\"width:1543px;height:774px;object-fit:contain\"></div>\n</section>"
-},
-{
-"id": "now",
-"title": "실크로드의 현재 모습",
-"frags": 0,
-"body": "<section id=\"now\" class=\"c\" lang=\"ko\">\n<div class=\"hd\"><div class=\"tb\"><h2>실크로드의 현재 모습</h2><div class=\"pills\"><p class=\"pill per\">3교시</p></div></div></div>\n<p class=\"sub\">과거의 실크로드였던 지역은 현재 어떻게 변화했을까요?</p>\n<div class=\"fig\"><img src=\"assets/c3-47.jpg\" alt=\"부하라 기차역과 파미르 고원 도로\" style=\"width:1689px;height:734px;object-fit:contain\"></div>\n<p class=\"cr\">이미지 출처: Talgo 250 Afrosiyob 05-06, Bukhara station © Koshekans, Wikimedia Commons, CC BY 4.0, (CC0 1.0)</p>\n</section>"
-},
-{
-"id": "auto",
-"title": "자율주행은 어떻게 안전한 이동을 도울까?",
-"frags": 0,
-"body": "<section id=\"auto\" class=\"c\" lang=\"ko\">\n<div class=\"hd\"><div class=\"tb\"><h2>자율주행은 어떻게 안전한 이동을 도울까?</h2><div class=\"pills\"><p class=\"pill ask\">웹앱 의견</p><p class=\"pill per\">3교시</p></div></div></div>\n<p class=\"sub\">실크로드를 <span class=\"b\">자율주행차</span>로 달린다면 무엇이 달라질까요?</p>\n<div class=\"grid big c38\" style=\"grid-template-columns:repeat(2,1fr)\"><div class=\"card \"><h3>도로 살피기</h3><p class=\"ct\">도로 상태를 바로바로 확인해 위험한 길을<br>피해요</p></div><div class=\"card \"><h3>부딪힘 막기</h3><p class=\"ct\">센서로 장애물과 동물을 감지해요</p></div><div class=\"card \"><h3>길 찾기</h3><p class=\"ct\">사막에서도 위치를 확인해 목적지를 찾아요</p></div><div class=\"card \"><h3>운전 돕기</h3><p class=\"ct\">운전자가 피곤해도 안전하게 운전을 도와요</p></div></div>\n</section>"
-},
-{
-"id": "wrap-3",
-"title": "3교시 정리",
-"frags": 3,
-"body": "<section id=\"wrap-3\" class=\"c\" lang=\"ko\">\n<div class=\"hd\"><div class=\"tb\"><h2>3교시 정리</h2><div class=\"pills\"><p class=\"pill quiz\">웹앱 퀴즈</p><p class=\"pill per\">3교시</p></div></div></div>\n<div class=\"rows few\"><div class=\"row\"><p class=\"n\">1</p><div class=\"q\"><h3>옛날보다 다른 나라 물건을 쉽게 살 수 있는 까닭은?</h3></div><p class=\"ans fragment\">이동수단의 발달</p></div><div class=\"row\"><p class=\"n\">2</p><div class=\"q\"><h3>오른쪽으로 포인트턴 하려면 두 바퀴를 어떻게?</h3></div><p class=\"ans fragment\">왼쪽 앞으로, 오른쪽 뒤로</p></div><div class=\"row\"><p class=\"n\">3</p><div class=\"q\"><h3>스스로 선을 따라가게 해 주는 센서는?</h3></div><p class=\"ans fragment\">라인(적외선) 센서</p></div></div>\n</section>"
-},
-{
 "id": "p4",
 "title": "코코낙타와 함께 실크로드 여행",
 "frags": 0,
 "body": "<section id=\"p4\" class=\"dv\" lang=\"ko\">\n<div class=\"panel\"><p class=\"chip\">4교시</p><h1>코코낙타와 함께<br>실크로드 여행</h1><p class=\"ds\">라인센서로 길을 따라 스스로 달리게 만들어요</p></div>\n<img class=\"boy\" src=\"assets/b.png\" alt=\"노트북에서 로켓이 날아오르는 그림\"  style=\"width:560px;height:436px;object-fit:contain\">\n</section>",
 "sec": "4교시: 라인센서, 코코낙타 자율주행, 안전안내 신호"
+},
+{
+"id": "line-1",
+"title": "코코틱스의 라인센서(적외선 센서)",
+"frags": 0,
+"body": "<section id=\"line-1\" class=\"c\" lang=\"ko\">\n<div class=\"hd\"><div class=\"tb\"><h2>코코틱스의 라인센서(적외선 센서)</h2><div class=\"pills\"><p class=\"pill per\">4교시</p></div></div></div>\n<p class=\"sub\">코코틱스는 바닥에 있는 <span class=\"p\">세 개의 라인센서</span>로 <span class=\"b\">라인을 인식해요!</span></p>\n<div class=\"fig\"><img src=\"assets/c3-44.jpg\" alt=\"코코틱스 바닥의 라인센서 세 개\" style=\"width:1792px;height:726px;object-fit:contain\"></div>\n</section>"
+},
+{
+"id": "line-2",
+"title": "방향에 따른 라인센서(적외선 센서) 값",
+"frags": 0,
+"body": "<section id=\"line-2\" class=\"c\" lang=\"ko\">\n<div class=\"hd\"><div class=\"tb\"><h2>방향에 따른 라인센서(적외선 센서) 값</h2><div class=\"pills\"><p class=\"pill wb\">워크북</p><p class=\"pill per\">4교시</p></div></div></div>\n<p class=\"sub\">코코틱스는 바닥에 있는 <span class=\"p\">세 개의 라인센서</span>로 <span class=\"b\">라인을 인식해요!</span></p>\n<div class=\"fig\"><img src=\"assets/c3-45.jpg\" alt=\"라인센서 값에 따른 이동 방향\" style=\"width:1543px;height:774px;object-fit:contain\"></div>\n</section>"
+},
+{
+"id": "now",
+"title": "실크로드의 현재 모습",
+"frags": 0,
+"body": "<section id=\"now\" class=\"c\" lang=\"ko\">\n<div class=\"hd\"><div class=\"tb\"><h2>실크로드의 현재 모습</h2><div class=\"pills\"><p class=\"pill per\">4교시</p></div></div></div>\n<p class=\"sub\">과거의 실크로드였던 지역은 현재 어떻게 변화했을까요?</p>\n<div class=\"fig\"><img src=\"assets/c3-47.jpg\" alt=\"부하라 기차역과 파미르 고원 도로\" style=\"width:1689px;height:734px;object-fit:contain\"></div>\n<p class=\"cr\">이미지 출처: Talgo 250 Afrosiyob 05-06, Bukhara station © Koshekans, Wikimedia Commons, CC BY 4.0, (CC0 1.0)</p>\n</section>"
+},
+{
+"id": "auto",
+"title": "자율주행은 어떻게 안전한 이동을 도울까?",
+"frags": 0,
+"body": "<section id=\"auto\" class=\"c\" lang=\"ko\">\n<div class=\"hd\"><div class=\"tb\"><h2>자율주행은 어떻게 안전한 이동을 도울까?</h2><div class=\"pills\"><p class=\"pill ask\">웹앱 의견</p><p class=\"pill per\">4교시</p></div></div></div>\n<p class=\"sub\">실크로드를 <span class=\"b\">자율주행차</span>로 달린다면 무엇이 달라질까요?</p>\n<div class=\"grid big c38\" style=\"grid-template-columns:repeat(2,1fr)\"><div class=\"card \"><h3>도로 살피기</h3><p class=\"ct\">도로 상태를 바로바로 확인해 위험한 길을<br>피해요</p></div><div class=\"card \"><h3>부딪힘 막기</h3><p class=\"ct\">센서로 장애물과 동물을 감지해요</p></div><div class=\"card \"><h3>길 찾기</h3><p class=\"ct\">사막에서도 위치를 확인해 목적지를 찾아요</p></div><div class=\"card \"><h3>운전 돕기</h3><p class=\"ct\">운전자가 피곤해도 안전하게 운전을 도와요</p></div></div>\n</section>"
+},
+{
+"id": "wrap-3",
+"title": "앞에서 배운 내용 정리",
+"frags": 3,
+"body": "<section id=\"wrap-3\" class=\"c\" lang=\"ko\">\n<div class=\"hd\"><div class=\"tb\"><h2>앞에서 배운 내용 정리</h2><div class=\"pills\"><p class=\"pill quiz\">웹앱 퀴즈</p><p class=\"pill per\">4교시</p></div></div></div>\n<div class=\"rows few\"><div class=\"row\"><p class=\"n\">1</p><div class=\"q\"><h3>옛날보다 다른 나라 물건을 쉽게 살 수 있는 까닭은?</h3></div><p class=\"ans fragment\">이동수단의 발달</p></div><div class=\"row\"><p class=\"n\">2</p><div class=\"q\"><h3>오른쪽으로 포인트턴 하려면 두 바퀴를 어떻게?</h3></div><p class=\"ans fragment\">왼쪽 앞으로, 오른쪽 뒤로</p></div><div class=\"row\"><p class=\"n\">3</p><div class=\"q\"><h3>스스로 선을 따라가게 해 주는 센서는?</h3></div><p class=\"ans fragment\">라인(적외선) 센서</p></div></div>\n</section>"
 },
 {
 "id": "line-quiz",
